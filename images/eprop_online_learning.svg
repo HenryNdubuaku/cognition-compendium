@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="ep-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="ep-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="ep-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+    <marker id="ep-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Offline BPTT Memory Wall vs Online e-prop Eligibility Learning</text>
+
+  <!-- TOP PANEL: Standard BPTT -->
+  <rect x="18" y="36" width="684" height="92" rx="8" fill="#e74c3c" fill-opacity="0.06" stroke="#e74c3c" stroke-width="1.3"/>
+  <text x="32" y="53" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#e74c3c">Standard BPTT (Offline, O(T) Memory)</text>
+  <text x="688" y="53" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Must cache every state U[1..T] and rewind backwards</text>
+
+  <!-- Forward nodes -->
+  <rect x="52" y="66" width="76" height="30" rx="6" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.3"/>
+  <text x="90" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">State t=1</text>
+
+  <rect x="186" y="66" width="76" height="30" rx="6" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.3"/>
+  <text x="224" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">State t=2</text>
+
+  <rect x="320" y="66" width="76" height="30" rx="6" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.3"/>
+  <text x="358" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">State t=3</text>
+
+  <rect x="454" y="66" width="76" height="30" rx="6" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.3"/>
+  <text x="492" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">State t=T</text>
+
+  <rect x="588" y="66" width="84" height="30" rx="6" fill="#e74c3c" fill-opacity="0.2" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="630" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">End Loss E</text>
+
+  <!-- Forward arrows -->
+  <line x1="128" y1="81" x2="182" y2="81" stroke="#3498db" stroke-width="1.6" marker-end="url(#ep-arr-blue)"/>
+  <line x1="262" y1="81" x2="316" y2="81" stroke="#3498db" stroke-width="1.6" marker-end="url(#ep-arr-blue)"/>
+  <line x1="396" y1="81" x2="450" y2="81" stroke="#3498db" stroke-width="1.6" marker-end="url(#ep-arr-blue)"/>
+  <line x1="530" y1="81" x2="584" y2="81" stroke="#3498db" stroke-width="1.6" marker-end="url(#ep-arr-blue)"/>
+
+  <!-- Backward time-travel arrows -->
+  <path d="M 630,96 C 630,116 500,116 492,99" fill="none" stroke="#e74c3c" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#ep-arr-red)"/>
+  <path d="M 486,96 C 486,116 364,116 358,99" fill="none" stroke="#e74c3c" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#ep-arr-red)"/>
+  <path d="M 352,96 C 352,116 230,116 224,99" fill="none" stroke="#e74c3c" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#ep-arr-red)"/>
+  <path d="M 218,96 C 218,116 96,116 90,99" fill="none" stroke="#e74c3c" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#ep-arr-red)"/>
+  <text x="360" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#e74c3c">Backward pass rewinds through all T stored steps (update locked)</text>
+
+  <!-- BOTTOM PANEL: e-prop -->
+  <rect x="18" y="138" width="684" height="126" rx="8" fill="#27ae60" fill-opacity="0.06" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="32" y="155" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#27ae60">e-prop Online Learning (Forward-Only, O(1) Memory in Time)</text>
+  <text x="688" y="155" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Local eligibility trace x broadcast learning signal</text>
+
+  <!-- Broadcast Learning Signal Bus (Top) -->
+  <rect x="176" y="162" width="368" height="22" rx="5" fill="#9b59b6" fill-opacity="0.16" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="360" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#9b59b6">Instant Broadcast Learning Signal L_i[t] (Top-Down Error)</text>
+
+  <!-- Forward Eligibility Trace Chain -->
+  <rect x="54" y="206" width="114" height="44" rx="7" fill="#3498db" fill-opacity="0.15" stroke="#3498db" stroke-width="1.4"/>
+  <text x="111" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#3498db">Eligibility e[t-1]</text>
+  <text x="111" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">local pre x psi'</text>
+
+  <rect x="242" y="206" width="114" height="44" rx="7" fill="#3498db" fill-opacity="0.18" stroke="#3498db" stroke-width="1.6"/>
+  <text x="299" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#3498db">Eligibility e[t]</text>
+  <text x="299" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">decays forward only</text>
+
+  <rect x="430" y="206" width="114" height="44" rx="7" fill="#3498db" fill-opacity="0.15" stroke="#3498db" stroke-width="1.4"/>
+  <text x="487" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#3498db">Eligibility e[t+1]</text>
+  <text x="487" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">no history buffer</text>
+
+  <!-- Online Weight Update Box -->
+  <rect x="576" y="196" width="112" height="54" rx="7" fill="#27ae60" fill-opacity="0.2" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="632" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#27ae60">Online Update</text>
+  <text x="632" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">dW = -eta L[t] e[t]</text>
+  <text x="632" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#555">runs at every synapse</text>
+
+  <!-- Forward arrows between eligibility boxes -->
+  <line x1="168" y1="228" x2="238" y2="228" stroke="#3498db" stroke-width="1.8" marker-end="url(#ep-arr-blue)"/>
+  <line x1="356" y1="228" x2="426" y2="228" stroke="#3498db" stroke-width="1.8" marker-end="url(#ep-arr-blue)"/>
+  <line x1="544" y1="228" x2="572" y2="228" stroke="#27ae60" stroke-width="1.8" marker-end="url(#ep-arr-green)"/>
+
+  <!-- Downward broadcast arrows from L_i[t] -->
+  <line x1="299" y1="184" x2="299" y2="202" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#ep-arr-purple)"/>
+  <line x1="487" y1="184" x2="487" y2="202" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#ep-arr-purple)"/>
+  <path d="M 544,173 L 632,173 L 632,193" fill="none" stroke="#9b59b6" stroke-width="1.6" marker-end="url(#ep-arr-purple)"/>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">e-prop splits temporal credit assignment into forward local eligibility traces multiplied by a broadcast error.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Removing the backward pass through time lets edge neuromorphic chips adapt continuously with O(1) memory.</text>
+</svg>

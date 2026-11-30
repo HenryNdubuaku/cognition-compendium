@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="lti-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="lti-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="lti-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Linear Time-Invariant Systems and Discrete Convolution</text>
+
+  <!-- TOP PANEL: Impulse Response Fingerprint -->
+  <rect x="18" y="36" width="684" height="84" rx="8" fill="#3498db" fill-opacity="0.07" stroke="#3498db" stroke-width="1.3"/>
+  <text x="32" y="52" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#3498db">Step 1 Measure One Sharp Clap (Impulse Response h[n])</text>
+
+  <!-- Impulse plot -->
+  <line x1="42" y1="104" x2="184" y2="104" stroke="#666" stroke-width="1.1"/>
+  <line x1="76" y1="104" x2="76" y2="66" stroke="#3498db" stroke-width="2.4"/>
+  <circle cx="76" cy="66" r="3.5" fill="#3498db"/>
+  <circle cx="104" cy="104" r="2.2" fill="#888"/>
+  <circle cx="132" cy="104" r="2.2" fill="#888"/>
+  <circle cx="160" cy="104" r="2.2" fill="#888"/>
+  <text x="114" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#3498db">Unit Impulse delta[n]</text>
+
+  <!-- Arrow into LTI box -->
+  <line x1="192" y1="86" x2="256" y2="86" stroke="#333" stroke-width="1.6" marker-end="url(#lti-arr-dark)"/>
+
+  <!-- LTI System Box -->
+  <rect x="262" y="61" width="160" height="48" rx="7" fill="#9b59b6" fill-opacity="0.16" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="342" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">LTI System H</text>
+  <text x="342" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Linear + Time-Invariant</text>
+
+  <!-- Arrow out of LTI box -->
+  <line x1="426" y1="86" x2="490" y2="86" stroke="#333" stroke-width="1.6" marker-end="url(#lti-arr-dark)"/>
+
+  <!-- Impulse Response h[n] stems -->
+  <line x1="504" y1="104" x2="676" y2="104" stroke="#666" stroke-width="1.1"/>
+  <line x1="530" y1="104" x2="530" y2="66" stroke="#27ae60" stroke-width="2.4"/>
+  <circle cx="530" cy="66" r="3.4" fill="#27ae60"/>
+  <line x1="564" y1="104" x2="564" y2="80" stroke="#27ae60" stroke-width="2.4"/>
+  <circle cx="564" cy="80" r="3.4" fill="#27ae60"/>
+  <line x1="598" y1="104" x2="598" y2="91" stroke="#27ae60" stroke-width="2.4"/>
+  <circle cx="598" cy="91" r="3.4" fill="#27ae60"/>
+  <line x1="632" y1="104" x2="632" y2="98" stroke="#27ae60" stroke-width="2.4"/>
+  <circle cx="632" cy="98" r="3.4" fill="#27ae60"/>
+  <text x="588" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#27ae60">Impulse Response h[n] (1.0, 0.6, 0.3, 0.15)</text>
+
+  <!-- BOTTOM PANEL: Superposition of Shifted Copies -->
+  <rect x="18" y="130" width="684" height="134" rx="8" fill="#27ae60" fill-opacity="0.06" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="32" y="147" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#27ae60">Step 2 Predict Any Output via Convolution (y[n] = sum_k x[k] h[n - k])</text>
+
+  <!-- Sub-box A: Arbitrary Input x[n] -->
+  <rect x="30" y="158" width="166" height="94" rx="6" fill="#ffffff" fill-opacity="0.85" stroke="#3498db" stroke-width="1.1"/>
+  <text x="113" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#3498db">Input Signal x[n]</text>
+  <line x1="46" y1="230" x2="180" y2="230" stroke="#666" stroke-width="1"/>
+  <!-- x[0]=1.0 (blue), x[1]=0.5 (orange), x[2]=1.2 (purple) -->
+  <line x1="72" y1="230" x2="72" y2="194" stroke="#3498db" stroke-width="2.6"/>
+  <circle cx="72" cy="194" r="3.3" fill="#3498db"/>
+  <text x="72" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#3498db">x[0]</text>
+  <line x1="112" y1="230" x2="112" y2="212" stroke="#f39c12" stroke-width="2.6"/>
+  <circle cx="112" cy="212" r="3.3" fill="#f39c12"/>
+  <text x="112" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#f39c12">x[1]</text>
+  <line x1="152" y1="230" x2="152" y2="186" stroke="#9b59b6" stroke-width="2.6"/>
+  <circle cx="152" cy="186" r="3.3" fill="#9b59b6"/>
+  <text x="152" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#9b59b6">x[2]</text>
+
+  <!-- Arrow A -> B -->
+  <line x1="200" y1="205" x2="224" y2="205" stroke="#333" stroke-width="1.5" marker-end="url(#lti-arr-dark)"/>
+
+  <!-- Sub-box B: Shifted Scaled Echoes -->
+  <rect x="230" y="158" width="218" height="94" rx="6" fill="#ffffff" fill-opacity="0.85" stroke="#f39c12" stroke-width="1.1"/>
+  <text x="339" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#c07300">Shifted and Scaled Echoes</text>
+
+  <!-- Row 1: x[0] h[n] -->
+  <text x="242" y="191" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#3498db">x[0]h[n]</text>
+  <line x1="292" y1="194" x2="434" y2="194" stroke="#ddd" stroke-width="0.9"/>
+  <line x1="302" y1="194" x2="302" y2="179" stroke="#3498db" stroke-width="2"/><circle cx="302" cy="179" r="2.3" fill="#3498db"/>
+  <line x1="326" y1="194" x2="326" y2="185" stroke="#3498db" stroke-width="2"/><circle cx="326" cy="185" r="2.3" fill="#3498db"/>
+  <line x1="350" y1="194" x2="350" y2="189" stroke="#3498db" stroke-width="2"/><circle cx="350" cy="189" r="2.3" fill="#3498db"/>
+
+  <!-- Row 2: x[1] h[n-1] -->
+  <text x="242" y="216" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#f39c12">x[1]h[n-1]</text>
+  <line x1="292" y1="219" x2="434" y2="219" stroke="#ddd" stroke-width="0.9"/>
+  <line x1="326" y1="219" x2="326" y2="210" stroke="#f39c12" stroke-width="2"/><circle cx="326" cy="210" r="2.3" fill="#f39c12"/>
+  <line x1="350" y1="219" x2="350" y2="213" stroke="#f39c12" stroke-width="2"/><circle cx="350" cy="213" r="2.3" fill="#f39c12"/>
+  <line x1="374" y1="219" x2="374" y2="216" stroke="#f39c12" stroke-width="2"/><circle cx="374" cy="216" r="2.3" fill="#f39c12"/>
+
+  <!-- Row 3: x[2] h[n-2] -->
+  <text x="242" y="241" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#9b59b6">x[2]h[n-2]</text>
+  <line x1="292" y1="244" x2="434" y2="244" stroke="#ddd" stroke-width="0.9"/>
+  <line x1="350" y1="244" x2="350" y2="226" stroke="#9b59b6" stroke-width="2"/><circle cx="350" cy="226" r="2.3" fill="#9b59b6"/>
+  <line x1="374" y1="244" x2="374" y2="233" stroke="#9b59b6" stroke-width="2"/><circle cx="374" cy="233" r="2.3" fill="#9b59b6"/>
+  <line x1="398" y1="244" x2="398" y2="238" stroke="#9b59b6" stroke-width="2"/><circle cx="398" cy="238" r="2.3" fill="#9b59b6"/>
+  <line x1="422" y1="244" x2="422" y2="241" stroke="#9b59b6" stroke-width="2"/><circle cx="422" cy="241" r="2.3" fill="#9b59b6"/>
+
+  <!-- Arrow B -> C with + label -->
+  <line x1="452" y1="205" x2="480" y2="205" stroke="#333" stroke-width="1.5" marker-end="url(#lti-arr-dark)"/>
+  <text x="466" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">sum</text>
+
+  <!-- Sub-box C: Summed Output y[n] -->
+  <rect x="486" y="158" width="204" height="94" rx="6" fill="#ffffff" fill-opacity="0.85" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="588" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#e74c3c">Output Signal y[n] = (x * h)[n]</text>
+  <line x1="502" y1="230" x2="674" y2="230" stroke="#666" stroke-width="1"/>
+  <!-- Output heights: n=0:1.0, n=1:1.1, n=2:1.8, n=3:1.02, n=4:0.44, n=5:0.18 -->
+  <line x1="518" y1="230" x2="518" y2="204" stroke="#e74c3c" stroke-width="2.5"/><circle cx="518" cy="204" r="3.2" fill="#e74c3c"/>
+  <line x1="546" y1="230" x2="546" y2="201" stroke="#e74c3c" stroke-width="2.5"/><circle cx="546" cy="201" r="3.2" fill="#e74c3c"/>
+  <line x1="574" y1="230" x2="574" y2="183" stroke="#e74c3c" stroke-width="2.5"/><circle cx="574" cy="183" r="3.2" fill="#e74c3c"/>
+  <line x1="602" y1="230" x2="602" y2="203" stroke="#e74c3c" stroke-width="2.5"/><circle cx="602" cy="203" r="3.2" fill="#e74c3c"/>
+  <line x1="630" y1="230" x2="630" y2="218" stroke="#e74c3c" stroke-width="2.5"/><circle cx="630" cy="218" r="3.2" fill="#e74c3c"/>
+  <line x1="658" y1="230" x2="658" y2="225" stroke="#e74c3c" stroke-width="2.5"/><circle cx="658" cy="225" r="3.2" fill="#e74c3c"/>
+  <text x="588" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">Every sample overlaps its neighbours</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Because an LTI system obeys scaling and shift invariance, every output is a sum of shifted impulse responses.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">This exact sliding weighted sum unifies acoustic reverb, sensor filtering, Toeplitz matrices, and CNN layers.</text>
+</svg>

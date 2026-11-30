@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="cls-arrow" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#666"/>
+    </marker>
+    <marker id="cls-arrow-purple" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" font-size="15" font-weight="bold" fill="#333" text-anchor="middle">Complementary Learning Systems (CLS): Solving Catastrophic Forgetting</text>
+
+  <!-- Left Input Box -->
+  <rect x="18" y="132" width="110" height="70" rx="8" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="73" y="160" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Daily</text>
+  <text x="73" y="174" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Experience</text>
+  <text x="73" y="191" font-size="8.5" fill="#666" text-anchor="middle">New episodes</text>
+
+  <!-- Split arrows from Experience -->
+  <path d="M 128,154 L 180,96" fill="none" stroke="#e74c3c" stroke-width="1.8" marker-end="url(#cls-arrow)"/>
+  <text x="148" y="114" font-size="8.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">Fast</text>
+
+  <path d="M 128,180 L 180,236" fill="none" stroke="#3498db" stroke-width="1.8" marker-end="url(#cls-arrow)"/>
+  <text x="148" y="224" font-size="8.5" font-weight="bold" fill="#3498db" text-anchor="middle">Slow</text>
+
+  <!-- Top System: Hippocampus -->
+  <rect x="184" y="44" width="276" height="96" rx="8" fill="#e74c3c" fill-opacity="0.10" stroke="#e74c3c" stroke-width="1.6"/>
+  <text x="322" y="65" font-size="12" font-weight="bold" fill="#e74c3c" text-anchor="middle">Hippocampus (Fast Episodic Store)</text>
+  <text x="200" y="84" font-size="9.5" fill="#333">- High learning rate (one-shot encoding)</text>
+  <text x="200" y="100" font-size="9.5" fill="#333">- Sparse, pattern-separated representations</text>
+  <text x="200" y="116" font-size="9.5" fill="#333">- Low overlap prevents overwriting old items</text>
+  <text x="200" y="131" font-size="8.5" fill="#666">AI parallel: Experience replay buffer / RAG vector store</text>
+
+  <!-- Bottom System: Neocortex -->
+  <rect x="184" y="196" width="276" height="96" rx="8" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.6"/>
+  <text x="322" y="217" font-size="12" font-weight="bold" fill="#3498db" text-anchor="middle">Neocortex (Slow Statistical Learner)</text>
+  <text x="200" y="236" font-size="9.5" fill="#333">- Low learning rate (gradual weight shifts)</text>
+  <text x="200" y="252" font-size="9.5" fill="#333">- Dense, overlapping distributed features</text>
+  <text x="200" y="268" font-size="9.5" fill="#333">- Extracts shared structure &amp; generalises</text>
+  <text x="200" y="283" font-size="8.5" fill="#666">AI parallel: Deep neural network parametric weights</text>
+
+  <!-- Replay Arrow between Hippocampus and Neocortex -->
+  <line x1="322" y1="140" x2="322" y2="193" stroke="#9b59b6" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#cls-arrow-purple)"/>
+  <rect x="210" y="153" width="224" height="26" rx="5" fill="#9b59b6" fill-opacity="0.15" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="322" y="170" font-size="9.5" font-weight="bold" fill="#9b59b6" text-anchor="middle">Offline Sleep Replay (Interleaved)</text>
+
+  <!-- Right Panel: Why two systems? -->
+  <rect x="484" y="44" width="218" height="248" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="593" y="66" font-size="11.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Stability-Plasticity Trade-Off</text>
+
+  <rect x="498" y="80" width="190" height="62" rx="6" fill="#ffffff" stroke="#e74c3c" stroke-width="1"/>
+  <text x="593" y="97" font-size="9.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">Single Fast Net Fails</text>
+  <text x="593" y="112" font-size="8.5" fill="#333" text-anchor="middle">Big gradients on Task B</text>
+  <text x="593" y="125" font-size="8.5" fill="#333" text-anchor="middle">overwrite Task A weights</text>
+  <text x="593" y="137" font-size="8.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">(Catastrophic Forgetting)</text>
+
+  <rect x="498" y="154" width="190" height="58" rx="6" fill="#ffffff" stroke="#3498db" stroke-width="1"/>
+  <text x="593" y="171" font-size="9.5" font-weight="bold" fill="#3498db" text-anchor="middle">Single Slow Net Fails</text>
+  <text x="593" y="186" font-size="8.5" fill="#333" text-anchor="middle">Cannot remember where you</text>
+  <text x="593" y="199" font-size="8.5" fill="#333" text-anchor="middle">parked your car today!</text>
+
+  <rect x="498" y="224" width="190" height="56" rx="6" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="593" y="241" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Dual System Succeeds</text>
+  <text x="593" y="256" font-size="8.5" fill="#333" text-anchor="middle">Record fast, consolidate slow</text>
+  <text x="593" y="269" font-size="8.5" fill="#333" text-anchor="middle">via interleaved replay</text>
+
+  <!-- Connector arrow to right panel -->
+  <line x1="460" y1="168" x2="482" y2="168" stroke="#666" stroke-width="1.5" marker-end="url(#cls-arrow)"/>
+
+  <!-- Takeaway bar -->
+  <rect x="18" y="304" width="684" height="24" rx="6" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1"/>
+  <text x="360" y="320" font-size="10" font-weight="bold" fill="#333" text-anchor="middle">Takeaway: Rapidly memorising specifics and slowly abstracting generalities require two distinct learning systems.</text>
+</svg>

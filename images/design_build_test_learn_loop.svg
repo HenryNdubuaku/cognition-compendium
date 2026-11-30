@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#f39c12"/>
+    </marker>
+    <marker id="arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">The Closed-Loop Design-Build-Test-Learn Cycle in BioAI</text>
+
+  <!-- Quadrant 1: Design (Top-Left) -->
+  <rect x="24" y="42" width="232" height="90" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.4"/>
+  <text x="140" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">1. Design (In Silico)</text>
+  <text x="140" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.3" fill="#333">RFdiffusion, ProteinMPNN, or ML search</text>
+  <text x="140" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Generate diverse candidate sequences</text>
+  <text x="140" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Filter with scRMSD, pLDDT, and pAE</text>
+  <text x="140" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#2980b9">Thousands down to ~100 top picks</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="256" y1="84" x2="460" y2="84" stroke="#3498db" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="360" y="77" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#2980b9">Order synthetic DNA</text>
+
+  <!-- Quadrant 2: Build (Top-Right) -->
+  <rect x="464" y="42" width="232" height="90" rx="8" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.4"/>
+  <text x="580" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#d35400">2. Build (Wet-Lab Synthesis)</text>
+  <text x="580" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.3" fill="#333">Clone genes into plasmids or cells</text>
+  <text x="580" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Express proteins in bacteria or yeast</text>
+  <text x="580" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Purify soluble folded molecules</text>
+  <text x="580" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#d35400">Checks real-world expression yield</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="580" y1="132" x2="580" y2="164" stroke="#f39c12" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <text x="634" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#d35400">Run assays</text>
+
+  <!-- Quadrant 3: Test (Bottom-Right) -->
+  <rect x="464" y="168" width="232" height="90" rx="8" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.4"/>
+  <text x="580" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#c0392b">3. Test (Biophysical Assays)</text>
+  <text x="580" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.3" fill="#333">Measure real folding and stability (Tm)</text>
+  <text x="580" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Quantify binding affinity (KD via SPR)</text>
+  <text x="580" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Screen catalytic rate and aggregation</text>
+  <text x="580" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#c0392b">Ground truth separates hits from duds</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="464" y1="214" x2="260" y2="214" stroke="#e74c3c" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="360" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c0392b">Feed hits and failures</text>
+
+  <!-- Quadrant 4: Learn (Bottom-Left) -->
+  <rect x="24" y="168" width="232" height="90" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="140" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#27ae60">4. Learn (Surrogate Update)</text>
+  <text x="140" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.3" fill="#333">Retrain ML fitness surrogate model</text>
+  <text x="140" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Calibrate uncertainty on new mutations</text>
+  <text x="140" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Balance exploration vs exploitation</text>
+  <text x="140" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#1e8449">Guides round n + 1 toward peaks</text>
+
+  <!-- Arrow 4 -> 1 -->
+  <line x1="140" y1="168" x2="140" y2="136" stroke="#27ae60" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="86" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#1e8449">Next round</text>
+
+  <!-- Centre Hub -->
+  <rect x="284" y="116" width="152" height="66" rx="10" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="360" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#8e44ad">Fitness Landscape</text>
+  <text x="360" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">ML-guided directed</text>
+  <text x="360" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">evolution in far fewer rounds</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="272" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">AI shrinks an astronomical sequence space, while physical assays keep design anchored in reality</text>
+  <text x="360" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Closing the Design-Build-Test-Learn loop turns failed experiments into valuable training data.</text>
+</svg>

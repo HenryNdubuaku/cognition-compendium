@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#f39c12"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">AlphaFold 2 Architecture from Sequence to 3D Rigid Frames</text>
+
+  <!-- Stage 1 Inputs -->
+  <rect x="16" y="42" width="122" height="178" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.3"/>
+  <text x="77" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#3498db">1. Inputs</text>
+  <rect x="26" y="72" width="102" height="36" rx="5" fill="#fff" fill-opacity="0.92" stroke="#3498db" stroke-width="1"/>
+  <text x="77" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Target Sequence</text>
+  <text x="77" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Length L residues</text>
+  <rect x="26" y="118" width="102" height="38" rx="5" fill="#fff" fill-opacity="0.92" stroke="#3498db" stroke-width="1"/>
+  <text x="77" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">MSA Homologues</text>
+  <text x="77" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Evolutionary family</text>
+  <rect x="26" y="166" width="102" height="38" rx="5" fill="#fff" fill-opacity="0.92" stroke="#3498db" stroke-width="1"/>
+  <text x="77" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Templates</text>
+  <text x="77" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Optional PDB hints</text>
+
+  <!-- Arrow 1 to 2 -->
+  <line x1="138" y1="131" x2="164" y2="131" stroke="#333" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+
+  <!-- Stage 2 Evoformer -->
+  <rect x="166" y="42" width="194" height="178" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="263" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#9b59b6">2. Evoformer (48 Blocks)</text>
+
+  <!-- MSA Track -->
+  <rect x="180" y="70" width="166" height="44" rx="6" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.1"/>
+  <text x="263" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#333">MSA Track (N x L)</text>
+  <text x="263" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Row &amp; column axial attention</text>
+
+  <!-- Two-way coupling arrows -->
+  <line x1="230" y1="114" x2="230" y2="134" stroke="#9b59b6" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+  <line x1="296" y1="136" x2="296" y2="116" stroke="#9b59b6" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+  <text x="263" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.2" font-weight="bold" fill="#8e44ad">Outer prod</text>
+
+  <!-- Pair Track -->
+  <rect x="180" y="138" width="166" height="70" rx="6" fill="#f39c12" fill-opacity="0.16" stroke="#f39c12" stroke-width="1.1"/>
+  <text x="263" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#333">Pair Track (L x L)</text>
+  <text x="263" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Triangular multiplicative updates</text>
+  <text x="263" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">and triangle self-attention</text>
+  <text x="263" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#d35400">Enforces 3D triangle inequality</text>
+
+  <!-- Arrow 2 to 3 -->
+  <line x1="360" y1="131" x2="386" y2="131" stroke="#333" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+
+  <!-- Stage 3 Structure Module -->
+  <rect x="388" y="42" width="158" height="178" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="467" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#27ae60">3. Structure Module</text>
+
+  <rect x="400" y="72" width="134" height="50" rx="6" fill="#fff" fill-opacity="0.92" stroke="#27ae60" stroke-width="1"/>
+  <text x="467" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Invariant Point Attn</text>
+  <text x="467" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">SE(3) equivariant updates</text>
+  <text x="467" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">in local residue frames</text>
+
+  <rect x="400" y="132" width="134" height="76" rx="6" fill="#fff" fill-opacity="0.92" stroke="#27ae60" stroke-width="1"/>
+  <text x="467" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Rigid Backbone Frames</text>
+  <!-- Mini rigid triangle frames -->
+  <polygon points="424,186 438,164 452,186" fill="#27ae60" fill-opacity="0.25" stroke="#27ae60" stroke-width="1.3"/>
+  <polygon points="458,180 474,160 488,182" fill="#3498db" fill-opacity="0.25" stroke="#3498db" stroke-width="1.3"/>
+  <polygon points="494,186 508,166 520,188" fill="#9b59b6" fill-opacity="0.25" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="467" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#555">Rotations R_i &amp; shifts t_i</text>
+
+  <!-- Arrow 3 to 4 -->
+  <line x1="546" y1="131" x2="572" y2="131" stroke="#333" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+
+  <!-- Stage 4 Outputs -->
+  <rect x="574" y="42" width="130" height="178" rx="8" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.3"/>
+  <text x="639" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#c0392b">4. 3D Outputs</text>
+  <rect x="584" y="72" width="110" height="38" rx="5" fill="#fff" fill-opacity="0.92" stroke="#e74c3c" stroke-width="1"/>
+  <text x="639" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">All-Atom Coords</text>
+  <text x="639" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#555">Backbone + side chains</text>
+  <rect x="584" y="118" width="110" height="38" rx="5" fill="#fff" fill-opacity="0.92" stroke="#e74c3c" stroke-width="1"/>
+  <text x="639" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">FAPE Loss</text>
+  <text x="639" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#555">Frame-aligned accuracy</text>
+  <rect x="584" y="164" width="110" height="44" rx="5" fill="#fff" fill-opacity="0.92" stroke="#e74c3c" stroke-width="1"/>
+  <text x="639" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">pLDDT &amp; PAE</text>
+  <text x="639" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#555">Local &amp; domain</text>
+  <text x="639" y="203" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#555">confidence scores</text>
+
+  <!-- Recycling feedback loop -->
+  <path d="M 467 220 L 467 252 L 263 252 L 263 223" fill="none" stroke="#f39c12" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-amber)"/>
+  <rect x="278" y="241" width="174" height="19" rx="4" fill="#fff" fill-opacity="0.95" stroke="#f39c12" stroke-width="1"/>
+  <text x="365" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#d35400">Iterative Recycling (3 passes)</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="272" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Evoformer turns co-evolution into consistent 3D geometry before IPA snaps residue frames into place</text>
+  <text x="360" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Recycling refines errors across passes, and calibrated pLDDT and PAE scores tell biologists what to trust.</text>
+</svg>

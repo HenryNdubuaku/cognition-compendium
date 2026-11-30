@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 330" width="740" height="330" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="ai-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#3498db"/>
+    </marker>
+    <marker id="ai-orange" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#f39c12"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="370" y="24" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">Active Inference: Minimising Free Energy via Perception and Action</text>
+
+  <!-- Left Box: External World -->
+  <rect x="24" y="72" width="184" height="176" rx="12" fill="#27ae60" fill-opacity="0.10" stroke="#27ae60" stroke-width="1.8"/>
+  <text x="116" y="96" font-size="12" font-weight="bold" fill="#27ae60" text-anchor="middle">External World</text>
+  <text x="116" y="118" font-size="10" fill="#333" text-anchor="middle">Hidden physical states s</text>
+  <text x="116" y="136" font-size="9.5" fill="#666" text-anchor="middle">Generative process p*(o, s)</text>
+  <rect x="40" y="156" width="152" height="72" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1"/>
+  <text x="116" y="176" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Physical Dynamics</text>
+  <text x="116" y="194" font-size="9" fill="#666" text-anchor="middle">Actions a change hidden</text>
+  <text x="116" y="209" font-size="9" fill="#666" text-anchor="middle">states s and future inputs o</text>
+
+  <!-- Markov Blanket Boundary (dashed vertical band) -->
+  <rect x="234" y="52" width="228" height="218" rx="10" fill="#f39c12" fill-opacity="0.05" stroke="#f39c12" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <text x="348" y="70" font-size="10" font-weight="bold" fill="#f39c12" text-anchor="middle">Markov Blanket (Sensory / Action Interface)</text>
+
+  <!-- Top Arrow: Observations o (World -> Brain) -->
+  <rect x="268" y="90" width="160" height="44" rx="8" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.4"/>
+  <text x="348" y="109" font-size="10.5" font-weight="bold" fill="#3498db" text-anchor="middle">Sensory Inputs (o)</text>
+  <text x="348" y="124" font-size="9" fill="#333" text-anchor="middle">Vision, touch, sound, cues</text>
+
+  <line x1="208" y1="112" x2="266" y2="112" stroke="#3498db" stroke-width="2" marker-end="url(#ai-blue)"/>
+  <line x1="428" y1="112" x2="484" y2="112" stroke="#3498db" stroke-width="2" marker-end="url(#ai-blue)"/>
+
+  <!-- Middle Equation Pill -->
+  <rect x="246" y="146" width="204" height="32" rx="6" fill="#e74c3c" fill-opacity="0.10" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="348" y="166" font-size="9.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">F = D_KL(q(s) || p(s|o)) - log p(o)</text>
+
+  <!-- Bottom Arrow: Actions a (Brain -> World) -->
+  <rect x="268" y="192" width="160" height="44" rx="8" fill="#f39c12" fill-opacity="0.16" stroke="#f39c12" stroke-width="1.4"/>
+  <text x="348" y="211" font-size="10.5" font-weight="bold" fill="#f39c12" text-anchor="middle">Motor Actions (a)</text>
+  <text x="348" y="226" font-size="9" fill="#333" text-anchor="middle">Explore (epistemic) + exploit</text>
+
+  <line x1="486" y1="214" x2="430" y2="214" stroke="#f39c12" stroke-width="2" marker-end="url(#ai-orange)"/>
+  <line x1="268" y1="214" x2="210" y2="214" stroke="#f39c12" stroke-width="2" marker-end="url(#ai-orange)"/>
+
+  <!-- Right Box: Agent / Brain -->
+  <rect x="486" y="64" width="230" height="194" rx="12" fill="#9b59b6" fill-opacity="0.10" stroke="#9b59b6" stroke-width="1.8"/>
+  <text x="601" y="88" font-size="12" font-weight="bold" fill="#9b59b6" text-anchor="middle">Agent Brain (Generative Model)</text>
+
+  <!-- Pathway 1: Perception -->
+  <rect x="502" y="100" width="198" height="66" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.3"/>
+  <text x="601" y="118" font-size="10.5" font-weight="bold" fill="#3498db" text-anchor="middle">1. Perception (Update Beliefs)</text>
+  <text x="601" y="135" font-size="9.5" fill="#333" text-anchor="middle">Minimise F over beliefs q(s)</text>
+  <text x="601" y="151" font-size="9" fill="#666" text-anchor="middle">Change your mind to fit the world</text>
+
+  <!-- Pathway 2: Active Inference -->
+  <rect x="502" y="178" width="198" height="66" rx="8" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="601" y="196" font-size="10.5" font-weight="bold" fill="#f39c12" text-anchor="middle">2. Active Inference (Select Policy)</text>
+  <text x="601" y="213" font-size="9.5" fill="#333" text-anchor="middle">Minimise expected free energy G(pi)</text>
+  <text x="601" y="229" font-size="9" fill="#666" text-anchor="middle">Change the world to fit predictions</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="18" y="288" width="704" height="28" rx="6" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.2"/>
+  <text x="370" y="306" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Takeaway: Surprise drops in two ways - revise internal beliefs (perception) or act on the world (active inference).</text>
+</svg>

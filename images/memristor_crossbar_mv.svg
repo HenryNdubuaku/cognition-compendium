@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="arr-blue" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#3498db"/>
+    </marker>
+    <marker id="arr-green" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#27ae60"/>
+    </marker>
+    <marker id="arr-dark" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#333">In-Memory Matrix-Vector Multiplication on a Memristor Crossbar</text>
+
+  <!-- Left Panel Physical Crossbar -->
+  <rect x="14" y="36" width="416" height="228" rx="8" fill="#ffffff" stroke="#3498db" stroke-width="1.3"/>
+  <text x="222" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#21618c">1. Physical Crossbar Array (Ohm and Kirchhoff Laws)</text>
+
+  <!-- DAC / Input Voltage Boxes -->
+  <rect x="26" y="80" width="54" height="24" rx="4" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.1"/>
+  <text x="53" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#21618c">DAC V1</text>
+
+  <rect x="26" y="124" width="54" height="24" rx="4" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.1"/>
+  <text x="53" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#21618c">DAC V2</text>
+
+  <rect x="26" y="168" width="54" height="24" rx="4" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.1"/>
+  <text x="53" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#21618c">DAC V3</text>
+
+  <!-- Horizontal Wordlines -->
+  <line x1="80" y1="92" x2="394" y2="92" stroke="#3498db" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="80" y1="136" x2="394" y2="136" stroke="#3498db" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="80" y1="180" x2="394" y2="180" stroke="#3498db" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Vertical Bitlines -->
+  <line x1="156" y1="68" x2="156" y2="216" stroke="#27ae60" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="244" y1="68" x2="244" y2="216" stroke="#27ae60" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="332" y1="68" x2="332" y2="216" stroke="#27ae60" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Conductance Memristor Cells (9 intersections) -->
+  <!-- Row 1 -->
+  <rect x="145" y="83" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="156" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G11</text>
+  <rect x="233" y="83" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="244" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G12</text>
+  <rect x="321" y="83" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="332" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G13</text>
+
+  <!-- Row 2 -->
+  <rect x="145" y="127" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="156" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G21</text>
+  <rect x="233" y="127" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="244" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G22</text>
+  <rect x="321" y="127" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="332" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G23</text>
+
+  <!-- Row 3 -->
+  <rect x="145" y="171" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="156" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G31</text>
+  <rect x="233" y="171" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="244" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G32</text>
+  <rect x="321" y="171" width="22" height="18" rx="4" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="332" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#b9770e">G33</text>
+
+  <!-- Column ADC Output Boxes -->
+  <rect x="128" y="218" width="56" height="24" rx="4" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.1"/>
+  <text x="156" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#1e8449">ADC I1</text>
+
+  <rect x="216" y="218" width="56" height="24" rx="4" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.1"/>
+  <text x="244" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#1e8449">ADC I2</text>
+
+  <rect x="304" y="218" width="56" height="24" rx="4" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.1"/>
+  <text x="332" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#1e8449">ADC I3</text>
+
+  <!-- Footnote inside left panel -->
+  <text x="222" y="256" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Ohm (I_ij = G_ij V_i) + Kirchhoff (I_j = sum_i G_ij V_i) run in parallel</text>
+
+  <!-- Right Panel Signed Weights & Hardware Challenges -->
+  <rect x="442" y="36" width="264" height="228" rx="8" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="574" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#6c3483">2. Signed Weights and Hardware Limits</text>
+
+  <!-- Sub-box A Differential Pair -->
+  <rect x="456" y="66" width="236" height="84" rx="6" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="574" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#1e8449">Differential Pair for Signed Weights</text>
+  <rect x="474" y="92" width="44" height="22" rx="4" fill="#ffffff" stroke="#27ae60" stroke-width="1.1"/>
+  <text x="496" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1e8449">G_ij +</text>
+  <rect x="530" y="92" width="44" height="22" rx="4" fill="#ffffff" stroke="#e74c3c" stroke-width="1.1"/>
+  <text x="552" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#c0392b">G_ij -</text>
+  <line x1="518" y1="103" x2="594" y2="103" stroke="#333" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+  <circle cx="606" cy="103" r="10" fill="#ffffff" stroke="#333" stroke-width="1.2"/>
+  <text x="606" y="107" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#333">-</text>
+  <line x1="616" y1="103" x2="634" y2="103" stroke="#333" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+  <text x="662" y="107" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">W_ij</text>
+  <text x="574" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#444">Subtracting two positive columns gives +/- weights</text>
+
+  <!-- Sub-box B Real-World Challenges -->
+  <rect x="456" y="160" width="236" height="94" rx="6" fill="#e74c3c" fill-opacity="0.11" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="574" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#c0392b">Physical Engineering Challenges</text>
+  <text x="468" y="194" font-family="Arial, sans-serif" font-size="8" fill="#333">1. Device variability and filament write noise</text>
+  <text x="468" y="210" font-family="Arial, sans-serif" font-size="8" fill="#333">2. Conductance drift over time in PCM cells</text>
+  <text x="468" y="226" font-family="Arial, sans-serif" font-size="8" fill="#333">3. Wire IR voltage drop and thermal noise</text>
+  <text x="468" y="242" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c0392b">4. ADC and DAC cost (60 to 80% of chip energy)</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="14" y="274" width="692" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Ohm's law multiplies and Kirchhoff's law accumulates across the entire array in O(1) physical time</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Weights remain stationary inside memory, while noise-aware training tames drift and finite ADC precision.</text>
+</svg>

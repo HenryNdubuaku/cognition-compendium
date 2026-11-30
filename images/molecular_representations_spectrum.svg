@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="mrs-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="mrs-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">The Spectrum of Molecular Representations</text>
+  <text x="360" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" fill="#666">Each step rightward captures richer physical geometry at higher computational cost</text>
+
+  <!-- Card 1: 1D Strings -->
+  <rect x="16" y="54" width="156" height="172" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.6"/>
+  <text x="94" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3498db">1D Strings</text>
+  <text x="94" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">SMILES and SELFIES</text>
+  <!-- String box -->
+  <rect x="28" y="98" width="132" height="24" rx="5" fill="#fff" stroke="#3498db" stroke-width="1"/>
+  <text x="94" y="114" text-anchor="middle" font-family="Courier New, monospace" font-size="9.5" font-weight="bold" fill="#333">CC(=O)Oc1ccccc1</text>
+  <rect x="28" y="128" width="132" height="22" rx="5" fill="#fff" stroke="#27ae60" stroke-width="1"/>
+  <text x="94" y="143" text-anchor="middle" font-family="Courier New, monospace" font-size="8" font-weight="bold" fill="#27ae60">[C][C][=O][O][Ring1]</text>
+  <text x="94" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Compact text tokens</text>
+  <text x="94" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Great for language models</text>
+  <text x="94" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74c3c">Hides 3D shape &amp; space</text>
+  <text x="94" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#3498db">Transformers / LLMs</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="173" y1="140" x2="189" y2="140" stroke="#333" stroke-width="1.5" marker-end="url(#mrs-arr-dark)"/>
+
+  <!-- Card 2: Fingerprints -->
+  <rect x="193" y="54" width="156" height="172" rx="8" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.6"/>
+  <text x="271" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#f39c12">Fingerprints</text>
+  <text x="271" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Morgan / ECFP Vectors</text>
+  <!-- Bit vector illustration -->
+  <g transform="translate(207, 102)">
+    <rect x="0" y="0" width="16" height="22" fill="#f39c12" fill-opacity="0.7" stroke="#333" stroke-width="0.8"/>
+    <text x="8" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#fff">1</text>
+    <rect x="16" y="0" width="16" height="22" fill="#fff" stroke="#333" stroke-width="0.8"/>
+    <text x="24" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" fill="#666">0</text>
+    <rect x="32" y="0" width="16" height="22" fill="#fff" stroke="#333" stroke-width="0.8"/>
+    <text x="40" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" fill="#666">0</text>
+    <rect x="48" y="0" width="16" height="22" fill="#f39c12" fill-opacity="0.7" stroke="#333" stroke-width="0.8"/>
+    <text x="56" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#fff">1</text>
+    <rect x="64" y="0" width="16" height="22" fill="#f39c12" fill-opacity="0.7" stroke="#333" stroke-width="0.8"/>
+    <text x="72" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#fff">1</text>
+    <rect x="80" y="0" width="16" height="22" fill="#fff" stroke="#333" stroke-width="0.8"/>
+    <text x="88" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" fill="#666">0</text>
+    <rect x="96" y="0" width="16" height="22" fill="#f39c12" fill-opacity="0.7" stroke="#333" stroke-width="0.8"/>
+    <text x="104" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#fff">1</text>
+    <rect x="112" y="0" width="16" height="22" fill="#fff" stroke="#333" stroke-width="0.8"/>
+    <text x="120" y="15" text-anchor="middle" font-family="Courier New, monospace" font-size="9" fill="#666">0</text>
+  </g>
+  <text x="271" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Hashed local substructures</text>
+  <text x="271" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Fast Tanimoto similarity</text>
+  <text x="271" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Fixed-length 2048-bit array</text>
+  <text x="271" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74c3c">Bit collisions &amp; non-invertible</text>
+  <text x="271" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#f39c12">Random Forests / GBDTs</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="350" y1="140" x2="366" y2="140" stroke="#333" stroke-width="1.5" marker-end="url(#mrs-arr-dark)"/>
+
+  <!-- Card 3: 2D Graphs -->
+  <rect x="370" y="54" width="156" height="172" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="448" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#27ae60">2D Graphs</text>
+  <text x="448" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Atoms &amp; Chemical Bonds</text>
+  <!-- Mini benzene-like graph -->
+  <g transform="translate(448, 126)">
+    <polygon points="-18,-10 0,-20 18,-10 18,10 0,20 -18,10" fill="none" stroke="#333" stroke-width="1.5"/>
+    <line x1="18" y1="-10" x2="34" y2="-18" stroke="#333" stroke-width="1.5"/>
+    <circle cx="-18" cy="-10" r="5" fill="#3498db"/>
+    <circle cx="0" cy="-20" r="5" fill="#3498db"/>
+    <circle cx="18" cy="-10" r="5" fill="#3498db"/>
+    <circle cx="18" cy="10" r="5" fill="#3498db"/>
+    <circle cx="0" cy="20" r="5" fill="#3498db"/>
+    <circle cx="-18" cy="10" r="5" fill="#3498db"/>
+    <circle cx="34" cy="-18" r="5.5" fill="#e74c3c"/>
+    <text x="34" y="-15" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#fff">O</text>
+  </g>
+  <text x="448" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Explicit bonding topology</text>
+  <text x="448" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Permutation-invariant</text>
+  <text x="448" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74c3c">Misses 3D conformers</text>
+  <text x="448" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">MPNNs / Graph Nets</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="527" y1="140" x2="543" y2="140" stroke="#333" stroke-width="1.5" marker-end="url(#mrs-arr-dark)"/>
+
+  <!-- Card 4: 3D Conformers -->
+  <rect x="547" y="54" width="157" height="172" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.6"/>
+  <text x="625" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#9b59b6">3D Conformers</text>
+  <text x="625" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Coordinates &amp; Chirality</text>
+  <!-- 3D tetrahedral motif -->
+  <g transform="translate(625, 126)">
+    <!-- Dashed back bond -->
+    <line x1="0" y1="0" x2="-24" y2="-16" stroke="#666" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <!-- Plain bond up -->
+    <line x1="0" y1="0" x2="0" y2="-24" stroke="#333" stroke-width="1.6"/>
+    <!-- Wedge bond front-right -->
+    <polygon points="0,0 24,14 19,20" fill="#333"/>
+    <!-- Plain bond front-left -->
+    <line x1="0" y1="0" x2="-22" y2="16" stroke="#333" stroke-width="1.6"/>
+    <!-- Central chiral carbon -->
+    <circle cx="0" cy="0" r="7" fill="#9b59b6"/>
+    <text x="0" y="3" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#fff">C*</text>
+    <!-- Substituents -->
+    <circle cx="0" cy="-24" r="5" fill="#e74c3c"/>
+    <circle cx="-24" cy="-16" r="4.5" fill="#27ae60"/>
+    <circle cx="23" cy="17" r="5.5" fill="#3498db"/>
+    <circle cx="-22" cy="16" r="5" fill="#f39c12"/>
+  </g>
+  <text x="625" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Exact 3D positions (x, y, z)</text>
+  <text x="625" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Distinguishes mirror isomers</text>
+  <text x="625" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74c3c">Conformer search is costly</text>
+  <text x="625" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#9b59b6">SE(3)-Equivariant Nets</text>
+
+  <!-- Spectrum progress bar -->
+  <line x1="40" y1="246" x2="680" y2="246" stroke="#3498db" stroke-width="2.2" marker-end="url(#mrs-arr-blue)"/>
+  <text x="110" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#3498db">Faster screening &amp; lookup</text>
+  <text x="360" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Increasing Geometric &amp; Physical Fidelity</text>
+  <text x="612" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#9b59b6">Richer binding &amp; quantum detail</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">No single molecular representation wins every task in computational chemistry</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Match the encoding to the physics, using fingerprints for rapid library search and 3D graphs when shape and chirality decide activity</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="mf-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="mf-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Matched Filtering Extracts a Known Pulse Buried Deep in Noise</text>
+
+  <!-- TOP-LEFT: Known Target Template s[n] -->
+  <rect x="18" y="36" width="212" height="106" rx="8" fill="#3498db" fill-opacity="0.08" stroke="#3498db" stroke-width="1.3"/>
+  <text x="124" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#3498db">Known Target Chirp s[n]</text>
+  <line x1="34" y1="98" x2="214" y2="98" stroke="#888" stroke-width="1"/>
+  <!-- Clean frequency-swept chirp -->
+  <path d="M 42 98 C 52 70, 62 70, 72 98 C 80 124, 88 124, 96 98 C 102 72, 108 72, 114 98 C 119 122, 124 122, 129 98 C 133 74, 137 74, 141 98 C 144 120, 148 120, 151 98 C 154 78, 157 78, 160 98 C 163 116, 166 116, 169 98 C 172 82, 175 82, 178 98 C 181 112, 184 112, 187 98 C 190 88, 193 88, 196 98" fill="none" stroke="#3498db" stroke-width="2"/>
+  <text x="124" y="133" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Clean pulse shape to search for</text>
+
+  <!-- BOTTOM-LEFT: Received Noisy Recording r[n] -->
+  <rect x="18" y="152" width="212" height="112" rx="8" fill="#e74c3c" fill-opacity="0.08" stroke="#e74c3c" stroke-width="1.3"/>
+  <text x="124" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#e74c3c">Received Recording r[n]</text>
+  <line x1="34" y1="214" x2="214" y2="214" stroke="#888" stroke-width="1"/>
+  <!-- Shaded hidden location -->
+  <rect x="112" y="180" width="52" height="64" rx="3" fill="#f39c12" fill-opacity="0.16" stroke="#f39c12" stroke-width="1" stroke-dasharray="3,2"/>
+  <!-- Noisy waveform -->
+  <polyline points="36,210 42,196 48,229 54,205 60,234 66,188 72,222 78,200 84,231 90,194 96,219 102,238 108,191 114,226 120,185 126,232 132,192 138,236 144,187 150,224 156,195 162,231 168,201 174,228 180,190 186,220 192,235 198,196 204,222 210,206" fill="none" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="124" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Target hidden in strong Gaussian noise</text>
+
+  <!-- Arrows into Matched Filter -->
+  <path d="M 230 92 L 264 134" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#mf-arr-dark)"/>
+  <path d="M 230 206 L 264 168" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#mf-arr-dark)"/>
+
+  <!-- MIDDLE: Matched Filter Correlation Box -->
+  <rect x="268" y="96" width="152" height="108" rx="8" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="344" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#9b59b6">Matched Filter</text>
+  <text x="344" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#333">h[n] = s[L - 1 - n]</text>
+  <line x1="286" y1="146" x2="402" y2="146" stroke="#9b59b6" stroke-width="0.9" stroke-opacity="0.5"/>
+  <text x="344" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">Slides s across r</text>
+  <text x="344" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">taking inner products</text>
+  <text x="344" y="194" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.3" font-weight="bold" fill="#9b59b6">y[n] = (r * h)[n]</text>
+
+  <!-- Arrow to Output -->
+  <line x1="420" y1="150" x2="450" y2="150" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#mf-arr-purple)"/>
+
+  <!-- RIGHT PANEL: Matched Filter Output Peak -->
+  <rect x="456" y="36" width="246" height="228" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="579" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#27ae60">Correlation Output y[n]</text>
+  <text x="579" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.3" fill="#666">Coherent signal adds while noise cancels</text>
+
+  <!-- Axes -->
+  <line x1="472" y1="214" x2="688" y2="214" stroke="#333" stroke-width="1.1" marker-end="url(#mf-arr-dark)"/>
+  <line x1="478" y1="230" x2="478" y2="80" stroke="#333" stroke-width="1.1" marker-end="url(#mf-arr-dark)"/>
+  <text x="691" y="217" font-family="Arial, sans-serif" font-size="8" fill="#333">lag n</text>
+
+  <!-- Detection threshold dashed line -->
+  <line x1="478" y1="126" x2="684" y2="126" stroke="#f39c12" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="680" y="121" text-anchor="end" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c07300">Detection threshold</text>
+
+  <!-- Output trace with sharp huge peak at x=586 -->
+  <polyline points="480,213 488,218 496,207 504,219 512,210 520,221 528,208 536,216 544,209 552,222 560,206 568,224 574,196 580,225 586,92 592,225 598,198 604,223 612,208 620,219 628,211 636,220 644,209 652,217 660,212 668,218 676,210 682,215" fill="none" stroke="#27ae60" stroke-width="2.1"/>
+
+  <!-- Peak highlight dot and callout -->
+  <circle cx="586" cy="92" r="4.2" fill="#e74c3c"/>
+  <rect x="492" y="81" width="84" height="20" rx="4" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1"/>
+  <text x="534" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#e74c3c">Peak SNR at n0</text>
+
+  <!-- Vertical drop line to arrival index -->
+  <line x1="586" y1="214" x2="586" y2="230" stroke="#e74c3c" stroke-width="1.3" stroke-dasharray="2,2"/>
+  <text x="586" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#e74c3c">Detected arrival n0</text>
+
+  <text x="579" y="256" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Used in radar, GPS, Wi-Fi, and neural spikes</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Convolving a noisy signal with a time-reversed target aligns coherent signal energy while random noise cancels out.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">By the Cauchy-Schwarz inequality, the matched filter delivers the highest possible SNR against white Gaussian noise.</text>
+</svg>

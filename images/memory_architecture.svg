@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="mem-arrow" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#666"/>
+    </marker>
+    <marker id="mem-arrow-green" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#27ae60"/>
+    </marker>
+    <marker id="mem-arrow-blue" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#3498db"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" font-size="15" font-weight="bold" fill="#333" text-anchor="middle">Human Memory Architecture: Multi-Store &amp; Working Memory</text>
+
+  <!-- Column 1: Sensory Memory -->
+  <rect x="18" y="46" width="124" height="244" rx="8" fill="#f39c12" fill-opacity="0.10" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="80" y="68" font-size="11.5" font-weight="bold" fill="#f39c12" text-anchor="middle">Sensory Store</text>
+  <text x="80" y="83" font-size="9" fill="#666" text-anchor="middle">Raw high-bandwidth</text>
+
+  <rect x="30" y="98" width="100" height="48" rx="6" fill="#ffffff" stroke="#f39c12" stroke-width="1"/>
+  <text x="80" y="117" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Iconic (Visual)</text>
+  <text x="80" y="132" font-size="8.5" fill="#666" text-anchor="middle">~0.25 - 0.5 sec</text>
+
+  <rect x="30" y="158" width="100" height="48" rx="6" fill="#ffffff" stroke="#f39c12" stroke-width="1"/>
+  <text x="80" y="177" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Echoic (Audio)</text>
+  <text x="80" y="192" font-size="8.5" fill="#666" text-anchor="middle">~2 - 4 sec</text>
+
+  <text x="80" y="232" font-size="8.5" fill="#e74c3c" text-anchor="middle">Unattended info</text>
+  <text x="80" y="244" font-size="8.5" fill="#e74c3c" text-anchor="middle">decays rapidly</text>
+
+  <!-- Arrow Sensory -> Working Memory -->
+  <line x1="142" y1="156" x2="180" y2="156" stroke="#3498db" stroke-width="1.8" marker-end="url(#mem-arrow-blue)"/>
+  <text x="161" y="148" font-size="8.5" font-weight="bold" fill="#3498db" text-anchor="middle">Attention</text>
+
+  <!-- Column 2: Baddeley Working Memory -->
+  <rect x="184" y="46" width="244" height="244" rx="8" fill="#3498db" fill-opacity="0.08" stroke="#3498db" stroke-width="1.5"/>
+  <text x="306" y="68" font-size="11.5" font-weight="bold" fill="#3498db" text-anchor="middle">Working Memory (Baddeley)</text>
+  <text x="306" y="83" font-size="9" fill="#666" text-anchor="middle">Active workspace: ~4 chunks, seconds</text>
+
+  <!-- Central Executive -->
+  <rect x="214" y="94" width="184" height="36" rx="6" fill="#9b59b6" fill-opacity="0.16" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="306" y="110" font-size="10" font-weight="bold" fill="#9b59b6" text-anchor="middle">Central Executive</text>
+  <text x="306" y="123" font-size="8.5" fill="#333" text-anchor="middle">Control, focus &amp; task switching</text>
+
+  <!-- Arrows from Central Executive to 3 slave buffers -->
+  <line x1="252" y1="130" x2="238" y2="152" stroke="#666" stroke-width="1.2" marker-end="url(#mem-arrow)"/>
+  <line x1="306" y1="130" x2="306" y2="152" stroke="#666" stroke-width="1.2" marker-end="url(#mem-arrow)"/>
+  <line x1="360" y1="130" x2="374" y2="152" stroke="#666" stroke-width="1.2" marker-end="url(#mem-arrow)"/>
+
+  <!-- 3 sub-components -->
+  <rect x="194" y="154" width="72" height="66" rx="5" fill="#ffffff" stroke="#3498db" stroke-width="1.2"/>
+  <text x="230" y="172" font-size="8.5" font-weight="bold" fill="#3498db" text-anchor="middle">Phonological</text>
+  <text x="230" y="184" font-size="8.5" font-weight="bold" fill="#3498db" text-anchor="middle">Loop</text>
+  <text x="230" y="200" font-size="8" fill="#666" text-anchor="middle">Inner voice</text>
+  <text x="230" y="211" font-size="8" fill="#666" text-anchor="middle">&amp; speech</text>
+
+  <rect x="270" y="154" width="72" height="66" rx="5" fill="#ffffff" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="306" y="172" font-size="8.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Episodic</text>
+  <text x="306" y="184" font-size="8.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Buffer</text>
+  <text x="306" y="200" font-size="8" fill="#666" text-anchor="middle">Binds chunks</text>
+  <text x="306" y="211" font-size="8" fill="#666" text-anchor="middle">&amp; timeline</text>
+
+  <rect x="346" y="154" width="72" height="66" rx="5" fill="#ffffff" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="382" y="172" font-size="8.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">Visuospatial</text>
+  <text x="382" y="184" font-size="8.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">Sketchpad</text>
+  <text x="382" y="200" font-size="8" fill="#666" text-anchor="middle">Mental map</text>
+  <text x="382" y="211" font-size="8" fill="#666" text-anchor="middle">&amp; imagery</text>
+
+  <!-- LLM parallel callout -->
+  <rect x="196" y="232" width="220" height="44" rx="5" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="306" y="249" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">AI Parallel: Context Window &amp; KV Cache</text>
+  <text x="306" y="264" font-size="8.5" fill="#666" text-anchor="middle">Fast, bounded active state; lost once evicted</text>
+
+  <!-- Bidirectional arrows WM <-> LTM -->
+  <line x1="428" y1="136" x2="478" y2="136" stroke="#27ae60" stroke-width="1.8" marker-end="url(#mem-arrow-green)"/>
+  <text x="453" y="128" font-size="8.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Encode</text>
+
+  <line x1="478" y1="178" x2="428" y2="178" stroke="#3498db" stroke-width="1.8" marker-end="url(#mem-arrow-blue)"/>
+  <text x="453" y="193" font-size="8.5" font-weight="bold" fill="#3498db" text-anchor="middle">Retrieve</text>
+
+  <!-- Column 3: Long-Term Memory -->
+  <rect x="482" y="46" width="220" height="244" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="592" y="68" font-size="11.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Long-Term Memory</text>
+  <text x="592" y="83" font-size="9" fill="#666" text-anchor="middle">Vast capacity, days to lifetime</text>
+
+  <!-- Declarative -->
+  <rect x="494" y="96" width="196" height="86" rx="6" fill="#ffffff" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="592" y="113" font-size="10" font-weight="bold" fill="#27ae60" text-anchor="middle">Declarative (Explicit)</text>
+  <rect x="504" y="122" width="84" height="50" rx="4" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1"/>
+  <text x="546" y="140" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">Episodic</text>
+  <text x="546" y="153" font-size="8" fill="#666" text-anchor="middle">Lived events</text>
+  <text x="546" y="164" font-size="8" fill="#666" text-anchor="middle">&amp; context</text>
+
+  <rect x="596" y="122" width="84" height="50" rx="4" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1"/>
+  <text x="638" y="140" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">Semantic</text>
+  <text x="638" y="153" font-size="8" fill="#666" text-anchor="middle">Facts, rules</text>
+  <text x="638" y="164" font-size="8" fill="#666" text-anchor="middle">&amp; concepts</text>
+
+  <!-- Non-Declarative -->
+  <rect x="494" y="192" width="196" height="86" rx="6" fill="#ffffff" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="592" y="209" font-size="10" font-weight="bold" fill="#9b59b6" text-anchor="middle">Non-Declarative (Implicit)</text>
+  <rect x="504" y="218" width="84" height="50" rx="4" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1"/>
+  <text x="546" y="236" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">Procedural</text>
+  <text x="546" y="249" font-size="8" fill="#666" text-anchor="middle">Motor skills</text>
+  <text x="546" y="260" font-size="8" fill="#666" text-anchor="middle">&amp; habits</text>
+
+  <rect x="596" y="218" width="84" height="50" rx="4" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1"/>
+  <text x="638" y="236" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">Priming &amp;</text>
+  <text x="638" y="249" font-size="8" fill="#666" text-anchor="middle">Conditioning</text>
+  <text x="638" y="260" font-size="8" fill="#666" text-anchor="middle">(unconscious)</text>
+
+  <!-- Takeaway bar -->
+  <rect x="18" y="304" width="684" height="24" rx="6" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1"/>
+  <text x="360" y="320" font-size="10" font-weight="bold" fill="#333" text-anchor="middle">Takeaway: Working memory holds active thoughts; long-term memory stores durable knowledge across distinct systems.</text>
+</svg>

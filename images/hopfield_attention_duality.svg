@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="ha-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#3498db"/>
+    </marker>
+    <marker id="ha-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="370" y="24" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">Mathematical Duality: Modern Hopfield Networks &amp; Transformer Attention</text>
+
+  <!-- Top Row: Modern Hopfield Network -->
+  <rect x="20" y="42" width="700" height="100" rx="10" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.5"/>
+  <text x="36" y="61" font-size="11.5" font-weight="bold" fill="#3498db">Modern Hopfield Network (Associative Memory Retrieval)</text>
+
+  <rect x="36" y="72" width="124" height="56" rx="7" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.4"/>
+  <text x="98" y="94" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">State / Cue xi</text>
+  <text x="98" y="111" font-size="9" fill="#666" text-anchor="middle">Noisy partial pattern</text>
+
+  <line x1="160" y1="100" x2="192" y2="100" stroke="#3498db" stroke-width="1.8" marker-end="url(#ha-blue)"/>
+
+  <rect x="194" y="72" width="154" height="56" rx="7" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.4"/>
+  <text x="271" y="94" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Pattern Similarity</text>
+  <text x="271" y="112" font-size="10" fill="#333" text-anchor="middle">beta * X^T xi</text>
+
+  <line x1="348" y1="100" x2="380" y2="100" stroke="#3498db" stroke-width="1.8" marker-end="url(#ha-blue)"/>
+
+  <rect x="382" y="72" width="136" height="56" rx="7" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.4"/>
+  <text x="450" y="94" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Softmax Weights</text>
+  <text x="450" y="112" font-size="9.5" fill="#333" text-anchor="middle">softmax(beta X^T xi)</text>
+
+  <line x1="518" y1="100" x2="550" y2="100" stroke="#3498db" stroke-width="1.8" marker-end="url(#ha-blue)"/>
+
+  <rect x="552" y="72" width="152" height="56" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="628" y="94" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Retrieved Memory</text>
+  <text x="628" y="112" font-size="9.5" fill="#333" text-anchor="middle">xi^new = X softmax(...)</text>
+
+  <!-- Vertical Equivalence Connectors with clean pill labels -->
+  <line x1="98" y1="142" x2="98" y2="186" stroke="#666" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="58" y="153" width="80" height="20" rx="4" fill="#ffffff" stroke="#666" stroke-width="1"/>
+  <text x="98" y="167" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">xi &lt;=&gt; q</text>
+
+  <line x1="271" y1="142" x2="271" y2="186" stroke="#666" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="190" y="153" width="162" height="20" rx="4" fill="#ffffff" stroke="#666" stroke-width="1"/>
+  <text x="271" y="167" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">beta &lt;=&gt; 1/sqrt(d_k), X &lt;=&gt; K</text>
+
+  <line x1="450" y1="142" x2="450" y2="186" stroke="#666" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="388" y="153" width="124" height="20" rx="4" fill="#ffffff" stroke="#666" stroke-width="1"/>
+  <text x="450" y="167" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">Identical Gibbs weights</text>
+
+  <line x1="628" y1="142" x2="628" y2="186" stroke="#666" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <rect x="562" y="153" width="132" height="20" rx="4" fill="#ffffff" stroke="#666" stroke-width="1"/>
+  <text x="628" y="167" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">X &lt;=&gt; V (projected)</text>
+
+  <!-- Bottom Row: Transformer Self-Attention -->
+  <rect x="20" y="186" width="700" height="100" rx="10" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="36" y="205" font-size="11.5" font-weight="bold" fill="#9b59b6">Transformer Scaled Dot-Product Self-Attention (Chapter 07)</text>
+
+  <rect x="36" y="216" width="124" height="56" rx="7" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="98" y="238" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Query Vector q</text>
+  <text x="98" y="255" font-size="9" fill="#666" text-anchor="middle">Current token cue</text>
+
+  <line x1="160" y1="244" x2="192" y2="244" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#ha-purple)"/>
+
+  <rect x="194" y="216" width="154" height="56" rx="7" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.4"/>
+  <text x="271" y="238" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Scaled Dot Product</text>
+  <text x="271" y="256" font-size="10" fill="#333" text-anchor="middle">(1 / sqrt(d_k)) * K^T q</text>
+
+  <line x1="348" y1="244" x2="380" y2="244" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#ha-purple)"/>
+
+  <rect x="382" y="216" width="136" height="56" rx="7" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.4"/>
+  <text x="450" y="238" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Attention Scores</text>
+  <text x="450" y="256" font-size="9.5" fill="#333" text-anchor="middle">softmax(K^T q / sqrt(d_k))</text>
+
+  <line x1="518" y1="244" x2="550" y2="244" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#ha-purple)"/>
+
+  <rect x="552" y="216" width="152" height="56" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="628" y="238" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Context Output</text>
+  <text x="628" y="256" font-size="9.5" fill="#333" text-anchor="middle">V softmax(K^T q / sqrt(d_k))</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="18" y="298" width="704" height="28" rx="6" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.2"/>
+  <text x="370" y="316" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Takeaway: One Transformer self-attention step is mathematically identical to one-step Modern Hopfield memory retrieval.</text>
+</svg>

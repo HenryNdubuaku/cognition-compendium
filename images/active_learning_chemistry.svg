@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="alc-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="alc-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="alc-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+    <marker id="alc-arr-orange" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#f39c12"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Uncertainty-Guided Active Learning in Drug Discovery</text>
+
+  <!-- Top Left: Virtual Library -->
+  <rect x="20" y="42" width="152" height="72" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.6"/>
+  <text x="96" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">Virtual Library</text>
+  <text x="96" y="77" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Millions of unlabelled</text>
+  <text x="96" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">candidate molecules</text>
+  <text x="96" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Cheap to score in silico</text>
+
+  <!-- Arrow Library -> Surrogate -->
+  <line x1="173" y1="78" x2="212" y2="78" stroke="#3498db" stroke-width="1.8" marker-end="url(#alc-arr-blue)"/>
+
+  <!-- Top Center: Probabilistic Surrogate -->
+  <rect x="216" y="42" width="212" height="72" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.6"/>
+  <text x="322" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">Probabilistic Surrogate</text>
+  <text x="322" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Gaussian Process or Ensemble</text>
+  <text x="322" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Predicts mean mu(x) &amp; error sigma(x)</text>
+  <text x="322" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Knows what it does not know</text>
+
+  <!-- Arrow Surrogate -> Acquisition -->
+  <line x1="429" y1="78" x2="468" y2="78" stroke="#333" stroke-width="1.8" marker-end="url(#alc-arr-dark)"/>
+
+  <!-- Top Right: Acquisition Function -->
+  <rect x="472" y="42" width="228" height="72" rx="8" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.6"/>
+  <text x="586" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#f39c12">Acquisition Function</text>
+  <text x="586" y="77" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#333">UCB(x) = mu(x) + beta * sigma(x)</text>
+  <text x="586" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Balances high potency (exploit)</text>
+  <text x="586" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#666">with high uncertainty (explore)</text>
+
+  <!-- Arrow Acquisition -> Wet Lab (down) -->
+  <path d="M 586,115 L 586,156" fill="none" stroke="#f39c12" stroke-width="1.8" marker-end="url(#alc-arr-orange)"/>
+  <text x="646" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#f39c12">Top-k batch</text>
+
+  <!-- Bottom Right: Wet-Lab Assay -->
+  <rect x="472" y="160" width="228" height="92" rx="8" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.6"/>
+  <text x="586" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#e74c3c">Synthesis &amp; Wet-Lab Assay</text>
+  <text x="586" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.4" fill="#333">Synthesise &amp; measure small batch</text>
+  <text x="586" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.4" fill="#333">Potency, solubility, metabolism</text>
+  <text x="586" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74c3c">Slow &amp; expensive per compound</text>
+  <text x="586" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Appends labelled pairs (x, y)</text>
+
+  <!-- Feedback Arrow Wet Lab -> Surrogate (left then up) -->
+  <path d="M 471,206 L 322,206 L 322,118" fill="none" stroke="#27ae60" stroke-width="2" marker-end="url(#alc-arr-green)"/>
+  <rect x="336" y="193" width="122" height="24" rx="4" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1"/>
+  <text x="397" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">Retrain with new data</text>
+
+  <!-- Bottom Left: Miniature GP Uncertainty Plot -->
+  <rect x="20" y="136" width="266" height="122" rx="8" fill="#fff" stroke="#333" stroke-width="1.2"/>
+  <text x="153" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">Surrogate Uncertainty Across Chemical Space</text>
+  <!-- Axes -->
+  <line x1="40" y1="236" x2="270" y2="236" stroke="#666" stroke-width="1"/>
+  <line x1="40" y1="162" x2="40" y2="236" stroke="#666" stroke-width="1"/>
+  <!-- Uncertainty band -->
+  <path d="M 42,216 Q 72,190 95,204 Q 130,218 165,174 Q 205,152 245,186 L 266,182 L 266,226 L 245,222 Q 205,212 165,202 Q 130,226 95,214 Q 72,218 42,226 Z" fill="#9b59b6" fill-opacity="0.18"/>
+  <!-- Mean curve -->
+  <path d="M 42,221 Q 72,204 95,209 Q 130,222 165,188 Q 205,182 245,204 L 266,204" fill="none" stroke="#9b59b6" stroke-width="2"/>
+  <!-- Measured points -->
+  <circle cx="52" cy="218" r="3.5" fill="#3498db"/>
+  <circle cx="95" cy="209" r="3.5" fill="#3498db"/>
+  <circle cx="132" cy="220" r="3.5" fill="#3498db"/>
+  <circle cx="165" cy="188" r="3.5" fill="#3498db"/>
+  <!-- Next query star/dot -->
+  <circle cx="206" cy="164" r="5" fill="#f39c12" stroke="#333" stroke-width="1"/>
+  <text x="206" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#f39c12">Next pick</text>
+  <text x="92" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#3498db">Measured molecules</text>
+  <text x="218" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#9b59b6">High mu + sigma</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Active learning turns scarce lab experiments into a targeted search instead of blind high-throughput screening</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">By pairing predictions with calibrated uncertainty, each synthesis round discovers hits while shrinking the model blind spots</text>
+</svg>

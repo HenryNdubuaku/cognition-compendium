@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="frs-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="frs-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Regime Shifts, Fat-Tailed Returns, and Purged Cross-Validation</text>
+
+  <!-- Top Left: Non-Stationarity and Volatility Clustering -->
+  <rect x="16" y="34" width="346" height="128" rx="8" fill="#3498db" fill-opacity="0.05" stroke="#3498db" stroke-width="1.2"/>
+  <text x="189" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#333">Regime Shifts and Volatility Clustering</text>
+
+  <!-- Regime Shaded Bands -->
+  <rect x="30" y="58" width="110" height="84" fill="#27ae60" fill-opacity="0.10"/>
+  <rect x="140" y="58" width="102" height="84" fill="#e74c3c" fill-opacity="0.12"/>
+  <rect x="242" y="58" width="108" height="84" fill="#9b59b6" fill-opacity="0.10"/>
+
+  <!-- Zero line -->
+  <line x1="30" y1="100" x2="350" y2="100" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Return series path: calm -> wild crisis cluster -> medium drift -->
+  <polyline fill="none" stroke="#27ae60" stroke-width="1.5"
+    points="32,100 40,96 48,104 56,97 64,102 72,95 80,103 88,98 96,105 104,96 112,102 120,97 128,101 136,96 140,100"/>
+  <polyline fill="none" stroke="#e74c3c" stroke-width="1.7"
+    points="140,100 147,72 154,132 161,66 168,136 175,78 182,126 189,62 196,138 203,75 210,128 217,82 224,122 232,86 242,100"/>
+  <polyline fill="none" stroke="#9b59b6" stroke-width="1.5"
+    points="242,100 250,91 258,108 266,93 274,110 282,90 290,106 298,94 306,109 314,92 322,107 330,94 338,105 348,96"/>
+
+  <text x="85" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">Calm Regime</text>
+  <text x="191" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">Crisis Shock</text>
+  <text x="296" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#9b59b6">New Regime</text>
+  <text x="189" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Large moves arrive in bursts rather than independent draws over time</text>
+
+  <!-- Top Right: Gaussian vs Fat-Tailed Student-t -->
+  <rect x="376" y="34" width="328" height="128" rx="8" fill="#e74c3c" fill-opacity="0.05" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="540" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#333">Fat-Tailed Returns vs Gaussian Assumption</text>
+
+  <!-- Axes -->
+  <line x1="400" y1="138" x2="684" y2="138" stroke="#333" stroke-width="1.2"/>
+  <line x1="542" y1="60" x2="542" y2="138" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Gaussian Curve (Blue dashed) -->
+  <path d="M 412,138 C 460,138 492,126 510,98 C 524,74 532,68 542,68 C 552,68 560,74 574,98 C 592,126 624,138 672,138"
+        fill="none" stroke="#3498db" stroke-width="1.8" stroke-dasharray="5,3"/>
+
+  <!-- Fat-Tailed Student-t Curve (Red solid, sharper peak + heavier tails) -->
+  <path d="M 404,132 C 446,129 484,122 508,108 C 526,95 534,58 542,58 C 550,58 558,95 576,108 C 600,122 638,129 680,132"
+        fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="2"/>
+
+  <!-- Callout to fat left tail -->
+  <line x1="448" y1="100" x2="430" y2="127" stroke="#e74c3c" stroke-width="1.3" marker-end="url(#frs-arr-red)"/>
+  <text x="448" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">Heavy Crash Tail</text>
+  <text x="448" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Extreme drops recur</text>
+
+  <!-- Legend -->
+  <line x1="588" y1="70" x2="608" y2="70" stroke="#e74c3c" stroke-width="2"/>
+  <text x="613" y="73" font-family="Arial, sans-serif" font-size="8.5" fill="#e74c3c">Real Returns (t)</text>
+  <line x1="588" y1="84" x2="608" y2="84" stroke="#3498db" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="613" y="87" font-family="Arial, sans-serif" font-size="8.5" fill="#3498db">Gaussian</text>
+  <text x="540" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">5-sigma market crashes happen in years rather than millennia</text>
+
+  <!-- Middle-Bottom Panel: Purged & Embargoed Cross-Validation -->
+  <rect x="16" y="172" width="688" height="94" rx="8" fill="#27ae60" fill-opacity="0.06" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="360" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#333">Purged and Embargoed Cross-Validation (Preventing Temporal Leakage)</text>
+
+  <!-- Timeline blocks -->
+  <rect x="34" y="202" width="180" height="32" rx="5" fill="#3498db" fill-opacity="0.18" stroke="#3498db" stroke-width="1.4"/>
+  <text x="124" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#3498db">Training Set (Past)</text>
+
+  <rect x="218" y="202" width="70" height="32" rx="5" fill="#e74c3c" fill-opacity="0.22" stroke="#e74c3c" stroke-width="1.4"/>
+  <text x="253" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">Purged</text>
+  <text x="253" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#333">Overlap</text>
+
+  <rect x="292" y="202" width="150" height="32" rx="5" fill="#27ae60" fill-opacity="0.22" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="367" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Validation / Test Fold</text>
+
+  <rect x="446" y="202" width="76" height="32" rx="5" fill="#f39c12" fill-opacity="0.24" stroke="#f39c12" stroke-width="1.4"/>
+  <text x="484" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#f39c12">Embargo</text>
+  <text x="484" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#333">Decay Buffer</text>
+
+  <rect x="526" y="202" width="160" height="32" rx="5" fill="#3498db" fill-opacity="0.18" stroke="#3498db" stroke-width="1.4"/>
+  <text x="606" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#3498db">Training Set (Later)</text>
+
+  <!-- Explanations below blocks -->
+  <text x="253" y="251" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74c3c">Drop labels spanning into test</text>
+  <text x="484" y="251" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#f39c12">Drop correlated post-test window</text>
+  <text x="606" y="251" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Time flows left to right</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="276" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Financial regimes shift suddenly and produce fat-tailed shocks that break naive i.i.d. assumptions.</text>
+  <text x="360" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Purging overlapping labels and adding a post-test embargo keeps backtests honest by blocking hidden future leakage.</text>
+</svg>

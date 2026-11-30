@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Exact Hardware Gradients via the Parameter-Shift Rule</text>
+
+  <!-- Left Panel Curve Plot -->
+  <rect x="18" y="34" width="382" height="232" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.3"/>
+  <text x="209" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#21618c">Why a Macroscopic pi/2 Shift Gives the Exact Slope</text>
+
+  <!-- Axes -->
+  <line x1="48" y1="158" x2="380" y2="158" stroke="#666" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+  <line x1="62" y1="242" x2="62" y2="66" stroke="#666" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+  <text x="382" y="172" text-anchor="end" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">theta</text>
+  <text x="72" y="74" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">f(theta) = &lt;H&gt;</text>
+
+  <!-- Smooth cosine-like wave f(theta) = 56 * sin(x) across x in [72..368] -->
+  <!-- Peak near x=284 (y=98), trough near x=132 (y=218), inflection at x=208 (y=158) -->
+  <!-- Wait let's use exact sin wave: x0=62, period=304 (pi/2 = 76px). Let theta = 188 (angle -0.35 rad), theta-pi/2 = 112, theta+pi/2 = 264 -->
+  <!-- At x=62 (t=-pi): y=158; x=138 (t=-pi/2): y=214; x=214 (t=0): y=158; x=290 (t=pi/2): y=102; x=366 (t=pi): y=158 -->
+  <path d="M 62 158 C 88 196, 112 214, 138 214 C 164 214, 188 194, 214 158 C 240 122, 264 102, 290 102 C 316 102, 340 120, 366 158" fill="none" stroke="#3498db" stroke-width="2.4"/>
+
+  <!-- Pick theta at x=240 (t = 26/76 * pi/2 = 0.537 rad -> sin=0.512 -> y=129) -->
+  <!-- theta - pi/2 at x=164 (t = -1.033 rad -> sin=-0.859 -> y=206) -->
+  <!-- theta + pi/2 at x=316 (t = +2.108 rad -> sin=+0.859 -> y=110) -->
+  <!-- Tangent slope at x=240: cos(0.537) = 0.859. In px: dy/dx = -56 * (pi/152) * 0.859 = -0.994 -->
+  <!-- Wait chord from (164, 206) to (316, 110): dy = -96, dx = 152, slope = -0.632 (scaled by 2/pi vs tangent, exact equality is (f(+)-f(-))/2 = cos(t)!) -->
+
+  <!-- Vertical drop lines -->
+  <line x1="164" y1="206" x2="164" y2="158" stroke="#f39c12" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="240" y1="129" x2="240" y2="158" stroke="#333" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="316" y1="110" x2="316" y2="158" stroke="#e74c3c" stroke-width="1.1" stroke-dasharray="3,2"/>
+
+  <!-- Exact tangent line at theta (x=240, y=129, slope -0.99) -->
+  <line x1="204" y1="165" x2="278" y2="91" stroke="#27ae60" stroke-width="2.2"/>
+  <text x="278" y="85" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1e8449">Exact tangent df/dtheta</text>
+
+  <!-- Shifted points and connecting dashed secant -->
+  <line x1="164" y1="206" x2="316" y2="110" stroke="#9b59b6" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="164" cy="206" r="4.5" fill="#f39c12" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="240" cy="129" r="4.5" fill="#333" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="316" cy="110" r="4.5" fill="#e74c3c" stroke="#ffffff" stroke-width="1.2"/>
+
+  <!-- Labels for x positions -->
+  <text x="164" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#b9770e">theta - pi/2</text>
+  <text x="240" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#333">theta</text>
+  <text x="316" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#c0392b">theta + pi/2</text>
+
+  <!-- Vertical gap indicator -->
+  <text x="112" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#b9770e">f(theta - pi/2)</text>
+  <text x="346" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#c0392b">f(theta + pi/2)</text>
+  <text x="209" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.4" fill="#555">For sin(theta) + c, exact slope equals (f(theta+pi/2) - f(theta-pi/2)) / 2</text>
+
+  <!-- Right Top Card Parameter Shift Formula -->
+  <rect x="414" y="34" width="288" height="110" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="558" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#6c3483">Two Circuit Runs per Parameter</text>
+  <rect x="428" y="62" width="260" height="30" rx="5" fill="#ffffff" stroke="#9b59b6" stroke-width="1"/>
+  <text x="558" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">df/dtheta = 0.5 [ f(theta + pi/2) - f(theta - pi/2) ]</text>
+  <text x="558" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Uses the exact same circuit with shifted angle</text>
+  <text x="558" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.4" fill="#555">Unbiased analytical gradient on real QPU hardware</text>
+
+  <!-- Right Bottom Card Finite Difference vs Parameter Shift -->
+  <rect x="414" y="156" width="288" height="110" rx="8" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.4"/>
+  <text x="558" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#b9770e">Noise Robustness on Real Chips</text>
+
+  <rect x="426" y="184" width="128" height="70" rx="6" fill="#ffffff" stroke="#e74c3c" stroke-width="1"/>
+  <text x="490" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#c0392b">Finite Difference</text>
+  <text x="490" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#333">Tiny step eps = 1e-4</text>
+  <text x="490" y="229" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Dividing by eps blows</text>
+  <text x="490" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#c0392b">up shot noise by 1/eps</text>
+
+  <rect x="562" y="184" width="128" height="70" rx="6" fill="#ffffff" stroke="#27ae60" stroke-width="1"/>
+  <text x="626" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#1e8449">Parameter Shift</text>
+  <text x="626" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#333">Wide step s = pi/2</text>
+  <text x="626" y="229" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#555">Zero truncation bias</text>
+  <text x="626" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.1" fill="#1e8449">Resists finite shot noise</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="18" y="276" width="684" height="34" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Because Pauli-generated rotations create sinusoidal expectations, a +/- pi/2 shift gives the exact derivative</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Unlike classical backprop, no intermediate states are stored, costing 2P circuit evaluations per gradient step.</text>
+</svg>

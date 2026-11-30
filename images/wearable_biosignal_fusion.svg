@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="fus-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="fus-arr-red" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#e74c3c"/>
+    </marker>
+    <marker id="fus-arr-amber" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#f39c12"/>
+    </marker>
+    <marker id="fus-arr-green" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#333">Multimodal Wearable Biosignal Fusion, Edge AI, and Closed-Loop Actuation</text>
+
+  <!-- Stage 1: Wearable Sensor Streams -->
+  <rect x="16" y="36" width="146" height="58" rx="8" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="89" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#c0392b">Optical &amp; Cardiac</text>
+  <text x="89" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Wrist PPG + 1-lead ECG</text>
+  <text x="89" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Vulnerable to arm motion</text>
+
+  <rect x="16" y="102" width="146" height="58" rx="8" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="89" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#b9770e">3-Axis IMU Reference</text>
+  <text x="89" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Step cadence &amp; posture</text>
+  <text x="89" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Tracks exact motion noise</text>
+
+  <rect x="16" y="168" width="146" height="58" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="89" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#1e8449">Electrochemical CGM</text>
+  <text x="89" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Interstitial glucose stream</text>
+  <text x="89" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">5-15 min lag + meal logs</text>
+
+  <!-- Arrows Stage 1 -> Stage 2 -->
+  <line x1="162" y1="65" x2="188" y2="65" stroke="#e74c3c" stroke-width="1.6" marker-end="url(#fus-arr-red)"/>
+  <line x1="162" y1="131" x2="188" y2="131" stroke="#f39c12" stroke-width="1.6" marker-end="url(#fus-arr-amber)"/>
+  <line x1="162" y1="197" x2="188" y2="197" stroke="#27ae60" stroke-width="1.6" marker-end="url(#fus-arr-green)"/>
+
+  <!-- Stage 2: Fusion & Denoising -->
+  <rect x="190" y="36" width="146" height="190" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.5"/>
+  <text x="263" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#21618c">Adaptive Fusion</text>
+
+  <rect x="200" y="64" width="126" height="46" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#3498db" stroke-width="1"/>
+  <text x="263" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">LMS Artefact Filter</text>
+  <text x="263" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">Subtracts correlated IMU</text>
+  <text x="263" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">motion from wrist PPG</text>
+
+  <rect x="200" y="118" width="126" height="44" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#3498db" stroke-width="1"/>
+  <text x="263" y="133" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Lag &amp; Drift Compensation</text>
+  <text x="263" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">Models diffusion delay</text>
+  <text x="263" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">and sensor biofouling</text>
+
+  <rect x="200" y="170" width="126" height="46" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#3498db" stroke-width="1"/>
+  <text x="263" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Multi-Rate Alignment</text>
+  <text x="263" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">Syncs 250 Hz ECG with</text>
+  <text x="263" y="209" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">5 min CGM &amp; SQI scores</text>
+
+  <!-- Arrow Stage 2 -> Stage 3 -->
+  <line x1="336" y1="131" x2="362" y2="131" stroke="#333" stroke-width="1.8" marker-end="url(#fus-arr-dark)"/>
+
+  <!-- Stage 3: Physiological AI & Edge Models -->
+  <rect x="364" y="36" width="162" height="190" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="445" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#6c3483">Physiological AI Stack</text>
+
+  <rect x="374" y="64" width="142" height="48" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#9b59b6" stroke-width="1"/>
+  <text x="445" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Always-On Edge Triage</text>
+  <text x="445" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">Quantised 1D CNN &amp; SNN</text>
+  <text x="445" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#6c3483">Milliwatt wearable budget</text>
+
+  <rect x="374" y="120" width="142" height="46" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#9b59b6" stroke-width="1"/>
+  <text x="445" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Foundation Encoders</text>
+  <text x="445" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">Masked waveform pretraining</text>
+  <text x="445" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">AFib, sleep, sepsis warning</text>
+
+  <rect x="374" y="174" width="142" height="42" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#9b59b6" stroke-width="1"/>
+  <text x="445" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Horizon Forecasting</text>
+  <text x="445" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">30 min hypoglycaemia risk</text>
+  <text x="445" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">from CGM + insulin history</text>
+
+  <!-- Arrow Stage 3 -> Stage 4 -->
+  <line x1="526" y1="131" x2="552" y2="131" stroke="#333" stroke-width="1.8" marker-end="url(#fus-arr-dark)"/>
+
+  <!-- Stage 4: Decisions & Closed-Loop Actuation -->
+  <rect x="554" y="36" width="150" height="190" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="629" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1e8449">Closed-Loop Action</text>
+
+  <rect x="564" y="64" width="130" height="46" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#27ae60" stroke-width="1"/>
+  <text x="629" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Clinical Decision Alert</text>
+  <text x="629" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">Calibrated AFib &amp; ICU</text>
+  <text x="629" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">sepsis escalation</text>
+
+  <rect x="564" y="118" width="130" height="50" rx="5" fill="#27ae60" fill-opacity="0.18" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="629" y="133" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1e8449">Artificial Pancreas</text>
+  <text x="629" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#333">MPC / RL micro-dosing</text>
+  <text x="629" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#333">Guards insulin-on-board</text>
+
+  <rect x="564" y="176" width="130" height="40" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#27ae60" stroke-width="1"/>
+  <text x="629" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">User Guidance</text>
+  <text x="629" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.7" fill="#666">Early rescue carb prompt</text>
+
+  <!-- Closed-Loop Feedback Arrow underneath -->
+  <path d="M 629 226 L 629 250 L 89 250 L 89 229" fill="none" stroke="#27ae60" stroke-width="2" marker-end="url(#fus-arr-green)"/>
+  <rect x="176" y="240" width="368" height="19" rx="9" fill="#ffffff" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="360" y="252.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" fill="#1e8449">Closed-Loop Physiology Feedback (insulin delivery or behaviour alters next reading)</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="272" width="688" height="38" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#333">Fusing motion references with biosensors separates real physiology from everyday movement noise.</text>
+  <text x="360" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#666">Tiny on-device models enable private, multi-day monitoring and safe closed-loop therapies such as insulin delivery.</text>
+</svg>

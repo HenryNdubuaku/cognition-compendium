@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="vn-arr-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#e74c3c"/>
+    </marker>
+    <marker id="vn-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+    <marker id="vn-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Von Neumann GPU Architecture vs Neuromorphic Co-Located Architecture</text>
+
+  <!-- LEFT PANEL: Von Neumann -->
+  <rect x="18" y="36" width="326" height="226" rx="10" fill="#e74c3c" fill-opacity="0.06" stroke="#e74c3c" stroke-width="1.4"/>
+  <text x="181" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#e74c3c">Von Neumann Accelerator (GPU / CPU)</text>
+
+  <!-- Off-Chip Memory -->
+  <rect x="52" y="68" width="258" height="50" rx="8" fill="#f39c12" fill-opacity="0.16" stroke="#f39c12" stroke-width="1.6"/>
+  <text x="181" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#333">Off-Chip Memory (HBM / DRAM)</text>
+  <text x="181" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">Stores weights W and activations X</text>
+
+  <!-- Memory Bus Bottleneck -->
+  <line x1="140" y1="118" x2="140" y2="168" stroke="#e74c3c" stroke-width="2.4" marker-end="url(#vn-arr-red)"/>
+  <line x1="222" y1="170" x2="222" y2="120" stroke="#e74c3c" stroke-width="2.4" marker-end="url(#vn-arr-red)"/>
+  <rect x="74" y="131" width="214" height="26" rx="5" fill="#ffffff" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="181" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#e74c3c">Von Neumann Memory Wall</text>
+  <text x="181" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">100x to 1,000x more energy than arithmetic</text>
+
+  <!-- Compute Cores -->
+  <rect x="52" y="172" width="258" height="58" rx="8" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.6"/>
+  <text x="181" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3498db">Dense Compute Array (Tensor Cores)</text>
+  <text x="181" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#333">Global synchronous clock fires every tick</text>
+  <text x="181" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Dense MAC (Multiply + Add) even on zeros</text>
+
+  <text x="181" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">300 W to 700 W per chip</text>
+
+  <!-- RIGHT PANEL: Neuromorphic -->
+  <rect x="376" y="36" width="326" height="226" rx="10" fill="#27ae60" fill-opacity="0.06" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="539" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#27ae60">Neuromorphic Chip (Brain-Inspired)</text>
+
+  <!-- 4 Co-located Cores in a 2x2 Mesh -->
+  <!-- Core 1 (Top-Left) -->
+  <rect x="396" y="68" width="124" height="66" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="458" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Neurosynaptic Core 1</text>
+  <rect x="404" y="90" width="52" height="36" rx="5" fill="#f39c12" fill-opacity="0.2" stroke="#f39c12" stroke-width="1.1"/>
+  <text x="430" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">Local</text>
+  <text x="430" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Synapses</text>
+  <rect x="462" y="90" width="50" height="36" rx="5" fill="#3498db" fill-opacity="0.2" stroke="#3498db" stroke-width="1.1"/>
+  <text x="487" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">LIF</text>
+  <text x="487" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">AC only</text>
+
+  <!-- Core 2 (Top-Right) -->
+  <rect x="558" y="68" width="124" height="66" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="620" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Neurosynaptic Core 2</text>
+  <rect x="566" y="90" width="52" height="36" rx="5" fill="#f39c12" fill-opacity="0.2" stroke="#f39c12" stroke-width="1.1"/>
+  <text x="592" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">Local</text>
+  <text x="592" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Synapses</text>
+  <rect x="624" y="90" width="50" height="36" rx="5" fill="#3498db" fill-opacity="0.2" stroke="#3498db" stroke-width="1.1"/>
+  <text x="649" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">LIF</text>
+  <text x="649" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">AC only</text>
+
+  <!-- Core 3 (Bottom-Left) -->
+  <rect x="396" y="166" width="124" height="66" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="458" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Neurosynaptic Core 3</text>
+  <rect x="404" y="188" width="52" height="36" rx="5" fill="#f39c12" fill-opacity="0.2" stroke="#f39c12" stroke-width="1.1"/>
+  <text x="430" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">Local</text>
+  <text x="430" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Synapses</text>
+  <rect x="462" y="188" width="50" height="36" rx="5" fill="#3498db" fill-opacity="0.2" stroke="#3498db" stroke-width="1.1"/>
+  <text x="487" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">LIF</text>
+  <text x="487" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">AC only</text>
+
+  <!-- Core 4 (Bottom-Right) -->
+  <rect x="558" y="166" width="124" height="66" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="620" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Neurosynaptic Core 4</text>
+  <rect x="566" y="188" width="52" height="36" rx="5" fill="#f39c12" fill-opacity="0.2" stroke="#f39c12" stroke-width="1.1"/>
+  <text x="592" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">Local</text>
+  <text x="592" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Synapses</text>
+  <rect x="624" y="188" width="50" height="36" rx="5" fill="#3498db" fill-opacity="0.2" stroke="#3498db" stroke-width="1.1"/>
+  <text x="649" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">LIF</text>
+  <text x="649" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">AC only</text>
+
+  <!-- Sparse AER Spike Mesh Connections -->
+  <line x1="520" y1="101" x2="554" y2="101" stroke="#9b59b6" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#vn-arr-purple)"/>
+  <line x1="458" y1="134" x2="458" y2="162" stroke="#9b59b6" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#vn-arr-purple)"/>
+  <line x1="620" y1="134" x2="620" y2="162" stroke="#9b59b6" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#vn-arr-purple)"/>
+  <line x1="520" y1="199" x2="554" y2="199" stroke="#9b59b6" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#vn-arr-purple)"/>
+  <rect x="476" y="140" width="126" height="19" rx="4" fill="#ffffff" stroke="#9b59b6" stroke-width="1.1"/>
+  <text x="539" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#9b59b6">Sparse AER Spike Router</text>
+
+  <text x="539" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Milliwatts to ~20 W (event-driven)</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Shuttling weights across off-chip memory dominates GPU energy by orders of magnitude.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Neuromorphic hardware co-locates synaptic SRAM beside each neuron and spends power only when sparse spikes arrive.</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Long-Range Gene Regulation and Sub-Quadratic Genomic Architectures</text>
+
+  <!-- Top panel: 3D Chromatin Loop -->
+  <rect x="16" y="36" width="688" height="84" rx="8" fill="#3498db" fill-opacity="0.08" stroke="#3498db" stroke-width="1.2"/>
+  <text x="360" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#3498db">Why Genomic Sequence Models Need Ultra-Long Context</text>
+
+  <!-- Linear DNA baseline -->
+  <line x1="40" y1="98" x2="680" y2="98" stroke="#666" stroke-width="3"/>
+  <!-- Enhancer block -->
+  <rect x="64" y="88" width="96" height="20" rx="4" fill="#e74c3c" fill-opacity="0.85"/>
+  <text x="112" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">Enhancer Switch</text>
+  <!-- Non-coding spacer label -->
+  <text x="330" y="113" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">100,000+ base pairs of intervening non-coding DNA</text>
+  <!-- Promoter + Gene blocks -->
+  <rect x="492" y="88" width="66" height="20" rx="4" fill="#f39c12" fill-opacity="0.9"/>
+  <text x="525" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#fff">Promoter</text>
+  <rect x="562" y="88" width="102" height="20" rx="4" fill="#27ae60" fill-opacity="0.88"/>
+  <text x="613" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">Target Gene</text>
+
+  <!-- 3D Chromatin Looping Arc -->
+  <path d="M 112 88 C 160 52, 470 52, 522 86" fill="none" stroke="#e74c3c" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-red)"/>
+  <rect x="242" y="58" width="176" height="17" rx="4" fill="#fff" fill-opacity="0.92" stroke="#e74c3c" stroke-width="1"/>
+  <text x="330" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c0392b">3D chromatin loop activates gene</text>
+
+  <!-- Architecture Comparison Cards -->
+  <!-- Card 1: Vanilla Transformer -->
+  <rect x="16" y="132" width="218" height="128" rx="8" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.3"/>
+  <text x="125" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#c0392b">Standard Transformer</text>
+  <rect x="30" y="159" width="190" height="24" rx="5" fill="#fff" fill-opacity="0.92" stroke="#e74c3c" stroke-width="1"/>
+  <text x="125" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#333">Complexity O(L^2) attention</text>
+  <text x="125" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Context ~0.5 to 4 kb</text>
+  <text x="125" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Dense all-to-all matrix explodes</text>
+  <text x="125" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">in GPU memory on long DNA</text>
+  <text x="125" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#c0392b">Blind to distant enhancers</text>
+
+  <!-- Card 2: Enformer -->
+  <rect x="251" y="132" width="218" height="128" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.3"/>
+  <text x="360" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#3498db">Enformer Hybrid CNN + Attn</text>
+  <rect x="265" y="159" width="190" height="24" rx="5" fill="#fff" fill-opacity="0.92" stroke="#3498db" stroke-width="1"/>
+  <text x="360" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#333">Pools 128 bp bins then attends</text>
+  <text x="360" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Context ~200 kb window</text>
+  <text x="360" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Convolutions compress motifs first</text>
+  <text x="360" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Transformer links bins across 100 kb</text>
+  <text x="360" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#2980b9">Strong gene-expression predictor</text>
+
+  <!-- Card 3: HyenaDNA and Evo -->
+  <rect x="486" y="132" width="218" height="128" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="595" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#9b59b6">HyenaDNA &amp; Evo (Sub-Quadratic)</text>
+  <rect x="500" y="159" width="190" height="24" rx="5" fill="#fff" fill-opacity="0.92" stroke="#9b59b6" stroke-width="1"/>
+  <text x="595" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#333">O(L log L) FFT convs &amp; SSMs</text>
+  <text x="595" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Context 1,000 kb+ (megabase)</text>
+  <text x="595" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Single-nucleotide resolution</text>
+  <text x="595" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">No lossy k-mer token pooling</text>
+  <text x="595" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#8e44ad">Generative genome-scale modelling</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="272" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Genomic switches operate across hundreds of kilobases yet depend on single-letter mutations</text>
+  <text x="360" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Hierarchical pooling and sub-quadratic convolutions bridge megabase reach with base-pair precision.</text>
+</svg>

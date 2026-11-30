@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="stft-arr-dark" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#333">Fixed STFT Time-Frequency Grids vs Multi-Resolution Wavelet Tiling</text>
+
+  <!-- PANEL 1 Short-Window STFT -->
+  <rect x="14" y="36" width="220" height="226" rx="8" fill="#3498db" fill-opacity="0.08" stroke="#3498db" stroke-width="1.3"/>
+  <text x="124" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#21618c">1. Short-Window STFT</text>
+  <text x="124" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">Tall narrow tiles everywhere</text>
+
+  <!-- Grid 1 (8 time cols x 3 freq rows, x=44..212 width=168 -> 21px each, y=82..202 height=120 -> 40px each) -->
+  <rect x="44" y="82" width="168" height="120" fill="#ffffff" stroke="#3498db" stroke-width="1.2"/>
+  <g stroke="#3498db" stroke-width="0.9" stroke-opacity="0.75">
+    <!-- Vertical lines -->
+    <line x1="65" y1="82" x2="65" y2="202"/>
+    <line x1="86" y1="82" x2="86" y2="202"/>
+    <line x1="107" y1="82" x2="107" y2="202"/>
+    <line x1="128" y1="82" x2="128" y2="202"/>
+    <line x1="149" y1="82" x2="149" y2="202"/>
+    <line x1="170" y1="82" x2="170" y2="202"/>
+    <line x1="191" y1="82" x2="191" y2="202"/>
+    <!-- Horizontal lines -->
+    <line x1="44" y1="122" x2="212" y2="122"/>
+    <line x1="44" y1="162" x2="212" y2="162"/>
+  </g>
+  <!-- Highlight one tile -->
+  <rect x="107" y="122" width="21" height="40" fill="#3498db" fill-opacity="0.28" stroke="#21618c" stroke-width="1.4"/>
+  <!-- Axes Panel 1 -->
+  <line x1="44" y1="202" x2="218" y2="202" stroke="#333" stroke-width="1.2" marker-end="url(#stft-arr-dark)"/>
+  <line x1="44" y1="202" x2="44" y2="75" stroke="#333" stroke-width="1.2" marker-end="url(#stft-arr-dark)"/>
+  <text x="128" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">Time t</text>
+  <text x="30" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333" transform="rotate(-90 30 144)">Frequency f</text>
+
+  <!-- Caption Panel 1 -->
+  <rect x="26" y="224" width="196" height="30" rx="5" fill="#ffffff" stroke="#3498db" stroke-width="0.9"/>
+  <text x="124" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">Crisp timing (small Delta t)</text>
+  <text x="124" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Blurs closely spaced low pitches</text>
+
+  <!-- PANEL 2 Long-Window STFT -->
+  <rect x="250" y="36" width="220" height="226" rx="8" fill="#f39c12" fill-opacity="0.09" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="360" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#b9770e">2. Long-Window STFT</text>
+  <text x="360" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">Wide flat tiles everywhere</text>
+
+  <!-- Grid 2 (3 time cols x 8 freq rows, x=280..448 width=168 -> 56px each, y=82..202 height=120 -> 15px each) -->
+  <rect x="280" y="82" width="168" height="120" fill="#ffffff" stroke="#f39c12" stroke-width="1.2"/>
+  <g stroke="#f39c12" stroke-width="0.9" stroke-opacity="0.8">
+    <!-- Vertical lines -->
+    <line x1="336" y1="82" x2="336" y2="202"/>
+    <line x1="392" y1="82" x2="392" y2="202"/>
+    <!-- Horizontal lines -->
+    <line x1="280" y1="97" x2="448" y2="97"/>
+    <line x1="280" y1="112" x2="448" y2="112"/>
+    <line x1="280" y1="127" x2="448" y2="127"/>
+    <line x1="280" y1="142" x2="448" y2="142"/>
+    <line x1="280" y1="157" x2="448" y2="157"/>
+    <line x1="280" y1="172" x2="448" y2="172"/>
+    <line x1="280" y1="187" x2="448" y2="187"/>
+  </g>
+  <!-- Highlight one tile -->
+  <rect x="336" y="142" width="56" height="15" fill="#f39c12" fill-opacity="0.32" stroke="#b9770e" stroke-width="1.4"/>
+  <!-- Axes Panel 2 -->
+  <line x1="280" y1="202" x2="454" y2="202" stroke="#333" stroke-width="1.2" marker-end="url(#stft-arr-dark)"/>
+  <line x1="280" y1="202" x2="280" y2="75" stroke="#333" stroke-width="1.2" marker-end="url(#stft-arr-dark)"/>
+  <text x="364" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">Time t</text>
+  <text x="266" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333" transform="rotate(-90 266 144)">Frequency f</text>
+
+  <!-- Caption Panel 2 -->
+  <rect x="262" y="224" width="196" height="30" rx="5" fill="#ffffff" stroke="#f39c12" stroke-width="0.9"/>
+  <text x="360" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#b9770e">Sharp pitch (small Delta f)</text>
+  <text x="360" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Smears sudden high-frequency hits</text>
+
+  <!-- PANEL 3 Wavelet Multi-Resolution -->
+  <rect x="486" y="36" width="220" height="226" rx="8" fill="#27ae60" fill-opacity="0.09" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="596" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#1e8449">3. Wavelet Transform (CWT / DWT)</text>
+  <text x="596" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">Adaptive aspect ratio by scale</text>
+
+  <!-- Grid 3 Dyadic tiling (x=516..684 width=168, y=82..202 height=120)
+       Band 1 (Top high freq): y=82..142 (h=60), 8 cols (w=21) -> area 1260
+       Band 2 (Mid freq): y=142..172 (h=30), 4 cols (w=42) -> area 1260
+       Band 3 (Low-mid freq): y=172..187 (h=15), 2 cols (w=84) -> area 1260
+       Band 4 (Very low freq): y=187..202 (h=15), 1 col (w=168) -> approx base -->
+  <rect x="516" y="82" width="168" height="120" fill="#ffffff" stroke="#27ae60" stroke-width="1.2"/>
+  <g stroke="#27ae60" stroke-width="0.95" stroke-opacity="0.85">
+    <!-- Horizontal octave dividers -->
+    <line x1="516" y1="142" x2="684" y2="142"/>
+    <line x1="516" y1="172" x2="684" y2="172"/>
+    <line x1="516" y1="187" x2="684" y2="187"/>
+    <!-- Top band 8 cols (y=82..142) -->
+    <line x1="537" y1="82" x2="537" y2="142"/>
+    <line x1="558" y1="82" x2="558" y2="142"/>
+    <line x1="579" y1="82" x2="579" y2="142"/>
+    <line x1="600" y1="82" x2="600" y2="142"/>
+    <line x1="621" y1="82" x2="621" y2="142"/>
+    <line x1="642" y1="82" x2="642" y2="142"/>
+    <line x1="663" y1="82" x2="663" y2="142"/>
+    <!-- Mid band 4 cols (y=142..172) -->
+    <line x1="558" y1="142" x2="558" y2="172"/>
+    <line x1="600" y1="142" x2="600" y2="172"/>
+    <line x1="642" y1="142" x2="642" y2="172"/>
+    <!-- Low-mid band 2 cols (y=172..187) -->
+    <line x1="600" y1="172" x2="600" y2="187"/>
+  </g>
+  <!-- Highlight high-freq narrow tile and low-freq wide tile -->
+  <rect x="600" y="82" width="21" height="60" fill="#e74c3c" fill-opacity="0.25" stroke="#e74c3c" stroke-width="1.3"/>
+  <rect x="516" y="172" width="84" height="15" fill="#9b59b6" fill-opacity="0.28" stroke="#9b59b6" stroke-width="1.3"/>
+  <!-- Mini labels inside highlight -->
+  <text x="610" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#c0392b">Burst</text>
+  <text x="558" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.8" font-weight="bold" fill="#6c3483">Slow wave</text>
+
+  <!-- Axes Panel 3 -->
+  <line x1="516" y1="202" x2="690" y2="202" stroke="#333" stroke-width="1.2" marker-end="url(#stft-arr-dark)"/>
+  <line x1="516" y1="202" x2="516" y2="75" stroke="#333" stroke-width="1.2" marker-end="url(#stft-arr-dark)"/>
+  <text x="600" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">Time t</text>
+  <text x="502" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333" transform="rotate(-90 502 144)">Frequency f</text>
+
+  <!-- Caption Panel 3 -->
+  <rect x="498" y="224" width="196" height="30" rx="5" fill="#ffffff" stroke="#27ae60" stroke-width="0.9"/>
+  <text x="596" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#1e8449">Equal area, adaptive shape</text>
+  <text x="596" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Fine time up high, fine pitch down low</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="14" y="274" width="692" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#333">Every tile obeys the Gabor uncertainty bound (Delta t x Delta f &gt;= 1 / 4pi) and cannot shrink in both directions.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.7" fill="#555">Wavelets reshape each tile by frequency, resolving brief high-frequency clicks alongside slow low-frequency rhythms.</text>
+</svg>

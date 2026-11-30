@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="pc-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#3498db"/>
+    </marker>
+    <marker id="pc-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#e74c3c"/>
+    </marker>
+    <marker id="pc-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="370" y="24" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">Predictive Coding Hierarchy: Top-Down Predictions &amp; Bottom-Up Errors</text>
+
+  <!-- Left Side: 3-Layer Cortical Hierarchy -->
+  <!-- Layer l+1 (Top / Higher Representation) -->
+  <rect x="28" y="46" width="396" height="62" rx="8" fill="#9b59b6" fill-opacity="0.08" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="44" y="65" font-size="10.5" font-weight="bold" fill="#9b59b6">Layer l+1 (Higher-Level Belief)</text>
+  <rect x="44" y="72" width="150" height="28" rx="5" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.2"/>
+  <text x="119" y="90" font-size="10" fill="#333" text-anchor="middle">Value neurons: x_(l+1)</text>
+  <rect x="246" y="72" width="164" height="28" rx="5" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="328" y="90" font-size="10" fill="#333" text-anchor="middle">Error neurons: eps_(l+1)</text>
+
+  <!-- Arrows between Layer l+1 and Layer l -->
+  <line x1="172" y1="108" x2="172" y2="138" stroke="#3498db" stroke-width="2" marker-end="url(#pc-blue)"/>
+  <text x="164" y="127" font-size="9" font-weight="bold" fill="#3498db" text-anchor="end">Pred. f(W_(l+1) x_(l+1))</text>
+
+  <line x1="306" y1="140" x2="306" y2="110" stroke="#e74c3c" stroke-width="2" marker-end="url(#pc-red)"/>
+  <text x="315" y="127" font-size="9" font-weight="bold" fill="#e74c3c" text-anchor="start">Residual eps_l</text>
+
+  <!-- Layer l (Middle Representation) -->
+  <rect x="28" y="140" width="396" height="62" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.5"/>
+  <text x="44" y="159" font-size="10.5" font-weight="bold" fill="#3498db">Layer l (Intermediate Representation)</text>
+  <rect x="44" y="166" width="150" height="28" rx="5" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.2"/>
+  <text x="119" y="184" font-size="10" fill="#333" text-anchor="middle">Value neurons: x_l</text>
+
+  <!-- Subtraction node inside Layer l -->
+  <circle cx="220" cy="180" r="10" fill="#f39c12" fill-opacity="0.22" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="220" y="184" font-size="12" font-weight="bold" fill="#333" text-anchor="middle">-</text>
+  <line x1="194" y1="180" x2="209" y2="180" stroke="#666" stroke-width="1.2"/>
+  <line x1="230" y1="180" x2="244" y2="180" stroke="#e74c3c" stroke-width="1.2" marker-end="url(#pc-red)"/>
+
+  <rect x="246" y="166" width="164" height="28" rx="5" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="328" y="184" font-size="9.2" fill="#333" text-anchor="middle">eps_l = x_l - f(W_(l+1) x_(l+1))</text>
+
+  <!-- Arrows between Layer l and Layer 0 -->
+  <line x1="172" y1="202" x2="172" y2="232" stroke="#3498db" stroke-width="2" marker-end="url(#pc-blue)"/>
+  <text x="164" y="221" font-size="9" font-weight="bold" fill="#3498db" text-anchor="end">Pred. f(W_l x_l)</text>
+
+  <line x1="306" y1="234" x2="306" y2="204" stroke="#e74c3c" stroke-width="2" marker-end="url(#pc-red)"/>
+  <text x="315" y="221" font-size="9" font-weight="bold" fill="#e74c3c" text-anchor="start">Residual eps_0</text>
+
+  <!-- Layer 0 (Sensory Input) -->
+  <rect x="28" y="234" width="396" height="54" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="44" y="252" font-size="10.5" font-weight="bold" fill="#27ae60">Layer 0 (Sensory Input - Clamped)</text>
+  <rect x="44" y="258" width="150" height="24" rx="5" fill="#27ae60" fill-opacity="0.18" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="119" y="274" font-size="10" fill="#333" text-anchor="middle">Observation: x_0</text>
+  <rect x="246" y="258" width="164" height="24" rx="5" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="328" y="274" font-size="9.5" fill="#333" text-anchor="middle">eps_0 = x_0 - f(W_1 x_1)</text>
+
+  <!-- Right Panel: Two-Timescale Local Dynamics -->
+  <rect x="444" y="46" width="278" height="242" rx="10" fill="#f39c12" fill-opacity="0.06" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="583" y="68" font-size="11.5" font-weight="bold" fill="#333" text-anchor="middle">Two-Timescale Local Energy Minimisation</text>
+
+  <!-- Energy Box -->
+  <rect x="460" y="80" width="246" height="44" rx="6" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="583" y="98" font-size="10" font-weight="bold" fill="#9b59b6" text-anchor="middle">Total Prediction Error Energy</text>
+  <text x="583" y="115" font-size="10.5" fill="#333" text-anchor="middle">E = (1/2) sum_l || eps_l ||^2</text>
+
+  <!-- Phase 1: Inference -->
+  <rect x="460" y="136" width="246" height="66" rx="6" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.2"/>
+  <text x="583" y="153" font-size="10" font-weight="bold" fill="#3498db" text-anchor="middle">1. Fast Inference (Relax Activities x_l)</text>
+  <text x="583" y="170" font-size="9.5" fill="#333" text-anchor="middle">dx_l/dt = -eps_l + (W_l^T eps_(l-1)) * f'</text>
+  <text x="583" y="187" font-size="9" fill="#666" text-anchor="middle">Only adjacent layers communicate locally</text>
+
+  <!-- Phase 2: Learning -->
+  <rect x="460" y="212" width="246" height="64" rx="6" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="583" y="229" font-size="10" font-weight="bold" fill="#27ae60" text-anchor="middle">2. Slow Learning (Local Hebbian Update)</text>
+  <text x="583" y="246" font-size="9.5" fill="#333" text-anchor="middle">dW_l = eta * (eps_(l-1) * f') x_l^T</text>
+  <text x="583" y="263" font-size="9" fill="#666" text-anchor="middle">Approximates exact backprop at equilibrium</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="18" y="300" width="704" height="28" rx="6" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.2"/>
+  <text x="370" y="318" font-size="10.5" font-weight="bold" fill="#333" text-anchor="middle">Takeaway: Cortex transmits predictions downwards and unexplained errors upwards, turning global backprop into local plasticity.</text>
+</svg>

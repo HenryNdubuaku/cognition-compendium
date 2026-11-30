@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="att-arrow" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#666"/>
+    </marker>
+    <marker id="att-arrow-blue" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#3498db"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" font-size="15" font-weight="bold" fill="#333" text-anchor="middle">Models of Selective Attention: Where Is the Bottleneck?</text>
+
+  <!-- Row 1: Broadbent Early Selection -->
+  <rect x="18" y="40" width="684" height="78" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.3"/>
+  <text x="32" y="57" font-size="11" font-weight="bold" fill="#3498db">1. Early Selection (Broadbent, 1958) - All-or-nothing gate before meaning</text>
+
+  <rect x="32" y="66" width="110" height="40" rx="6" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.2"/>
+  <text x="87" y="83" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Sensory Inputs</text>
+  <text x="87" y="96" font-size="8.5" fill="#666" text-anchor="middle">Left &amp; Right ears</text>
+
+  <line x1="142" y1="78" x2="180" y2="78" stroke="#3498db" stroke-width="2" marker-end="url(#att-arrow-blue)"/>
+  <line x1="142" y1="95" x2="180" y2="95" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <rect x="184" y="66" width="132" height="40" rx="6" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="250" y="83" font-size="9.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">Selective Filter</text>
+  <text x="250" y="96" font-size="8.5" fill="#666" text-anchor="middle">Physical cues (pitch/loc)</text>
+
+  <line x1="316" y1="78" x2="362" y2="78" stroke="#3498db" stroke-width="2" marker-end="url(#att-arrow-blue)"/>
+  <text x="339" y="99" font-size="9" font-weight="bold" fill="#e74c3c" text-anchor="middle">X blocked</text>
+
+  <rect x="366" y="66" width="146" height="40" rx="6" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="439" y="83" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Semantic Analysis</text>
+  <text x="439" y="96" font-size="8.5" fill="#666" text-anchor="middle">Attended channel only</text>
+
+  <line x1="512" y1="86" x2="554" y2="86" stroke="#666" stroke-width="1.5" marker-end="url(#att-arrow)"/>
+
+  <rect x="558" y="66" width="130" height="40" rx="6" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="623" y="83" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Awareness</text>
+  <text x="623" y="96" font-size="8.5" fill="#666" text-anchor="middle">&amp; Working Memory</text>
+
+  <!-- Row 2: Treisman Attenuation -->
+  <rect x="18" y="128" width="684" height="78" rx="8" fill="#f39c12" fill-opacity="0.06" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="32" y="145" font-size="11" font-weight="bold" fill="#f39c12">2. Attenuation Model (Treisman, 1964) - Dimmer switch + low-threshold words</text>
+
+  <rect x="32" y="154" width="110" height="40" rx="6" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.2"/>
+  <text x="87" y="171" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Sensory Inputs</text>
+  <text x="87" y="184" font-size="8.5" fill="#666" text-anchor="middle">All streams enter</text>
+
+  <line x1="142" y1="166" x2="180" y2="166" stroke="#3498db" stroke-width="2" marker-end="url(#att-arrow-blue)"/>
+  <line x1="142" y1="183" x2="180" y2="183" stroke="#f39c12" stroke-width="1.5" marker-end="url(#att-arrow)"/>
+
+  <rect x="184" y="154" width="132" height="40" rx="6" fill="#f39c12" fill-opacity="0.15" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="250" y="171" font-size="9.5" font-weight="bold" fill="#f39c12" text-anchor="middle">Attenuator</text>
+  <text x="250" y="184" font-size="8.5" fill="#666" text-anchor="middle">Turns down unattended</text>
+
+  <line x1="316" y1="166" x2="362" y2="166" stroke="#3498db" stroke-width="2" marker-end="url(#att-arrow-blue)"/>
+  <line x1="316" y1="183" x2="362" y2="183" stroke="#f39c12" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#att-arrow)"/>
+
+  <rect x="366" y="154" width="146" height="40" rx="6" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="439" y="171" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Dictionary Unit</text>
+  <text x="439" y="184" font-size="8.5" fill="#666" text-anchor="middle">Low threshold: own name</text>
+
+  <line x1="512" y1="174" x2="554" y2="174" stroke="#666" stroke-width="1.5" marker-end="url(#att-arrow)"/>
+
+  <rect x="558" y="154" width="130" height="40" rx="6" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="623" y="171" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Awareness</text>
+  <text x="623" y="184" font-size="8.5" fill="#666" text-anchor="middle">Cocktail party breakthrough</text>
+
+  <!-- Row 3: Deutsch-Norman Late Selection -->
+  <rect x="18" y="216" width="684" height="78" rx="8" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="32" y="233" font-size="11" font-weight="bold" fill="#9b59b6">3. Late Selection (Deutsch &amp; Norman) - Full semantic analysis before selection</text>
+
+  <rect x="32" y="242" width="110" height="40" rx="6" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.2"/>
+  <text x="87" y="259" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Sensory Inputs</text>
+  <text x="87" y="272" font-size="8.5" fill="#666" text-anchor="middle">All streams pass</text>
+
+  <line x1="142" y1="254" x2="180" y2="254" stroke="#3498db" stroke-width="1.8" marker-end="url(#att-arrow-blue)"/>
+  <line x1="142" y1="271" x2="180" y2="271" stroke="#3498db" stroke-width="1.8" marker-end="url(#att-arrow-blue)"/>
+
+  <rect x="184" y="242" width="146" height="40" rx="6" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="257" y="259" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Semantic Analysis</text>
+  <text x="257" y="272" font-size="8.5" fill="#666" text-anchor="middle">All streams decoded</text>
+
+  <line x1="330" y1="254" x2="366" y2="254" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#att-arrow)"/>
+  <line x1="330" y1="271" x2="366" y2="271" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#att-arrow)"/>
+
+  <rect x="370" y="242" width="142" height="40" rx="6" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="441" y="259" font-size="9.5" font-weight="bold" fill="#e74c3c" text-anchor="middle">Pertinence Filter</text>
+  <text x="441" y="272" font-size="8.5" fill="#666" text-anchor="middle">Selects by relevance</text>
+
+  <line x1="512" y1="262" x2="554" y2="262" stroke="#666" stroke-width="1.5" marker-end="url(#att-arrow)"/>
+
+  <rect x="558" y="242" width="130" height="40" rx="6" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="623" y="259" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Response</text>
+  <text x="623" y="272" font-size="8.5" fill="#666" text-anchor="middle">&amp; Conscious Report</text>
+
+  <!-- Takeaway bar -->
+  <rect x="18" y="306" width="684" height="24" rx="6" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1"/>
+  <text x="360" y="322" font-size="10" font-weight="bold" fill="#333" text-anchor="middle">Takeaway: Under high perceptual load selection happens early; under low load unattended meaning leaks through.</text>
+</svg>

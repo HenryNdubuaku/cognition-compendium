@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="fg-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="fg-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="fg-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="fg-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Real-Time Fraud Detection Combining Streaming Velocity &amp; Graph Neural Networks</text>
+
+  <!-- Stage 1 Live Event -->
+  <rect x="16" y="88" width="96" height="82" rx="8" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.6"/>
+  <text x="64" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#3498db">Live Payment</text>
+  <text x="64" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Card or transfer</text>
+  <text x="64" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Device &amp; IP</text>
+  <text x="64" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Merchant &amp; sum</text>
+  <text x="64" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">0.1% fraud base</text>
+
+  <!-- Split Arrows from Live Event to Velocity (top) and Graph (bottom) -->
+  <path d="M 112,114 L 146,84" fill="none" stroke="#3498db" stroke-width="1.8" marker-end="url(#fg-arr-blue)"/>
+  <path d="M 112,146 L 146,184" fill="none" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#fg-arr-purple)"/>
+
+  <!-- Stage 2A Streaming Velocity Features (Top Middle) -->
+  <rect x="150" y="42" width="286" height="74" rx="8" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.6"/>
+  <text x="293" y="59" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#f39c12">Streaming Velocity Features (Ch 20 Online Store)</text>
+  <rect x="162" y="68" width="84" height="38" rx="5" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="204" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#333">5-min Count</text>
+  <text x="204" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">6 rapid swipes</text>
+
+  <rect x="252" y="68" width="84" height="38" rx="5" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="294" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#333">Spend Spike</text>
+  <text x="294" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">4.8x usual mean</text>
+
+  <rect x="342" y="68" width="84" height="38" rx="5" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="384" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#333">Geo-Velocity</text>
+  <text x="384" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">London -&gt; Lagos</text>
+
+  <!-- Stage 2B Entity Graph & GNN Ring Detection (Bottom Middle) -->
+  <rect x="150" y="128" width="286" height="114" rx="8" fill="#9b59b6" fill-opacity="0.1" stroke="#9b59b6" stroke-width="1.6"/>
+  <text x="293" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#9b59b6">Entity Graph &amp; GNN Message Passing (Ch 14)</text>
+
+  <!-- Innocent Account isolated -->
+  <circle cx="182" cy="186" r="14" fill="#27ae60" fill-opacity="0.2" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="182" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#27ae60">Acct A</text>
+  <rect x="166" y="212" width="32" height="16" rx="3" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1"/>
+  <text x="182" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#333">Dev 1</text>
+  <line x1="182" y1="200" x2="182" y2="212" stroke="#27ae60" stroke-width="1.4"/>
+
+  <!-- Coordinated Fraud Ring Highlight -->
+  <rect x="220" y="153" width="204" height="82" rx="7" fill="#e74c3c" fill-opacity="0.1" stroke="#e74c3c" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <text x="322" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#e74c3c">Hidden Fraud Ring (Shared Infrastructure)</text>
+
+  <!-- Ring Edges -->
+  <line x1="252" y1="184" x2="292" y2="212" stroke="#e74c3c" stroke-width="1.6"/>
+  <line x1="322" y1="184" x2="292" y2="212" stroke="#e74c3c" stroke-width="1.6"/>
+  <line x1="322" y1="184" x2="360" y2="212" stroke="#e74c3c" stroke-width="1.6"/>
+  <line x1="392" y1="184" x2="360" y2="212" stroke="#e74c3c" stroke-width="1.6"/>
+
+  <!-- Ring Accounts -->
+  <circle cx="252" cy="184" r="13" fill="#e74c3c" fill-opacity="0.22" stroke="#e74c3c" stroke-width="1.6"/>
+  <text x="252" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#e74c3c">Acct B</text>
+
+  <circle cx="322" cy="184" r="13" fill="#e74c3c" fill-opacity="0.22" stroke="#e74c3c" stroke-width="1.6"/>
+  <text x="322" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#e74c3c">Acct C</text>
+
+  <circle cx="392" cy="184" r="13" fill="#e74c3c" fill-opacity="0.22" stroke="#e74c3c" stroke-width="1.6"/>
+  <text x="392" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#e74c3c">Acct D</text>
+
+  <!-- Shared Device & IP -->
+  <rect x="266" y="210" width="52" height="18" rx="4" fill="#9b59b6" fill-opacity="0.2" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="292" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.3" font-weight="bold" fill="#333">Shared Dev</text>
+
+  <rect x="334" y="210" width="52" height="18" rx="4" fill="#9b59b6" fill-opacity="0.2" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="360" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.3" font-weight="bold" fill="#333">Shared IP</text>
+
+  <!-- Merge arrows to Risk Scorer -->
+  <path d="M 436,79 L 474,118" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#fg-arr-dark)"/>
+  <path d="M 436,184 L 474,146" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#fg-arr-dark)"/>
+
+  <!-- Stage 3 Real-Time Scorer & Decision Router -->
+  <rect x="478" y="88" width="96" height="82" rx="8" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.8"/>
+  <text x="526" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#3498db">Risk Scorer</text>
+  <text x="526" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">GBDT + GNN</text>
+  <text x="526" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">p(fraud) score</text>
+  <text x="526" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">Under 50 ms</text>
+
+  <!-- Decision Routing Arrows -->
+  <line x1="574" y1="106" x2="604" y2="76" stroke="#27ae60" stroke-width="1.6" marker-end="url(#fg-arr-dark)"/>
+  <line x1="574" y1="129" x2="604" y2="129" stroke="#f39c12" stroke-width="1.6" marker-end="url(#fg-arr-dark)"/>
+  <line x1="574" y1="152" x2="604" y2="182" stroke="#e74c3c" stroke-width="1.6" marker-end="url(#fg-arr-dark)"/>
+
+  <!-- Outcomes -->
+  <rect x="608" y="56" width="96" height="36" rx="6" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="656" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Approve</text>
+  <text x="656" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">low friction</text>
+
+  <rect x="608" y="111" width="96" height="36" rx="6" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.4"/>
+  <text x="656" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#f39c12">Step-Up 2FA</text>
+  <text x="656" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">verify user</text>
+
+  <rect x="608" y="166" width="96" height="36" rx="6" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.4"/>
+  <text x="656" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">Block &amp; Alert</text>
+  <text x="656" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#666">analyst queue</text>
+
+  <!-- Delayed Chargeback Feedback Arrow -->
+  <path d="M 656,204 L 656,256 L 526,256 L 526,174" fill="none" stroke="#e74c3c" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#fg-arr-red)"/>
+  <text x="592" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#e74c3c">Delayed chargeback labels (30-90 days)</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Velocity features catch sudden bursts while GNNs expose mule rings sharing hidden devices or IPs.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">At 0.1% fraud prevalence, Precision-Recall and cost-weighted thresholds replace misleading accuracy.</text>
+</svg>

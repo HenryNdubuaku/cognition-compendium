@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <defs>
+    <marker id="vd-arr-dark" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="vd-arr-green" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#27ae60"/>
+    </marker>
+    <marker id="vd-arr-purple" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#9b59b6"/>
+    </marker>
+    <marker id="vd-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">The Visual Hierarchy: Ventral ("What") &amp; Dorsal ("Where / How") Streams</text>
+
+  <!-- Shared Early Visual Stages -->
+  <!-- Retina -->
+  <rect x="18" y="130" width="76" height="62" rx="8" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.6"/>
+  <text x="56" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">Retina</text>
+  <text x="56" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Centre-surround</text>
+  <text x="56" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">pixels &amp; contrast</text>
+
+  <line x1="94" y1="161" x2="118" y2="161" stroke="#333" stroke-width="1.6" marker-end="url(#vd-arr-dark)"/>
+
+  <!-- LGN -->
+  <rect x="122" y="130" width="72" height="62" rx="8" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.6"/>
+  <text x="158" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#f39c12">LGN</text>
+  <text x="158" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Thalamic</text>
+  <text x="158" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">gating relay</text>
+
+  <line x1="194" y1="161" x2="218" y2="161" stroke="#333" stroke-width="1.6" marker-end="url(#vd-arr-dark)"/>
+
+  <!-- V1 -->
+  <rect x="222" y="124" width="84" height="74" rx="8" fill="#3498db" fill-opacity="0.18" stroke="#3498db" stroke-width="1.8"/>
+  <text x="264" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3498db">V1</text>
+  <text x="264" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Oriented edges</text>
+  <text x="264" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Gabor-like filters</text>
+  <text x="264" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#3498db">(CNN Layer 1)</text>
+
+  <!-- Top-down feedback arrow from V1 to LGN -->
+  <path d="M 244,124 C 228,100 184,100 166,126" fill="none" stroke="#e74c3c" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#vd-arr-red)"/>
+  <text x="204" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#e74c3c">10x feedback</text>
+
+  <!-- Split arrows from V1 to Dorsal (up) and Ventral (down) -->
+  <path d="M 306,144 L 352,92" fill="none" stroke="#27ae60" stroke-width="2" marker-end="url(#vd-arr-green)"/>
+  <path d="M 306,178 L 352,226" fill="none" stroke="#9b59b6" stroke-width="2" marker-end="url(#vd-arr-purple)"/>
+
+  <!-- DORSAL STREAM (Top) -->
+  <rect x="344" y="42" width="360" height="100" rx="8" fill="#27ae60" fill-opacity="0.06" stroke="#27ae60" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="524" y="59" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#27ae60">Dorsal Stream ("Where / How" - Action &amp; Motion)</text>
+
+  <!-- MT / V5 -->
+  <rect x="358" y="68" width="128" height="62" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="422" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#27ae60">MT / V5</text>
+  <text x="422" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Optical flow &amp; speed</text>
+  <text x="422" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">motion direction</text>
+
+  <line x1="486" y1="99" x2="528" y2="99" stroke="#27ae60" stroke-width="1.8" marker-end="url(#vd-arr-green)"/>
+
+  <!-- Posterior Parietal Cortex -->
+  <rect x="534" y="68" width="156" height="62" rx="7" fill="#27ae60" fill-opacity="0.2" stroke="#27ae60" stroke-width="1.8"/>
+  <text x="612" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#27ae60">Parietal Cortex (PPC)</text>
+  <text x="612" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">3D space &amp; attention</text>
+  <text x="612" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">reaching &amp; grasping</text>
+
+  <!-- VENTRAL STREAM (Bottom) -->
+  <rect x="344" y="168" width="360" height="108" rx="8" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="524" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">Ventral Stream ("What" - Object Recognition)</text>
+
+  <!-- V2 / V4 -->
+  <rect x="358" y="196" width="128" height="68" rx="7" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.6"/>
+  <text x="422" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">V2 -&gt; V4</text>
+  <text x="422" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Contours, curvature</text>
+  <text x="422" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">textures &amp; colour</text>
+  <text x="422" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#9b59b6">(Mid CNN / ViT layers)</text>
+
+  <line x1="486" y1="226" x2="528" y2="226" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#vd-arr-purple)"/>
+  <!-- Recurrent feedback between IT and V4 -->
+  <path d="M 534,244 C 516,256 500,256 490,244" fill="none" stroke="#e74c3c" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#vd-arr-red)"/>
+  <text x="510" y="266" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#e74c3c">recurrence</text>
+
+  <!-- IT Cortex -->
+  <rect x="534" y="196" width="156" height="68" rx="7" fill="#9b59b6" fill-opacity="0.22" stroke="#9b59b6" stroke-width="1.8"/>
+  <text x="612" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">IT Cortex</text>
+  <text x="612" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Invariant objects &amp; faces</text>
+  <text x="612" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">pose/scale-invariant ID</text>
+  <text x="612" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#9b59b6">(Deep CNN / ViT layers)</text>
+
+  <!-- Receptive field growth indicator -->
+  <text x="156" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Receptive Field Size &amp; Invariance</text>
+  <line x1="48" y1="246" x2="266" y2="246" stroke="#3498db" stroke-width="2" marker-end="url(#vd-arr-dark)"/>
+  <text x="72" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Small, local</text>
+  <text x="240" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Large, semantic</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="292" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Key Intuition: Primate vision builds a hierarchy from edges (V1) to invariant objects (IT) like deep CNNs,</text>
+  <text x="360" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">but enriches it with massive top-down feedback, lateral recurrence, and a parallel dorsal stream for action.</text>
+</svg>

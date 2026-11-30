@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Grover Amplitude Amplification as Two Reflections</text>
+
+  <!-- Left Panel Geometric Rotation -->
+  <rect x="18" y="34" width="322" height="232" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.3"/>
+  <text x="179" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#21618c">2D Subspace Rotation Toward Target |w&gt;</text>
+
+  <!-- Axes -->
+  <line x1="72" y1="226" x2="72" y2="66" stroke="#333" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <line x1="72" y1="196" x2="294" y2="196" stroke="#333" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <text x="80" y="74" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#1e8449">|w&gt; (Target)</text>
+  <text x="242" y="212" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#555">|s_perp&gt; (Others)</text>
+
+  <!-- Quarter circle guide -->
+  <path d="M 192 196 A 120 120 0 0 0 72 76" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Initial vector |s> at angle 16 deg -->
+  <line x1="72" y1="196" x2="187" y2="163" stroke="#3498db" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="193" y="166" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#21618c">|s&gt; (angle theta)</text>
+
+  <!-- Reflected vector O_w |s> at angle -16 deg -->
+  <line x1="72" y1="196" x2="187" y2="229" stroke="#e74c3c" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arr-red)"/>
+  <text x="193" y="234" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#c0392b">O_w |s&gt; (-theta)</text>
+
+  <!-- Rotated vector G |s> at angle 48 deg -->
+  <line x1="72" y1="196" x2="152" y2="107" stroke="#27ae60" stroke-width="2.4" marker-end="url(#arr-green)"/>
+  <text x="158" y="106" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#1e8449">G |s&gt; (angle 3 theta)</text>
+
+  <!-- Curved step arrows -->
+  <path d="M 155 173 Q 166 196, 155 219" fill="none" stroke="#e74c3c" stroke-width="1.2" marker-end="url(#arr-red)"/>
+  <text x="167" y="191" font-family="Arial, sans-serif" font-size="7.8" fill="#c0392b">1. Oracle</text>
+  <path d="M 140 215 Q 162 162, 128 134" fill="none" stroke="#27ae60" stroke-width="1.3" marker-end="url(#arr-green)"/>
+  <text x="139" y="142" font-family="Arial, sans-serif" font-size="7.8" fill="#1e8449">2. Diffuser (+2 theta)</text>
+
+  <text x="179" y="256" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Each step rotates by 2 theta, reaching |w&gt; in O(sqrt(N))</text>
+
+  <!-- Right Panel 3 Bar Evolution Stages -->
+  <!-- Stage 1 Uniform -->
+  <rect x="356" y="34" width="346" height="72" rx="8" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.3"/>
+  <text x="529" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#21618c">1. Initial Uniform Superposition (N = 8)</text>
+  <line x1="376" y1="90" x2="682" y2="90" stroke="#666" stroke-width="1"/>
+  <line x1="376" y1="74" x2="682" y2="74" stroke="#f39c12" stroke-width="1.1" stroke-dasharray="4,2"/>
+  <rect x="386" y="74" width="22" height="16" fill="#3498db"/>
+  <rect x="422" y="74" width="22" height="16" fill="#3498db"/>
+  <rect x="458" y="74" width="22" height="16" fill="#3498db"/>
+  <rect x="494" y="74" width="22" height="16" fill="#3498db"/>
+  <rect x="530" y="74" width="22" height="16" fill="#3498db"/>
+  <rect x="566" y="74" width="22" height="16" fill="#9b59b6"/>
+  <rect x="602" y="74" width="22" height="16" fill="#3498db"/>
+  <rect x="638" y="74" width="22" height="16" fill="#3498db"/>
+  <text x="577" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#6c3483">target</text>
+  <text x="676" y="71" text-anchor="end" font-family="Arial, sans-serif" font-size="7.8" fill="#b9770e">mean</text>
+
+  <!-- Stage 2 Oracle Flip -->
+  <rect x="356" y="114" width="346" height="72" rx="8" fill="#e74c3c" fill-opacity="0.10" stroke="#e74c3c" stroke-width="1.3"/>
+  <text x="529" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#c0392b">2. Oracle Flips Target Sign (Phase Inversion)</text>
+  <line x1="376" y1="162" x2="682" y2="162" stroke="#666" stroke-width="1"/>
+  <line x1="376" y1="150" x2="682" y2="150" stroke="#f39c12" stroke-width="1.1" stroke-dasharray="4,2"/>
+  <rect x="386" y="146" width="22" height="16" fill="#3498db"/>
+  <rect x="422" y="146" width="22" height="16" fill="#3498db"/>
+  <rect x="458" y="146" width="22" height="16" fill="#3498db"/>
+  <rect x="494" y="146" width="22" height="16" fill="#3498db"/>
+  <rect x="530" y="146" width="22" height="16" fill="#3498db"/>
+  <rect x="566" y="162" width="22" height="16" fill="#e74c3c"/>
+  <rect x="602" y="146" width="22" height="16" fill="#3498db"/>
+  <rect x="638" y="146" width="22" height="16" fill="#3498db"/>
+  <text x="676" y="147" text-anchor="end" font-family="Arial, sans-serif" font-size="7.8" fill="#b9770e">lower mean</text>
+
+  <!-- Stage 3 Inversion About the Mean -->
+  <rect x="356" y="194" width="346" height="72" rx="8" fill="#27ae60" fill-opacity="0.10" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="529" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#1e8449">3. Diffusion Inverts Amplitudes About Mean</text>
+  <line x1="376" y1="256" x2="682" y2="256" stroke="#666" stroke-width="1"/>
+  <rect x="386" y="248" width="22" height="8" fill="#3498db"/>
+  <rect x="422" y="248" width="22" height="8" fill="#3498db"/>
+  <rect x="458" y="248" width="22" height="8" fill="#3498db"/>
+  <rect x="494" y="248" width="22" height="8" fill="#3498db"/>
+  <rect x="530" y="248" width="22" height="8" fill="#3498db"/>
+  <rect x="566" y="217" width="22" height="39" fill="#27ae60"/>
+  <rect x="602" y="248" width="22" height="8" fill="#3498db"/>
+  <rect x="638" y="248" width="22" height="8" fill="#3498db"/>
+  <text x="634" y="232" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#1e8449">amplified!</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="18" y="276" width="684" height="34" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Grover's search pairs a phase-flip oracle with inversion about the mean to boost target probability quadratically</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Too many iterations rotate past |w&gt;, so stopping near (pi/4) sqrt(N) steps maximises measurement success.</text>
+</svg>

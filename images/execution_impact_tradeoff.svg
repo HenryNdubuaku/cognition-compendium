@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="eit-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="eit-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Almgren-Chriss Optimal Execution Frontier and Trading Schedules</text>
+
+  <!-- Left Panel: Execution Efficient Frontier -->
+  <rect x="16" y="34" width="340" height="232" rx="8" fill="#3498db" fill-opacity="0.05" stroke="#3498db" stroke-width="1.2"/>
+  <text x="186" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#333">Impact Cost vs Timing Risk Frontier</text>
+
+  <!-- Axes -->
+  <line x1="56" y1="232" x2="334" y2="232" stroke="#333" stroke-width="1.3" marker-end="url(#eit-arr-dark)"/>
+  <line x1="56" y1="232" x2="56" y2="66" stroke="#333" stroke-width="1.3" marker-end="url(#eit-arr-dark)"/>
+  <text x="196" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Execution Cost Variance (Price Risk)</text>
+  <text x="34" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333" transform="rotate(-90 34 150)">Expected Impact Cost E[C]</text>
+
+  <!-- Convex Frontier Curve -->
+  <path d="M 80,82 C 92,148 134,192 204,208 C 254,218 292,220 322,222"
+        fill="none" stroke="#3498db" stroke-width="2.5"/>
+
+  <!-- Infeasible region hint -->
+  <text x="112" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#999">Infeasible</text>
+
+  <!-- Three Marked Strategies -->
+  <circle cx="83" cy="94" r="5" fill="#e74c3c" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="94" y="92" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">Aggressive (Fast)</text>
+  <text x="94" y="103" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Huge slippage, low drift risk</text>
+
+  <circle cx="150" cy="184" r="5.5" fill="#27ae60" stroke="#ffffff" stroke-width="1.4"/>
+  <text x="162" y="176" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">Optimal Almgren-Chriss</text>
+  <text x="162" y="187" font-family="Arial, sans-serif" font-size="7.5" fill="#555">Minimises E[C] + lambda*Var(C)</text>
+
+  <circle cx="298" cy="220" r="5" fill="#f39c12" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="292" y="206" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#f39c12">Patient TWAP</text>
+  <text x="292" y="216" text-anchor="end" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Low impact, high volatility risk</text>
+
+  <!-- Right Panel: Inventory Liquidation Trajectories -->
+  <rect x="372" y="34" width="332" height="232" rx="8" fill="#9b59b6" fill-opacity="0.05" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="538" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#333">Remaining Shares x(t) Across Execution Horizon</text>
+
+  <!-- Axes -->
+  <line x1="412" y1="232" x2="684" y2="232" stroke="#333" stroke-width="1.3" marker-end="url(#eit-arr-dark)"/>
+  <line x1="412" y1="232" x2="412" y2="66" stroke="#333" stroke-width="1.3" marker-end="url(#eit-arr-dark)"/>
+  <text x="548" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Trading Time t (0 to T)</text>
+  <text x="392" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333" transform="rotate(-90 392 150)">Remaining Inventory x(t)</text>
+
+  <!-- Start label -->
+  <text x="404" y="84" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">X0</text>
+  <text x="676" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">T</text>
+
+  <!-- TWAP straight diagonal (dashed grey) -->
+  <line x1="412" y1="80" x2="674" y2="232" stroke="#666" stroke-width="1.8" stroke-dasharray="5,3"/>
+
+  <!-- VWAP S-shaped (faster open & close, slower midday, purple) -->
+  <path d="M 412,80 C 446,116 474,136 538,154 C 602,172 642,194 674,232"
+        fill="none" stroke="#9b59b6" stroke-width="2"/>
+
+  <!-- Risk-Averse Almgren-Chriss front-loaded curve (red) -->
+  <path d="M 412,80 C 438,148 488,198 558,218 C 608,229 646,231 674,232"
+        fill="none" stroke="#e74c3c" stroke-width="2.3"/>
+
+  <!-- Legend box -->
+  <rect x="524" y="64" width="164" height="60" rx="5" fill="#ffffff" stroke="#ccc" stroke-width="1"/>
+  <line x1="534" y1="78" x2="554" y2="78" stroke="#666" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="560" y="81" font-family="Arial, sans-serif" font-size="8.5" fill="#333">TWAP (constant pace)</text>
+  <line x1="534" y1="95" x2="554" y2="95" stroke="#9b59b6" stroke-width="2"/>
+  <text x="560" y="98" font-family="Arial, sans-serif" font-size="8.5" fill="#9b59b6">VWAP (volume-matched)</text>
+  <line x1="534" y1="112" x2="554" y2="112" stroke="#e74c3c" stroke-width="2.2"/>
+  <text x="560" y="115" font-family="Arial, sans-serif" font-size="8.5" fill="#e74c3c">Almgren-Chriss (high risk)</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="276" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Trading too fast triggers severe market impact, while trading too slowly leaves you exposed to adverse price swings.</text>
+  <text x="360" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Almgren-Chriss front-loads liquidation smoothly in proportion to volatility and risk aversion to sit on the efficient frontier.</text>
+</svg>

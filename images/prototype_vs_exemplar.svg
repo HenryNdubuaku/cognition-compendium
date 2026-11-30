@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3498db"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <rect width="720" height="330" fill="#ffffff"/>
+  <text x="360" y="24" fill="#333" font-size="15" font-weight="bold" text-anchor="middle">Prototype Theory vs Exemplar Theory in Feature Space</text>
+
+  <!-- Left Panel -->
+  <rect x="20" y="38" width="330" height="244" rx="10" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.5"/>
+  <text x="185" y="58" fill="#3498db" font-size="13" font-weight="bold" text-anchor="middle">Prototype Theory (Centroid)</text>
+  <text x="185" y="73" fill="#666" font-size="10" text-anchor="middle">Category summarised by one average vector μ_c</text>
+
+  <!-- Left coordinate axes -->
+  <line x1="48" y1="252" x2="325" y2="252" stroke="#999" stroke-width="1.2"/>
+  <line x1="48" y1="252" x2="48" y2="90" stroke="#999" stroke-width="1.2"/>
+  <text x="188" y="268" fill="#666" font-size="10" text-anchor="middle">Feature 1 (e.g., Size)</text>
+  <text x="35" y="172" fill="#666" font-size="10" text-anchor="middle" transform="rotate(-90 35 172)">Feature 2 (e.g., Wingspan)</text>
+
+  <!-- Typicality concentric rings around Prototype A -->
+  <circle cx="132" cy="145" r="56" fill="none" stroke="#3498db" stroke-width="1" stroke-dasharray="3,3" opacity="0.45"/>
+  <circle cx="132" cy="145" r="30" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1" stroke-dasharray="3,3" opacity="0.7"/>
+
+  <!-- Linear Voronoi boundary -->
+  <line x1="252" y1="92" x2="155" y2="250" stroke="#333" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="236" y="106" fill="#333" font-size="9" font-weight="bold">Linear boundary</text>
+
+  <!-- Category A faint past memories (discarded) -->
+  <circle cx="88" cy="118" r="4" fill="#3498db" opacity="0.35"/>
+  <circle cx="105" cy="135" r="4" fill="#3498db" opacity="0.35"/>
+  <circle cx="118" cy="112" r="4" fill="#3498db" opacity="0.35"/>
+  <circle cx="145" cy="128" r="4" fill="#3498db" opacity="0.35"/>
+  <circle cx="95" cy="158" r="4" fill="#3498db" opacity="0.35"/>
+  <!-- Second subcluster of A (e.g., flightless birds) -->
+  <circle cx="188" cy="218" r="4" fill="#3498db" opacity="0.35"/>
+  <circle cx="204" cy="228" r="4" fill="#3498db" opacity="0.35"/>
+  <circle cx="176" cy="232" r="4" fill="#3498db" opacity="0.35"/>
+
+  <!-- Category B faint past memories -->
+  <circle cx="258" cy="182" r="4" fill="#27ae60" opacity="0.35"/>
+  <circle cx="282" cy="175" r="4" fill="#27ae60" opacity="0.35"/>
+  <circle cx="270" cy="204" r="4" fill="#27ae60" opacity="0.35"/>
+  <circle cx="295" cy="196" r="4" fill="#27ae60" opacity="0.35"/>
+  <circle cx="246" cy="212" r="4" fill="#27ae60" opacity="0.35"/>
+
+  <!-- Prototype stars -->
+  <polygon points="132,135 135,142 142,142 136,147 138,154 132,150 126,154 128,147 122,142 129,142" fill="#3498db" stroke="#ffffff" stroke-width="1"/>
+  <text x="132" y="166" fill="#3498db" font-size="10" font-weight="bold" text-anchor="middle">μ_A</text>
+
+  <polygon points="270,184 273,191 280,191 274,196 276,203 270,199 264,203 266,196 260,191 267,191" fill="#27ae60" stroke="#ffffff" stroke-width="1"/>
+  <text x="272" y="216" fill="#27ae60" font-size="10" font-weight="bold" text-anchor="middle">μ_B</text>
+
+  <!-- Query point x* -->
+  <rect x="190" y="200" width="9" height="9" fill="#e74c3c" stroke="#333" stroke-width="1" transform="rotate(45 194.5 204.5)"/>
+  <line x1="194" y1="204" x2="266" y2="195" stroke="#e74c3c" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <text x="200" y="195" fill="#e74c3c" font-size="10" font-weight="bold">x*</text>
+  <text x="115" y="244" fill="#e74c3c" font-size="9">Misclassified (closer to μ_B!)</text>
+
+  <!-- Right Panel -->
+  <rect x="370" y="38" width="330" height="244" rx="10" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="535" y="58" fill="#9b59b6" font-size="13" font-weight="bold" text-anchor="middle">Exemplar Theory (Stored Instances)</text>
+  <text x="535" y="73" fill="#666" font-size="10" text-anchor="middle">Similarity summed over all remembered examples</text>
+
+  <!-- Right coordinate axes -->
+  <line x1="398" y1="252" x2="675" y2="252" stroke="#999" stroke-width="1.2"/>
+  <line x1="398" y1="252" x2="398" y2="90" stroke="#999" stroke-width="1.2"/>
+  <text x="538" y="268" fill="#666" font-size="10" text-anchor="middle">Feature 1 (e.g., Size)</text>
+  <text x="385" y="172" fill="#666" font-size="10" text-anchor="middle" transform="rotate(-90 385 172)">Feature 2 (e.g., Wingspan)</text>
+
+  <!-- Kernel halos around stored exemplars -->
+  <circle cx="438" cy="118" r="15" fill="#3498db" fill-opacity="0.14"/>
+  <circle cx="455" cy="135" r="15" fill="#3498db" fill-opacity="0.14"/>
+  <circle cx="468" cy="112" r="15" fill="#3498db" fill-opacity="0.14"/>
+  <circle cx="495" cy="128" r="15" fill="#3498db" fill-opacity="0.14"/>
+  <circle cx="445" cy="158" r="15" fill="#3498db" fill-opacity="0.14"/>
+  <circle cx="538" cy="218" r="16" fill="#3498db" fill-opacity="0.18"/>
+  <circle cx="554" cy="228" r="16" fill="#3498db" fill-opacity="0.18"/>
+  <circle cx="526" cy="232" r="16" fill="#3498db" fill-opacity="0.18"/>
+
+  <circle cx="608" cy="182" r="15" fill="#27ae60" fill-opacity="0.14"/>
+  <circle cx="632" cy="175" r="15" fill="#27ae60" fill-opacity="0.14"/>
+  <circle cx="620" cy="204" r="15" fill="#27ae60" fill-opacity="0.14"/>
+  <circle cx="645" cy="196" r="15" fill="#27ae60" fill-opacity="0.14"/>
+  <circle cx="596" cy="212" r="15" fill="#27ae60" fill-opacity="0.14"/>
+
+  <!-- Curved non-linear boundary -->
+  <path d="M 555 95 C 538 145, 565 170, 578 198 C 586 218, 582 238, 572 250" fill="none" stroke="#9b59b6" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="615" y="114" fill="#9b59b6" font-size="9" font-weight="bold" text-anchor="middle">Curved boundary</text>
+  <text x="615" y="126" fill="#666" font-size="8.5" text-anchor="middle">captures subclusters</text>
+
+  <!-- Stored exemplar dots (vivid) -->
+  <circle cx="438" cy="118" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+  <circle cx="455" cy="135" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+  <circle cx="468" cy="112" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+  <circle cx="495" cy="128" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+  <circle cx="445" cy="158" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+  <circle cx="538" cy="218" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+  <circle cx="554" cy="228" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+  <circle cx="526" cy="232" r="4.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+
+  <circle cx="608" cy="182" r="4.5" fill="#27ae60" stroke="#fff" stroke-width="1"/>
+  <circle cx="632" cy="175" r="4.5" fill="#27ae60" stroke="#fff" stroke-width="1"/>
+  <circle cx="620" cy="204" r="4.5" fill="#27ae60" stroke="#fff" stroke-width="1"/>
+  <circle cx="645" cy="196" r="4.5" fill="#27ae60" stroke="#fff" stroke-width="1"/>
+  <circle cx="596" cy="212" r="4.5" fill="#27ae60" stroke="#fff" stroke-width="1"/>
+
+  <!-- Query point x* and similarity lines to nearby blue exemplars -->
+  <line x1="544" y1="204" x2="538" y2="218" stroke="#3498db" stroke-width="1.6"/>
+  <line x1="544" y1="204" x2="554" y2="228" stroke="#3498db" stroke-width="1.4"/>
+  <line x1="544" y1="204" x2="526" y2="232" stroke="#3498db" stroke-width="1.1"/>
+  <rect x="540" y="200" width="9" height="9" fill="#e74c3c" stroke="#333" stroke-width="1" transform="rotate(45 544.5 204.5)"/>
+  <text x="548" y="194" fill="#e74c3c" font-size="10" font-weight="bold">x*</text>
+  <text x="462" y="244" fill="#3498db" font-size="9" font-weight="bold">Correctly matched to A!</text>
+
+  <!-- Legend inside right panel -->
+  <circle cx="415" cy="192" r="4" fill="#3498db"/>
+  <text x="424" y="195" fill="#333" font-size="9">Category A</text>
+  <circle cx="415" cy="207" r="4" fill="#27ae60"/>
+  <text x="424" y="210" fill="#333" font-size="9">Category B</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="20" y="294" width="680" height="26" rx="6" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.2"/>
+  <text x="360" y="311" fill="#333" font-size="10.5" font-weight="bold" text-anchor="middle">Prototypes offer compact linear summaries, while exemplars retain individual memories for irregular categories.</text>
+</svg>

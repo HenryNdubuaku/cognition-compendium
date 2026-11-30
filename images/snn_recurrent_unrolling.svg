@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="snn-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="snn-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="snn-arr-orange" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#f39c12"/>
+    </marker>
+    <marker id="snn-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Discrete-Time LIF Neuron Unrolled as a Minimal Recurrent Cell</text>
+
+  <!-- Equation Banner -->
+  <rect x="130" y="32" width="460" height="24" rx="5" fill="#3498db" fill-opacity="0.1" stroke="#3498db" stroke-width="1"/>
+  <text x="360" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333">U[t] = beta U[t-1] + W X[t] - S[t-1] theta    and    S[t] = Heaviside(U[t] - theta)</text>
+
+  <!-- STEP t-1 (x centre = 140) -->
+  <text x="140" y="74" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#666">Step t - 1</text>
+  <!-- Spike output top -->
+  <rect x="92" y="82" width="96" height="30" rx="6" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.3"/>
+  <text x="140" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">Threshold</text>
+  <text x="140" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">S[t-1] = 0</text>
+
+  <!-- LIF Cell -->
+  <rect x="80" y="140" width="120" height="62" rx="10" fill="#3498db" fill-opacity="0.15" stroke="#3498db" stroke-width="1.8"/>
+  <text x="140" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">LIF State U[t-1]</text>
+  <text x="140" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Leaky memory</text>
+  <text x="140" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">U[t-1] &lt; theta</text>
+
+  <!-- Arrows for t-1 -->
+  <line x1="140" y1="140" x2="140" y2="114" stroke="#e74c3c" stroke-width="1.6" marker-end="url(#snn-arr-red)"/>
+  <line x1="140" y1="234" x2="140" y2="204" stroke="#27ae60" stroke-width="1.8" marker-end="url(#snn-arr-green)"/>
+  <rect x="98" y="236" width="84" height="24" rx="5" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="140" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">W X[t-1]</text>
+
+  <!-- STEP t (x centre = 360) -->
+  <text x="360" y="74" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#333">Step t (Spike Fires)</text>
+  <!-- Spike output top (ACTIVE SPIKE!) -->
+  <rect x="308" y="82" width="104" height="30" rx="6" fill="#e74c3c" fill-opacity="0.28" stroke="#e74c3c" stroke-width="1.8"/>
+  <text x="360" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">SPIKE FIRED</text>
+  <text x="360" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">S[t] = 1</text>
+
+  <!-- LIF Cell -->
+  <rect x="300" y="140" width="120" height="62" rx="10" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="2"/>
+  <text x="360" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">LIF State U[t]</text>
+  <text x="360" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Crosses threshold</text>
+  <text x="360" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#e74c3c">U[t] &gt;= theta</text>
+
+  <!-- Arrows for t -->
+  <line x1="360" y1="140" x2="360" y2="114" stroke="#e74c3c" stroke-width="2" marker-end="url(#snn-arr-red)"/>
+  <line x1="360" y1="234" x2="360" y2="204" stroke="#27ae60" stroke-width="1.8" marker-end="url(#snn-arr-green)"/>
+  <rect x="318" y="236" width="84" height="24" rx="5" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="360" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">W X[t]</text>
+
+  <!-- STEP t+1 (x centre = 580) -->
+  <text x="580" y="74" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#666">Step t + 1 (After Reset)</text>
+  <!-- Spike output top -->
+  <rect x="532" y="82" width="96" height="30" rx="6" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.3"/>
+  <text x="580" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">Threshold</text>
+  <text x="580" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">S[t+1] = 0</text>
+
+  <!-- LIF Cell -->
+  <rect x="520" y="140" width="120" height="62" rx="10" fill="#3498db" fill-opacity="0.15" stroke="#3498db" stroke-width="1.8"/>
+  <text x="580" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">LIF State U[t+1]</text>
+  <text x="580" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Subtractive reset</text>
+  <text x="580" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">keeps excess above theta</text>
+
+  <!-- Arrows for t+1 -->
+  <line x1="580" y1="140" x2="580" y2="114" stroke="#e74c3c" stroke-width="1.6" marker-end="url(#snn-arr-red)"/>
+  <line x1="580" y1="234" x2="580" y2="204" stroke="#27ae60" stroke-width="1.8" marker-end="url(#snn-arr-green)"/>
+  <rect x="538" y="236" width="84" height="24" rx="5" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="580" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">W X[t+1]</text>
+
+  <!-- Recurrent membrane decay arrows -->
+  <line x1="200" y1="176" x2="296" y2="176" stroke="#3498db" stroke-width="2.2" marker-end="url(#snn-arr-blue)"/>
+  <text x="248" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#3498db">beta U[t-1]</text>
+
+  <line x1="420" y1="176" x2="516" y2="176" stroke="#3498db" stroke-width="2.2" marker-end="url(#snn-arr-blue)"/>
+  <text x="468" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#3498db">beta U[t]</text>
+
+  <!-- Subtractive Reset Feedback Arrows -->
+  <path d="M 188,104 C 245,104 252,154 296,154" fill="none" stroke="#f39c12" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#snn-arr-orange)"/>
+  <text x="252" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#f39c12">-S[t-1] theta (0)</text>
+
+  <path d="M 412,104 C 466,104 472,154 516,154" fill="none" stroke="#f39c12" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#snn-arr-orange)"/>
+  <text x="470" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#f39c12">-S[t] theta (-theta)</text>
+
+  <!-- Left incoming arrow -->
+  <line x1="30" y1="176" x2="76" y2="176" stroke="#3498db" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#snn-arr-blue)"/>
+  <text x="48" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">past</text>
+
+  <!-- Right outgoing arrow -->
+  <line x1="640" y1="176" x2="690" y2="176" stroke="#3498db" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#snn-arr-blue)"/>
+  <text x="668" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">next</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Unrolled in time, a discrete LIF neuron acts like a minimal RNN or diagonal state-space cell.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Decay beta controls memory horizon while subtractive reset preserves residual charge above threshold.</text>
+</svg>

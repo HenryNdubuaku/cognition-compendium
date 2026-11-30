@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#f39c12"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Evolutionary Co-Variation Reveals 3D Protein Contacts</text>
+
+  <!-- Left Panel: MSA -->
+  <rect x="16" y="38" width="328" height="222" rx="8" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.3"/>
+  <text x="180" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">Multiple Sequence Alignment (MSA)</text>
+
+  <!-- Highlight columns i and j -->
+  <rect x="132" y="70" width="24" height="132" rx="4" fill="#e74c3c" fill-opacity="0.18" stroke="#e74c3c" stroke-width="1.2"/>
+  <rect x="266" y="70" width="24" height="132" rx="4" fill="#27ae60" fill-opacity="0.18" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="144" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#c0392b">Pos i</text>
+  <text x="278" y="67" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1e8449">Pos j</text>
+
+  <!-- Species rows -->
+  <text x="30" y="92" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Human</text>
+  <text x="92" y="92" font-family="Courier New, monospace" font-size="10.5" fill="#555">A G</text>
+  <text x="144" y="92" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#c0392b">K+</text>
+  <text x="166" y="92" font-family="Courier New, monospace" font-size="10.5" fill="#555">V L ... S T</text>
+  <text x="278" y="92" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#1e8449">D-</text>
+  <text x="302" y="92" font-family="Courier New, monospace" font-size="10.5" fill="#555">Y P</text>
+
+  <text x="30" y="117" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Mouse</text>
+  <text x="92" y="117" font-family="Courier New, monospace" font-size="10.5" fill="#555">A G</text>
+  <text x="144" y="117" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#c0392b">K+</text>
+  <text x="166" y="117" font-family="Courier New, monospace" font-size="10.5" fill="#555">I L ... S T</text>
+  <text x="278" y="117" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#1e8449">E-</text>
+  <text x="302" y="117" font-family="Courier New, monospace" font-size="10.5" fill="#555">Y P</text>
+
+  <text x="30" y="142" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Zebrafish</text>
+  <text x="92" y="142" font-family="Courier New, monospace" font-size="10.5" fill="#555">A S</text>
+  <text x="144" y="142" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#c0392b">D-</text>
+  <text x="166" y="142" font-family="Courier New, monospace" font-size="10.5" fill="#555">V M ... A T</text>
+  <text x="278" y="142" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#1e8449">R+</text>
+  <text x="302" y="142" font-family="Courier New, monospace" font-size="10.5" fill="#555">F P</text>
+
+  <text x="30" y="167" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Fruit fly</text>
+  <text x="92" y="167" font-family="Courier New, monospace" font-size="10.5" fill="#555">S G</text>
+  <text x="144" y="167" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#c0392b">E-</text>
+  <text x="166" y="167" font-family="Courier New, monospace" font-size="10.5" fill="#555">L I ... S N</text>
+  <text x="278" y="167" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#1e8449">K+</text>
+  <text x="302" y="167" font-family="Courier New, monospace" font-size="10.5" fill="#555">Y A</text>
+
+  <text x="30" y="192" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Yeast</text>
+  <text x="92" y="192" font-family="Courier New, monospace" font-size="10.5" fill="#555">G G</text>
+  <text x="144" y="192" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#c0392b">R+</text>
+  <text x="166" y="192" font-family="Courier New, monospace" font-size="10.5" fill="#555">V I ... T S</text>
+  <text x="278" y="192" text-anchor="middle" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#1e8449">D-</text>
+  <text x="302" y="192" font-family="Courier New, monospace" font-size="10.5" fill="#555">W P</text>
+
+  <!-- Co-variation arc -->
+  <path d="M 144 205 Q 211 232, 278 205" fill="none" stroke="#f39c12" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <text x="211" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#d35400">Charge flips together across species</text>
+  <text x="211" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Far apart in 1D yet tightly coupled</text>
+
+  <!-- Arrow from Left Panel to Right Panel -->
+  <line x1="344" y1="148" x2="372" y2="148" stroke="#333" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+  <!-- Right Panel: Folded 3D and Contact Map -->
+  <rect x="376" y="38" width="328" height="222" rx="8" fill="#9b59b6" fill-opacity="0.10" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="540" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">Inferred 3D Contact &amp; Distance Map</text>
+
+  <!-- Sub-card 3D fold -->
+  <rect x="390" y="68" width="146" height="178" rx="6" fill="#fff" fill-opacity="0.92" stroke="#9b59b6" stroke-width="1"/>
+  <text x="463" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">Folded 3D Backbone</text>
+  <!-- Ribbon hairpin loop bringing i and j together -->
+  <path d="M 418 214 C 418 164, 424 110, 463 102 C 502 110, 508 164, 508 214" fill="none" stroke="#3498db" stroke-width="4" stroke-linecap="round"/>
+  <!-- Residue i and j dots -->
+  <circle cx="426" cy="156" r="8" fill="#e74c3c"/>
+  <text x="426" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">i</text>
+  <circle cx="500" cy="156" r="8" fill="#27ae60"/>
+  <text x="500" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">j</text>
+  <!-- Salt bridge dashed line -->
+  <line x1="436" y1="156" x2="490" y2="156" stroke="#f39c12" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <text x="463" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#d35400">3.2 A contact</text>
+  <text x="463" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Opposite charges lock fold</text>
+
+  <!-- Sub-card Contact Matrix -->
+  <rect x="546" y="68" width="144" height="178" rx="6" fill="#fff" fill-opacity="0.92" stroke="#9b59b6" stroke-width="1"/>
+  <text x="618" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">2D Contact Map</text>
+  <!-- Grid box -->
+  <rect x="568" y="98" width="102" height="102" fill="#fafafa" stroke="#333" stroke-width="1"/>
+  <!-- Diagonal backbone contacts -->
+  <line x1="568" y1="98" x2="670" y2="200" stroke="#3498db" stroke-width="4" stroke-opacity="0.45"/>
+  <!-- Off-diagonal contact hotspots -->
+  <circle cx="642" cy="126" r="7" fill="#f39c12" fill-opacity="0.85"/>
+  <circle cx="596" cy="172" r="7" fill="#f39c12" fill-opacity="0.85"/>
+  <text x="642" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#d35400">(i, j)</text>
+  <text x="596" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#d35400">(j, i)</text>
+  <text x="618" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Residue index j</text>
+  <text x="618" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Direct coupling peaks</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="272" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Compensatory mutations across evolutionary time act like a 3D ruler hidden inside 1D sequences</text>
+  <text x="360" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Models read these co-evolution signals to infer pairwise distances long before placing a single atom.</text>
+</svg>

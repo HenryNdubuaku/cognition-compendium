@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="lt-grey" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <path d="M0,0 L7,2.5 L0,5 Z" fill="#555"/>
+    </marker>
+    <marker id="lt-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9b59b6"/>
+    </marker>
+    <marker id="lt-orange" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#e67e22"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" font-size="13.5" font-weight="bold" fill="#333" text-anchor="middle">Standard Deep Transformer vs Looped (Recurrent-Depth) Transformer</text>
+
+  <!-- Left Panel: Standard Deep Transformer -->
+  <rect x="18" y="36" width="244" height="234" rx="10" fill="#e74c3c" fill-opacity="0.05" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="140" y="55" font-size="11" font-weight="bold" fill="#e74c3c" text-anchor="middle">Standard Deep Transformer</text>
+  <text x="140" y="69" font-size="8.5" fill="#666" text-anchor="middle">L distinct weight sets, fixed compute depth</text>
+
+  <!-- Input -->
+  <rect x="80" y="79" width="120" height="22" rx="5" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.2"/>
+  <text x="140" y="94" font-size="9.5" font-weight="bold" fill="#2c3e50" text-anchor="middle">Input Tokens x</text>
+  <line x1="140" y1="101" x2="140" y2="112" stroke="#555" stroke-width="1.3" marker-end="url(#lt-grey)"/>
+
+  <!-- Layer 1 -->
+  <rect x="64" y="114" width="152" height="22" rx="5" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="140" y="129" font-size="9.5" fill="#333" text-anchor="middle">Block 1 (weights theta_1)</text>
+  <line x1="140" y1="136" x2="140" y2="146" stroke="#555" stroke-width="1.3" marker-end="url(#lt-grey)"/>
+
+  <!-- Layer 2 -->
+  <rect x="64" y="148" width="152" height="22" rx="5" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="140" y="163" font-size="9.5" fill="#333" text-anchor="middle">Block 2 (weights theta_2)</text>
+
+  <!-- Vertical ellipsis -->
+  <circle cx="140" cy="176" r="1.4" fill="#888"/>
+  <circle cx="140" cy="182" r="1.4" fill="#888"/>
+  <circle cx="140" cy="188" r="1.4" fill="#888"/>
+
+  <!-- Layer L -->
+  <rect x="64" y="194" width="152" height="22" rx="5" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="140" y="209" font-size="9.5" fill="#333" text-anchor="middle">Block L (weights theta_L)</text>
+  <line x1="140" y1="216" x2="140" y2="226" stroke="#555" stroke-width="1.3" marker-end="url(#lt-grey)"/>
+
+  <!-- Output -->
+  <rect x="80" y="228" width="120" height="22" rx="5" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="140" y="243" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Output Logits y</text>
+  <text x="140" y="263" font-size="8.3" fill="#555" text-anchor="middle">More depth always requires more parameters</text>
+
+  <!-- Right Panel: Looped / Recurrent-Depth Transformer -->
+  <rect x="278" y="36" width="424" height="234" rx="10" fill="#9b59b6" fill-opacity="0.05" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="490" y="55" font-size="11" font-weight="bold" fill="#9b59b6" text-anchor="middle">Looped / Recurrent-Depth Transformer</text>
+  <text x="490" y="69" font-size="8.5" fill="#666" text-anchor="middle">Shared recurrent core iterated R times with input injection</text>
+
+  <!-- Tokens x -->
+  <rect x="290" y="138" width="52" height="36" rx="6" fill="#3498db" fill-opacity="0.16" stroke="#3498db" stroke-width="1.3"/>
+  <text x="316" y="154" font-size="9.5" font-weight="bold" fill="#2c3e50" text-anchor="middle">Tokens</text>
+  <text x="316" y="166" font-size="9" fill="#3498db" font-weight="bold" text-anchor="middle">x</text>
+  <line x1="342" y1="156" x2="356" y2="156" stroke="#555" stroke-width="1.4" marker-end="url(#lt-grey)"/>
+
+  <!-- Prelude -->
+  <rect x="358" y="134" width="58" height="44" rx="6" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="387" y="153" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Prelude</text>
+  <text x="387" y="167" font-size="8.5" fill="#333" text-anchor="middle">init h^(0)</text>
+  <line x1="416" y1="156" x2="434" y2="156" stroke="#555" stroke-width="1.4" marker-end="url(#lt-grey)"/>
+
+  <!-- Shared Recurrent Core -->
+  <rect x="436" y="118" width="122" height="76" rx="9" fill="#9b59b6" fill-opacity="0.16" stroke="#9b59b6" stroke-width="2"/>
+  <text x="497" y="138" font-size="10.5" font-weight="bold" fill="#9b59b6" text-anchor="middle">Shared Core</text>
+  <text x="497" y="154" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">h^(k+1) = f_theta(h^(k), x)</text>
+  <text x="497" y="170" font-size="8.3" fill="#555" text-anchor="middle">One tied weight set theta</text>
+  <text x="497" y="184" font-size="8.5" font-weight="bold" fill="#9b59b6" text-anchor="middle">Iterate k = 0 ... R-1</text>
+
+  <!-- Loopback Arc above Shared Core -->
+  <path d="M 538 118 C 538 86, 456 86, 456 116" fill="none" stroke="#9b59b6" stroke-width="1.9" marker-end="url(#lt-purple)"/>
+  <rect x="444" y="79" width="106" height="17" rx="8" fill="#ffffff" stroke="#9b59b6" stroke-width="1"/>
+  <text x="497" y="90.5" font-size="8.3" font-weight="bold" fill="#9b59b6" text-anchor="middle">Recurrent depth R</text>
+
+  <!-- Input Injection Path below -->
+  <path d="M 316 174 L 316 218 L 497 218 L 497 196" fill="none" stroke="#e67e22" stroke-width="1.7" stroke-dasharray="4,3" marker-end="url(#lt-orange)"/>
+  <rect x="334" y="223" width="194" height="17" rx="5" fill="#f39c12" fill-opacity="0.14" stroke="#e67e22" stroke-width="1"/>
+  <text x="431" y="234.5" font-size="8.3" font-weight="bold" fill="#d35400" text-anchor="middle">Input injection prevents state washout</text>
+
+  <!-- Arrow to Halting Gate -->
+  <line x1="558" y1="156" x2="574" y2="156" stroke="#555" stroke-width="1.4" marker-end="url(#lt-grey)"/>
+
+  <!-- Adaptive Halting Gate -->
+  <rect x="576" y="135" width="48" height="42" rx="6" fill="#f39c12" fill-opacity="0.16" stroke="#e67e22" stroke-width="1.3"/>
+  <text x="600" y="153" font-size="9" font-weight="bold" fill="#d35400" text-anchor="middle">Halt?</text>
+  <text x="600" y="167" font-size="8" fill="#555" text-anchor="middle">early exit</text>
+
+  <!-- Arrow to Coda -->
+  <line x1="624" y1="156" x2="638" y2="156" stroke="#555" stroke-width="1.4" marker-end="url(#lt-grey)"/>
+
+  <!-- Coda -->
+  <rect x="640" y="134" width="52" height="44" rx="6" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="666" y="153" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Coda</text>
+  <text x="666" y="167" font-size="8.5" fill="#333" text-anchor="middle">Logits y</text>
+
+  <text x="490" y="263" font-size="8.3" fill="#555" text-anchor="middle">Easy tokens exit early while hard reasoning loops deeper</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="18" y="282" width="684" height="28" rx="6" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.2"/>
+  <text x="360" y="300" font-size="10" font-weight="bold" fill="#333" text-anchor="middle">Looping decouples parameter count from test-time compute depth for multi-hop latent reasoning.</text>
+</svg>

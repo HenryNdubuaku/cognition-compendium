@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="se3-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="se3-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+    <marker id="se3-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">SE(3) Symmetry of Scalar Energies and Vector Atomic Forces</text>
+
+  <!-- Left Molecule Box (Original Orientation) -->
+  <rect x="16" y="40" width="212" height="176" rx="8" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.5"/>
+  <text x="122" y="59" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">Original Coordinates r</text>
+
+  <!-- Water-like molecule upright -->
+  <!-- Bonds -->
+  <line x1="122" y1="114" x2="82" y2="150" stroke="#333" stroke-width="2.2"/>
+  <line x1="122" y1="114" x2="162" y2="150" stroke="#333" stroke-width="2.2"/>
+  <!-- Force vectors -->
+  <line x1="122" y1="100" x2="122" y2="70" stroke="#e74c3c" stroke-width="2.2" marker-end="url(#se3-arr-red)"/>
+  <line x1="74" y1="157" x2="50" y2="177" stroke="#e74c3c" stroke-width="2.2" marker-end="url(#se3-arr-red)"/>
+  <line x1="170" y1="157" x2="194" y2="177" stroke="#e74c3c" stroke-width="2.2" marker-end="url(#se3-arr-red)"/>
+  <!-- Atoms -->
+  <circle cx="122" cy="114" r="14" fill="#e74c3c" stroke="#fff" stroke-width="1.5"/>
+  <text x="122" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#fff">O</text>
+  <circle cx="82" cy="150" r="10" fill="#3498db" stroke="#fff" stroke-width="1.5"/>
+  <text x="82" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">H1</text>
+  <circle cx="162" cy="150" r="10" fill="#3498db" stroke="#fff" stroke-width="1.5"/>
+  <text x="162" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">H2</text>
+
+  <text x="148" y="84" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">F_O</text>
+  <rect x="44" y="186" width="156" height="22" rx="4" fill="#27ae60" fill-opacity="0.16"/>
+  <text x="122" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Energy E(r) = -76.42 Ha</text>
+
+  <!-- Center Rotation Operator -->
+  <rect x="248" y="82" width="124" height="92" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="310" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#9b59b6">3D Rotation R</text>
+  <text x="310" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">+ Translation t</text>
+  <line x1="262" y1="132" x2="354" y2="132" stroke="#9b59b6" stroke-width="2" marker-end="url(#se3-arr-purple)"/>
+  <text x="310" y="149" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">r' = R r + t</text>
+  <text x="310" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">R in SO(3)</text>
+
+  <!-- Right Molecule Box (Rotated 90 deg clockwise) -->
+  <rect x="392" y="40" width="212" height="176" rx="8" fill="#9b59b6" fill-opacity="0.10" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="498" y="59" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">Rotated Coordinates Rr + t</text>
+
+  <!-- Water-like molecule rotated 90 deg clockwise -->
+  <!-- Bonds -->
+  <line x1="504" y1="126" x2="468" y2="86" stroke="#333" stroke-width="2.2"/>
+  <line x1="504" y1="126" x2="468" y2="166" stroke="#333" stroke-width="2.2"/>
+  <!-- Rotated force vectors -->
+  <line x1="518" y1="126" x2="554" y2="126" stroke="#e74c3c" stroke-width="2.2" marker-end="url(#se3-arr-red)"/>
+  <line x1="460" y1="78" x2="438" y2="58" stroke="#e74c3c" stroke-width="2.2" marker-end="url(#se3-arr-red)"/>
+  <line x1="460" y1="174" x2="438" y2="194" stroke="#e74c3c" stroke-width="2.2" marker-end="url(#se3-arr-red)"/>
+  <!-- Atoms -->
+  <circle cx="504" cy="126" r="14" fill="#e74c3c" stroke="#fff" stroke-width="1.5"/>
+  <text x="504" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#fff">O</text>
+  <circle cx="468" cy="86" r="10" fill="#3498db" stroke="#fff" stroke-width="1.5"/>
+  <text x="468" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">H1</text>
+  <circle cx="468" cy="166" r="10" fill="#3498db" stroke="#fff" stroke-width="1.5"/>
+  <text x="468" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#fff">H2</text>
+
+  <text x="560" y="116" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">R F_O</text>
+  <rect x="420" y="186" width="156" height="22" rx="4" fill="#27ae60" fill-opacity="0.16"/>
+  <text x="498" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Energy E(r') = -76.42 Ha</text>
+
+  <!-- Far Right Side Column: Autodiff Guarantee -->
+  <rect x="616" y="40" width="88" height="176" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="660" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Autodiff</text>
+  <text x="660" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Guarantee</text>
+  <rect x="624" y="88" width="72" height="30" rx="5" fill="#fff" stroke="#27ae60" stroke-width="1"/>
+  <text x="660" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">E(r) scalar</text>
+  <line x1="660" y1="118" x2="660" y2="144" stroke="#27ae60" stroke-width="1.8" marker-end="url(#se3-arr-green)"/>
+  <text x="660" y="135" text-anchor="middle" font-family="Courier New, monospace" font-size="7.5" fill="#27ae60">-jax.grad</text>
+  <rect x="624" y="148" width="72" height="36" rx="5" fill="#fff" stroke="#e74c3c" stroke-width="1"/>
+  <text x="660" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">F_i vector</text>
+  <text x="660" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Conserves E</text>
+  <text x="660" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" fill="#333">Zero curl</text>
+
+  <!-- Symmetry summary pills -->
+  <rect x="16" y="226" width="336" height="36" rx="6" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="184" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Scalar Invariance  E(Rr + t) = E(r)</text>
+  <text x="184" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">Moving or rotating a molecule leaves its energy unchanged</text>
+
+  <rect x="368" y="226" width="336" height="36" rx="6" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="536" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">Vector Equivariance  F(Rr + t) = R F(r)</text>
+  <text x="536" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">Forces rotate rigidly alongside the atomic coordinates</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Differentiating an invariant scalar energy automatically yields equivariant, energy-conserving forces</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Higher-order equivariant layers (PaiNN, NequIP, MACE) pass directional tensors internally for richer many-body physics</text>
+</svg>

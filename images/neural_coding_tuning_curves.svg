@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <defs>
+    <marker id="nc-arr" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="nc-arr-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#e74c3c"/>
+    </marker>
+    <marker id="nc-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="nc-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+    <marker id="nc-arr-amber" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#f39c12"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Neural Coding: Overlapping Tuning Curves &amp; Population Vector Decoding</text>
+
+  <!-- Left Panel: Tuning Curves -->
+  <rect x="16" y="38" width="380" height="240" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.2"/>
+  <text x="206" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3498db">1. Population Tuning Curves (e.g. V1 Orientation / M1 Direction)</text>
+
+  <!-- Axes -->
+  <line x1="56" y1="74" x2="56" y2="232" stroke="#333" stroke-width="1.3"/>
+  <line x1="56" y1="232" x2="378" y2="232" stroke="#333" stroke-width="1.3" marker-end="url(#nc-arr)"/>
+  <text x="34" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333" transform="rotate(-90 34 152)">Firing Rate r_i(theta)</text>
+  <text x="217" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" fill="#333">Stimulus Angle theta (degrees)</text>
+
+  <!-- X-axis ticks -->
+  <text x="86" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">0°</text>
+  <text x="162" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">60°</text>
+  <text x="238" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">120°</text>
+  <text x="314" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">180°</text>
+
+  <!-- Curve 1: Blue (prefers 0 deg) -->
+  <path d="M 56,120 C 70,96 98,96 116,126 C 138,162 158,212 190,228" fill="none" stroke="#3498db" stroke-width="2.2"/>
+  <text x="90" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#3498db">N1</text>
+
+  <!-- Curve 2: Green (prefers 60 deg) -->
+  <path d="M 80,228 C 110,210 138,100 162,98 C 186,100 214,210 244,228" fill="none" stroke="#27ae60" stroke-width="2.2"/>
+  <text x="162" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">N2</text>
+
+  <!-- Curve 3: Amber (prefers 120 deg) -->
+  <path d="M 156,228 C 186,210 214,100 238,98 C 262,100 290,210 320,228" fill="none" stroke="#f39c12" stroke-width="2.2"/>
+  <text x="238" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#f39c12">N3</text>
+
+  <!-- Curve 4: Purple (prefers 180 deg) -->
+  <path d="M 232,228 C 262,210 290,100 314,98 C 336,100 356,170 374,215" fill="none" stroke="#9b59b6" stroke-width="2.2"/>
+  <text x="314" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#9b59b6">N4</text>
+
+  <!-- Presented stimulus vertical line at theta* = 85 deg -->
+  <line x1="192" y1="74" x2="192" y2="232" stroke="#e74c3c" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="192" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">Stimulus theta* = 85°</text>
+
+  <!-- Intersection dots showing population response vector -->
+  <circle cx="192" cy="147" r="4" fill="#27ae60" stroke="#fff" stroke-width="1"/>
+  <circle cx="192" cy="184" r="4" fill="#f39c12" stroke="#fff" stroke-width="1"/>
+  <circle cx="192" cy="226" r="3.5" fill="#3498db" stroke="#fff" stroke-width="1"/>
+
+  <!-- Mini callout -->
+  <rect x="242" y="138" width="136" height="44" rx="5" fill="#fff" fill-opacity="0.92" stroke="#e74c3c" stroke-width="1"/>
+  <text x="310" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Active Pattern:</text>
+  <text x="310" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#27ae60">N2 high, N3 medium</text>
+  <text x="310" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">N1, N4 near baseline</text>
+
+  <!-- Right Panel: Population Vector Decoding -->
+  <rect x="412" y="38" width="292" height="240" rx="8" fill="#e74c3c" fill-opacity="0.06" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="558" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e74c3c">2. Population Vector Decoding</text>
+
+  <!-- Compass circle -->
+  <circle cx="558" cy="164" r="76" fill="#fff" fill-opacity="0.7" stroke="#ccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="474" y1="164" x2="642" y2="164" stroke="#ddd" stroke-width="1"/>
+  <line x1="558" y1="80" x2="558" y2="248" stroke="#ddd" stroke-width="1"/>
+
+  <!-- Preferred direction unit vectors scaled by firing rate -->
+  <!-- N1 (0 deg, small) -->
+  <line x1="558" y1="164" x2="582" y2="164" stroke="#3498db" stroke-width="2" marker-end="url(#nc-arr-blue)"/>
+  <text x="596" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#3498db">r1*u1</text>
+
+  <!-- N2 (60 deg, strong) -->
+  <line x1="558" y1="164" x2="594" y2="102" stroke="#27ae60" stroke-width="2.4" marker-end="url(#nc-arr-green)"/>
+  <text x="615" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">r2*u2</text>
+
+  <!-- N3 (120 deg, medium) -->
+  <line x1="558" y1="164" x2="536" y2="126" stroke="#f39c12" stroke-width="2.2" marker-end="url(#nc-arr-amber)"/>
+  <text x="514" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#f39c12">r3*u3</text>
+
+  <!-- Decoded Population Vector p = sum(r_i * u_i) pointing near 85 deg -->
+  <line x1="558" y1="164" x2="565" y2="86" stroke="#e74c3c" stroke-width="3" marker-end="url(#nc-arr-red)"/>
+  <text x="562" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e74c3c">Decoded p (~85°)</text>
+
+  <!-- Formula box -->
+  <rect x="444" y="246" width="228" height="24" rx="5" fill="#fff" fill-opacity="0.9" stroke="#e74c3c" stroke-width="1"/>
+  <text x="558" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">p = sum_i (r_i - r_0) * u_i</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="292" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Key Intuition: Each neuron is noisy and broadly tuned, yet combining overlapping votes across a population</text>
+  <text x="360" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">recovers continuous sensory and motor variables with far higher precision than any single cell alone.</text>
+</svg>

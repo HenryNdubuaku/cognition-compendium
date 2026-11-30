@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="fep-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="fep-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+    <marker id="fep-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+    <marker id="fep-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Binding Free Energy Scale and the FEP Thermodynamic Cycle</text>
+
+  <!-- Left Panel: Affinity Ladder -->
+  <rect x="16" y="38" width="292" height="224" rx="10" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.3"/>
+  <text x="162" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">Gibbs Free Energy vs Potency (298 K)</text>
+  <text x="162" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Delta G = Delta H - T Delta S = RT ln(Kd)</text>
+
+  <!-- Ladder rows -->
+  <rect x="28" y="82" width="186" height="32" rx="6" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="38" y="96" text-anchor="start" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#f39c12">Kd = 10 uM  (pKd = 5)</text>
+  <text x="38" y="108" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#555">Delta G = -6.8 kcal/mol (Early hit)</text>
+
+  <rect x="28" y="122" width="186" height="32" rx="6" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.3"/>
+  <text x="38" y="136" text-anchor="start" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#3498db">Kd = 1 uM  (pKd = 6)</text>
+  <text x="38" y="148" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#555">Delta G = -8.2 kcal/mol (Lead start)</text>
+
+  <rect x="28" y="162" width="186" height="32" rx="6" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="38" y="176" text-anchor="start" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#9b59b6">Kd = 100 nM  (pKd = 7)</text>
+  <text x="38" y="188" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#555">Delta G = -9.6 kcal/mol (Strong lead)</text>
+
+  <rect x="28" y="202" width="186" height="32" rx="6" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="38" y="216" text-anchor="start" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Kd = 10 nM  (pKd = 8)</text>
+  <text x="38" y="228" text-anchor="start" font-family="Arial, sans-serif" font-size="8" fill="#555">Delta G = -10.9 kcal/mol (Drug potency)</text>
+
+  <!-- Vertical scale callout -->
+  <line x1="226" y1="98" x2="226" y2="224" stroke="#27ae60" stroke-width="2" marker-end="url(#fep-arr-green)"/>
+  <rect x="234" y="124" width="66" height="66" rx="6" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="267" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">Every step</text>
+  <text x="267" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">-1.36 kcal</text>
+  <text x="267" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">10x tighter</text>
+  <text x="267" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">binding</text>
+
+  <!-- Right Panel: FEP Alchemical Thermodynamic Cycle -->
+  <rect x="322" y="38" width="382" height="224" rx="10" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="513" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">Relative Free Energy Perturbation (FEP) Cycle</text>
+
+  <!-- Top-Left Box: Unbound A -->
+  <rect x="340" y="72" width="124" height="44" rx="7" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.6"/>
+  <text x="402" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#3498db">Protein + Ligand A</text>
+  <text x="402" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Unbound in water</text>
+
+  <!-- Top-Right Box: Bound A -->
+  <rect x="562" y="72" width="124" height="44" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="624" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Complex (P - A)</text>
+  <text x="624" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Bound in pocket</text>
+
+  <!-- Bottom-Left Box: Unbound B -->
+  <rect x="340" y="186" width="124" height="44" rx="7" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.6"/>
+  <text x="402" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#9b59b6">Protein + Ligand B</text>
+  <text x="402" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Unbound in water</text>
+
+  <!-- Bottom-Right Box: Bound B -->
+  <rect x="562" y="186" width="124" height="44" rx="7" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.6"/>
+  <text x="624" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#f39c12">Complex (P - B)</text>
+  <text x="624" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Bound in pocket</text>
+
+  <!-- Horizontal Dashed Arrows (Physical binding - slow/hard) -->
+  <line x1="466" y1="94" x2="558" y2="94" stroke="#e74c3c" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#fep-arr-red)"/>
+  <text x="513" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">Delta G_bind(A)</text>
+  <text x="513" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Hard to simulate</text>
+
+  <line x1="466" y1="208" x2="558" y2="208" stroke="#e74c3c" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#fep-arr-red)"/>
+  <text x="513" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">Delta G_bind(B)</text>
+  <text x="513" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Hard to simulate</text>
+
+  <!-- Vertical Solid Arrows (Alchemical mutations - tractable) -->
+  <line x1="402" y1="118" x2="402" y2="182" stroke="#9b59b6" stroke-width="2.2" marker-end="url(#fep-arr-purple)"/>
+  <text x="364" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#9b59b6">Delta G_solv</text>
+  <text x="364" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">(A -&gt; B)</text>
+
+  <line x1="624" y1="118" x2="624" y2="182" stroke="#27ae60" stroke-width="2.2" marker-end="url(#fep-arr-green)"/>
+  <text x="664" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#27ae60">Delta G_comp</text>
+  <text x="664" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">(A -&gt; B)</text>
+
+  <!-- Centre cycle identity badge -->
+  <rect x="424" y="130" width="178" height="44" rx="7" fill="#fff" stroke="#333" stroke-width="1.2"/>
+  <text x="513" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Alchemical Cycle Shortcut</text>
+  <text x="513" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#9b59b6">Delta Delta G = G_comp - G_solv</text>
+
+  <!-- Footnote inside right panel -->
+  <text x="513" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Accurate (~1 kcal/mol) via MD windows, while fast ML surrogates triage first</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Because free energy is a state function, alchemical mutation bypasses slow physical unbinding</text>
+  <text x="360" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">A tiny 1.36 kcal/mol gain brings a 10x potency jump, making high-precision physics scoring vital</text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="mgf-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="mgf-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+    <marker id="mgf-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">From Chemical Structure to Graph Featurisation and Message Passing</text>
+
+  <!-- Panel 1: Molecule Graph (Acetamide-like motif) -->
+  <rect x="16" y="38" width="180" height="220" rx="8" fill="#3498db" fill-opacity="0.10" stroke="#3498db" stroke-width="1.5"/>
+  <text x="106" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">1. Molecular Graph G</text>
+  <text x="106" y="71" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#666">Atoms as nodes, bonds as edges</text>
+
+  <!-- Bonds -->
+  <line x1="50" y1="150" x2="106" y2="150" stroke="#333" stroke-width="2.2"/>
+  <!-- Double bond C=O -->
+  <line x1="103" y1="150" x2="103" y2="100" stroke="#333" stroke-width="1.8"/>
+  <line x1="109" y1="150" x2="109" y2="100" stroke="#333" stroke-width="1.8"/>
+  <!-- Single bond C-N -->
+  <line x1="106" y1="150" x2="158" y2="176" stroke="#333" stroke-width="2.2"/>
+
+  <!-- Bond labels -->
+  <text x="76" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">single</text>
+  <text x="128" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#e74c3c" font-weight="bold">double</text>
+  <text x="142" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">single</text>
+
+  <!-- Nodes -->
+  <circle cx="50" cy="150" r="15" fill="#3498db" stroke="#fff" stroke-width="1.5"/>
+  <text x="50" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#fff">C1</text>
+
+  <circle cx="106" cy="150" r="16" fill="#27ae60" stroke="#fff" stroke-width="1.5"/>
+  <text x="106" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#fff">C2</text>
+
+  <circle cx="106" cy="96" r="15" fill="#e74c3c" stroke="#fff" stroke-width="1.5"/>
+  <text x="106" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#fff">O3</text>
+
+  <circle cx="158" cy="176" r="15" fill="#9b59b6" stroke="#fff" stroke-width="1.5"/>
+  <text x="158" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#fff">N4</text>
+
+  <text x="106" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Acetamide (CH3CONH2)</text>
+  <text x="106" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Heavy-atom skeleton</text>
+  <text x="106" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">with implicit hydrogens</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="198" y1="148" x2="220" y2="148" stroke="#333" stroke-width="1.6" marker-end="url(#mgf-arr-dark)"/>
+
+  <!-- Panel 2: Node and Edge Feature Tensors -->
+  <rect x="224" y="38" width="218" height="220" rx="8" fill="#f39c12" fill-opacity="0.10" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="333" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#f39c12">2. Node &amp; Edge Feature Tables</text>
+
+  <!-- Node table -->
+  <text x="236" y="76" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Node Matrix X (Atom Features)</text>
+  <rect x="236" y="82" width="194" height="72" rx="5" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="244" y="96" font-family="Courier New, monospace" font-size="7.8" font-weight="bold" fill="#666">Atom  Elem  Hyb  Deg  Chg</text>
+  <line x1="238" y1="100" x2="428" y2="100" stroke="#ddd" stroke-width="1"/>
+  <text x="244" y="112" font-family="Courier New, monospace" font-size="8" fill="#3498db">C1    [1,0] sp3   1    0</text>
+  <text x="244" y="124" font-family="Courier New, monospace" font-size="8" fill="#27ae60">C2    [1,0] sp2   3    0</text>
+  <text x="244" y="136" font-family="Courier New, monospace" font-size="8" fill="#e74c3c">O3    [0,1] sp2   1    0</text>
+  <text x="244" y="148" font-family="Courier New, monospace" font-size="8" fill="#9b59b6">N4    [0,0] sp2   1    0</text>
+
+  <!-- Edge table -->
+  <text x="236" y="172" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333">Edge Matrix E (Bond Features)</text>
+  <rect x="236" y="178" width="194" height="68" rx="5" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="244" y="192" font-family="Courier New, monospace" font-size="7.8" font-weight="bold" fill="#666">Bond   Order  Arom  Ring</text>
+  <line x1="238" y1="196" x2="428" y2="196" stroke="#ddd" stroke-width="1"/>
+  <text x="244" y="208" font-family="Courier New, monospace" font-size="8" fill="#333">C1-C2   1.0    0     0</text>
+  <text x="244" y="221" font-family="Courier New, monospace" font-size="8" fill="#e74c3c">C2=O3   2.0    0     0</text>
+  <text x="244" y="234" font-family="Courier New, monospace" font-size="8" fill="#333">C2-N4   1.0    0     0</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="444" y1="148" x2="466" y2="148" stroke="#333" stroke-width="1.6" marker-end="url(#mgf-arr-dark)"/>
+
+  <!-- Panel 3: MPNN Update and Readout -->
+  <rect x="470" y="38" width="234" height="220" rx="8" fill="#27ae60" fill-opacity="0.10" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="587" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#27ae60">3. MPNN Layers &amp; Readout</text>
+
+  <!-- Step A: Message -->
+  <rect x="484" y="68" width="206" height="44" rx="6" fill="#fff" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="587" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Message Aggregation</text>
+  <text x="587" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">m_i = sum_j M(h_i, h_j, e_ij)</text>
+
+  <line x1="587" y1="112" x2="587" y2="128" stroke="#27ae60" stroke-width="1.6" marker-end="url(#mgf-arr-green)"/>
+
+  <!-- Step B: Update -->
+  <rect x="484" y="130" width="206" height="44" rx="6" fill="#fff" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="587" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">Node State Update (L hops)</text>
+  <text x="587" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">h_i^(t+1) = U(h_i^(t), m_i^(t+1))</text>
+
+  <line x1="587" y1="174" x2="587" y2="190" stroke="#9b59b6" stroke-width="1.6" marker-end="url(#mgf-arr-purple)"/>
+
+  <!-- Step C: Graph Readout -->
+  <rect x="484" y="192" width="206" height="52" rx="6" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="587" y="209" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#9b59b6">Global Readout Pool</text>
+  <text x="587" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">h_G = sum_i h_i^(L)  -&gt;  y_hat</text>
+  <text x="587" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Predicts solubility, binding, toxicity</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Message passing learns chemical environments end to end instead of relying on fixed hash tables</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">After L rounds, every atom embedding summarises its L-bond neighbourhood, and permutation-invariant pooling yields one vector per molecule</text>
+</svg>

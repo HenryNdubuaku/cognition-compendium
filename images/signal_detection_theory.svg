@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="sdt-arrow-r" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#333"/>
+    </marker>
+    <marker id="sdt-arrow-l" markerWidth="7" markerHeight="6" refX="1" refY="3" orient="auto">
+      <path d="M7,0 L0,3 L7,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" font-size="15" font-weight="bold" fill="#333" text-anchor="middle">Signal Detection Theory: Sensitivity (d') vs Criterion (c)</text>
+
+  <!-- Left Panel: Evidence Distributions -->
+  <rect x="18" y="38" width="424" height="256" rx="8" fill="#3498db" fill-opacity="0.04" stroke="#3498db" stroke-width="1.2"/>
+  <text x="230" y="56" font-size="11.5" font-weight="bold" fill="#333" text-anchor="middle">Internal Evidence Distributions</text>
+
+  <!-- Baseline axis -->
+  <line x1="38" y1="242" x2="424" y2="242" stroke="#333" stroke-width="1.3" marker-end="url(#sdt-arrow-r)"/>
+  <text x="230" y="282" font-size="10" fill="#666" text-anchor="middle">Internal sensory evidence (x)</text>
+  <text x="115" y="258" font-size="9.5" font-weight="bold" fill="#3498db" text-anchor="middle">Respond "No"</text>
+  <text x="340" y="258" font-size="9.5" font-weight="bold" fill="#27ae60" text-anchor="middle">Respond "Yes"</text>
+
+  <!-- Shaded regions under Noise (centred at x=165) and Signal (centred at x=285), criterion at x=235 -->
+  <!-- False Alarm fill: Noise curve to the right of c=235 -->
+  <path d="M 235,242 L 235,172 Q 252,216 275,235 Q 295,241 320,242 Z" fill="#e74c3c" fill-opacity="0.30"/>
+  <!-- Hit fill: Signal curve to the right of c=235 -->
+  <path d="M 235,242 L 235,148 Q 260,96 285,96 Q 315,96 340,178 Q 362,232 405,242 Z" fill="#27ae60" fill-opacity="0.18"/>
+  <!-- Miss fill: Signal curve to the left of c=235 -->
+  <path d="M 165,242 Q 202,232 235,148 L 235,242 Z" fill="#9b59b6" fill-opacity="0.18"/>
+
+  <!-- Noise Bell Curve N(0, 1): peak at x=165, y=96 -->
+  <path d="M 48,242 Q 86,238 112,188 Q 138,96 165,96 Q 192,96 218,188 Q 246,236 290,242" fill="none" stroke="#3498db" stroke-width="2.4"/>
+  <!-- Signal + Noise Bell Curve N(d', 1): peak at x=285, y=96 -->
+  <path d="M 168,242 Q 206,238 232,188 Q 258,96 285,96 Q 312,96 338,188 Q 366,236 410,242" fill="none" stroke="#e74c3c" stroke-width="2.4"/>
+
+  <!-- Peak labels -->
+  <text x="148" y="88" font-size="10" font-weight="bold" fill="#3498db" text-anchor="middle">Noise</text>
+  <text x="305" y="88" font-size="10" font-weight="bold" fill="#e74c3c" text-anchor="middle">Signal + Noise</text>
+
+  <!-- d' span arrow -->
+  <line x1="168" y1="74" x2="282" y2="74" stroke="#333" stroke-width="1.5" marker-start="url(#sdt-arrow-l)" marker-end="url(#sdt-arrow-r)"/>
+  <rect x="200" y="62" width="50" height="17" rx="4" fill="#ffffff" stroke="#333" stroke-width="0.8"/>
+  <text x="225" y="74" font-size="10" font-weight="bold" fill="#333" text-anchor="middle">d'</text>
+
+  <!-- Decision Criterion line at x=235 -->
+  <line x1="235" y1="100" x2="235" y2="248" stroke="#f39c12" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <rect x="196" y="102" width="78" height="18" rx="4" fill="#f39c12" fill-opacity="0.18" stroke="#f39c12" stroke-width="1"/>
+  <text x="235" y="114" font-size="9.5" font-weight="bold" fill="#333" text-anchor="middle">Criterion c</text>
+
+  <!-- Region labels -->
+  <text x="115" y="178" font-size="9.5" font-weight="bold" fill="#3498db" text-anchor="middle">Correct</text>
+  <text x="115" y="190" font-size="9.5" font-weight="bold" fill="#3498db" text-anchor="middle">Rejection</text>
+
+  <text x="210" y="218" font-size="9" font-weight="bold" fill="#9b59b6" text-anchor="middle">Miss</text>
+  <text x="262" y="232" font-size="9" font-weight="bold" fill="#e74c3c" text-anchor="middle">FA</text>
+  <text x="315" y="175" font-size="10" font-weight="bold" fill="#27ae60" text-anchor="middle">Hit</text>
+
+  <!-- Right Panel: ROC Curve -->
+  <rect x="456" y="38" width="246" height="256" rx="8" fill="#27ae60" fill-opacity="0.04" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="579" y="56" font-size="11.5" font-weight="bold" fill="#333" text-anchor="middle">ROC Curve</text>
+
+  <!-- Plot box: x in [500, 676], y in [78, 246] -->
+  <rect x="500" y="78" width="176" height="168" fill="#ffffff" stroke="#666" stroke-width="1"/>
+  <!-- Chance diagonal -->
+  <line x1="500" y1="246" x2="676" y2="78" stroke="#999" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="615" y="182" font-size="8.5" fill="#666" transform="rotate(-43 615 182)">d' = 0 (chance)</text>
+
+  <!-- ROC curve d' = 1.2 (green) -->
+  <path d="M 500,246 Q 528,136 676,78" fill="none" stroke="#27ae60" stroke-width="2.2"/>
+  <text x="616" y="130" font-size="9" font-weight="bold" fill="#27ae60">d' = 1.2</text>
+
+  <!-- ROC curve d' = 2.4 (blue) -->
+  <path d="M 500,246 Q 506,86 676,78" fill="none" stroke="#3498db" stroke-width="2.2"/>
+  <text x="546" y="97" font-size="9" font-weight="bold" fill="#3498db">d' = 2.4</text>
+
+  <!-- Operating point dot for criterion c -->
+  <circle cx="556" cy="146" r="5" fill="#f39c12" stroke="#333" stroke-width="1.2"/>
+  <text x="566" y="156" font-size="8.5" font-weight="bold" fill="#333">moving c</text>
+  <text x="566" y="166" font-size="8" fill="#666">slides along curve</text>
+
+  <!-- Axis labels -->
+  <text x="588" y="264" font-size="9.5" fill="#666" text-anchor="middle">False Alarm Rate P(FA)</text>
+  <text x="480" y="162" font-size="9.5" fill="#666" text-anchor="middle" transform="rotate(-90 480 162)">Hit Rate P(Hit)</text>
+  <text x="500" y="258" font-size="8" fill="#666" text-anchor="middle">0</text>
+  <text x="676" y="258" font-size="8" fill="#666" text-anchor="middle">1</text>
+  <text x="492" y="84" font-size="8" fill="#666" text-anchor="end">1</text>
+
+  <!-- Takeaway bar -->
+  <rect x="18" y="306" width="684" height="24" rx="6" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1"/>
+  <text x="360" y="322" font-size="10" font-weight="bold" fill="#333" text-anchor="middle">Sensitivity d' separates perception from decision bias c: higher d' lifts the ROC curve; shifting c moves along it.</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="lms-arr-dark" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#333"/>
+    </marker>
+    <marker id="lms-arr-blue" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#3498db"/>
+    </marker>
+    <marker id="lms-arr-red" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#e74c3c"/>
+    </marker>
+    <marker id="lms-arr-green" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#27ae60"/>
+    </marker>
+    <marker id="lms-arr-orange" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#f39c12"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#333">Adaptive LMS Noise Cancellation Loop (Sample-by-Sample Online SGD)</text>
+
+  <!-- Main Diagram Container -->
+  <rect x="14" y="36" width="514" height="226" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.2"/>
+
+  <!-- TOP INPUT Primary Sensor d[n] = s[n] + v[n] -->
+  <rect x="28" y="54" width="166" height="44" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="111" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#1e8449">Primary Sensor d[n]</text>
+  <text x="111" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">Clean s[n] + Noise v[n]</text>
+
+  <!-- Horizontal arrow from Primary Sensor to Summing Junction -->
+  <line x1="194" y1="76" x2="366" y2="76" stroke="#27ae60" stroke-width="1.8" marker-end="url(#lms-arr-green)"/>
+  <text x="282" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Voice + echo, or PPG + motion</text>
+
+  <!-- BOTTOM INPUT Reference Signal x[n] -->
+  <rect x="28" y="138" width="132" height="44" rx="7" fill="#3498db" fill-opacity="0.15" stroke="#3498db" stroke-width="1.4"/>
+  <text x="94" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#21618c">Reference x[n]</text>
+  <text x="94" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#333">Correlated noise source</text>
+
+  <!-- Arrow from Reference to Adaptive Filter -->
+  <line x1="160" y1="160" x2="206" y2="160" stroke="#3498db" stroke-width="1.8" marker-end="url(#lms-arr-blue)"/>
+
+  <!-- ADAPTIVE FIR FILTER BOX -->
+  <rect x="210" y="136" width="128" height="48" rx="7" fill="#9b59b6" fill-opacity="0.15" stroke="#9b59b6" stroke-width="1.6"/>
+  <text x="274" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#6c3483">Adaptive FIR w[n]</text>
+  <text x="274" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">y_hat[n] = w[n]^T x[n]</text>
+
+  <!-- Arrow from Adaptive Filter to Summing Junction -->
+  <path d="M 338,160 L 384,160 L 384,96" fill="none" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#lms-arr-dark)"/>
+  <text x="366" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#6c3483">y_hat[n]</text>
+
+  <!-- SUMMING JUNCTION (+) (-) -->
+  <circle cx="384" cy="76" r="15" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+  <text x="378" y="79" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#27ae60">+</text>
+  <text x="387" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e74c3c">-</text>
+
+  <!-- OUTPUT Clean Residual e[n] -->
+  <line x1="399" y1="76" x2="432" y2="76" stroke="#27ae60" stroke-width="2" marker-end="url(#lms-arr-green)"/>
+  <rect x="436" y="54" width="82" height="44" rx="7" fill="#27ae60" fill-opacity="0.22" stroke="#27ae60" stroke-width="1.6"/>
+  <text x="477" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#1e8449">Clean e[n]</text>
+  <text x="477" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">d[n] - y_hat[n]</text>
+
+  <!-- LMS UPDATE RULE BOX -->
+  <rect x="194" y="206" width="212" height="44" rx="7" fill="#f39c12" fill-opacity="0.16" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="300" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#b9770e">LMS Weight Update Rule</text>
+  <text x="300" y="239" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#333">w[n+1] = w[n] + mu e[n] x[n]</text>
+
+  <!-- Feedback Error line from e[n] down to LMS Update box -->
+  <circle cx="422" cy="76" r="3" fill="#e74c3c"/>
+  <path d="M 422,76 L 422,228 L 410,228" fill="none" stroke="#e74c3c" stroke-width="1.7" stroke-dasharray="4,2" marker-end="url(#lms-arr-red)"/>
+  <text x="446" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#c0392b">Error e[n]</text>
+
+  <!-- Reference tap branch down into LMS Update box -->
+  <circle cx="176" cy="160" r="3" fill="#3498db"/>
+  <path d="M 176,160 L 176,228 L 190,228" fill="none" stroke="#3498db" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#lms-arr-blue)"/>
+
+  <!-- Diagonal classic adaptive update arrow piercing FIR block -->
+  <line x1="258" y1="206" x2="294" y2="128" stroke="#f39c12" stroke-width="2" marker-end="url(#lms-arr-orange)"/>
+
+  <!-- RIGHT PANEL Learning Curve & Applications -->
+  <rect x="538" y="36" width="168" height="226" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="622" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1e8449">Online Convergence</text>
+
+  <!-- Convergence mini-plot -->
+  <rect x="550" y="64" width="144" height="100" rx="5" fill="#ffffff" stroke="#27ae60" stroke-width="1"/>
+  <line x1="564" y1="150" x2="686" y2="150" stroke="#333" stroke-width="1" marker-end="url(#lms-arr-dark)"/>
+  <line x1="564" y1="150" x2="564" y2="74" stroke="#333" stroke-width="1" marker-end="url(#lms-arr-dark)"/>
+  <text x="624" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.2" fill="#333">Sample n</text>
+  <text x="572" y="84" font-family="Arial, sans-serif" font-size="7.2" font-weight="bold" fill="#c0392b">Error^2</text>
+  <!-- Exponentially decaying learning curve -->
+  <path d="M 568,84 C 584,118 602,136 626,142 C 646,146 664,146 682,146" fill="none" stroke="#e74c3c" stroke-width="2.1"/>
+  <!-- Noise floor dashed line -->
+  <line x1="566" y1="146" x2="682" y2="146" stroke="#27ae60" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="646" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.2" font-weight="bold" fill="#1e8449">Tracks live</text>
+
+  <!-- Applications box -->
+  <rect x="550" y="172" width="144" height="80" rx="5" fill="#ffffff" stroke="#3498db" stroke-width="1"/>
+  <text x="622" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#21618c">Where LMS Shines</text>
+  <text x="558" y="203" font-family="Arial, sans-serif" font-size="7.6" fill="#333">1. Video call echo removal</text>
+  <text x="558" y="218" font-family="Arial, sans-serif" font-size="7.6" fill="#333">2. Active noise headphones</text>
+  <text x="558" y="233" font-family="Arial, sans-serif" font-size="7.6" fill="#333">3. Wearable PPG motion fix</text>
+  <text x="558" y="246" font-family="Arial, sans-serif" font-size="7.2" font-weight="bold" fill="#b9770e">Stable if 0 &lt; mu &lt; 2/l_max</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="14" y="274" width="692" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#333">LMS learns the hidden interference path online, subtracting correlated noise while leaving clean signal untouched.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.7" fill="#555">Directly equivalent to sample-by-sample SGD, NLMS adapts safely across acoustic rooms, headphones, and wearables.</text>
+</svg>

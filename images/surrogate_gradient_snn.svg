@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="sg-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="sg-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+    <marker id="sg-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Surrogate Gradient Trick (Exact Binary Spikes Forward, Smooth Window Backward)</text>
+
+  <!-- LEFT PANEL: Forward Pass -->
+  <rect x="18" y="38" width="322" height="224" rx="10" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.4"/>
+  <text x="179" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3498db">Forward Pass (True Heaviside Step)</text>
+
+  <!-- Axes -->
+  <line x1="48" y1="212" x2="314" y2="212" stroke="#333" stroke-width="1.3" marker-end="url(#sg-arr-dark)"/>
+  <line x1="181" y1="224" x2="181" y2="74" stroke="#333" stroke-width="1.3" marker-end="url(#sg-arr-dark)"/>
+  <text x="316" y="226" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#333">U - theta</text>
+  <text x="188" y="82" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#3498db">S = Theta(U - theta)</text>
+  <text x="174" y="114" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" fill="#333">1</text>
+  <text x="174" y="225" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" fill="#333">0</text>
+
+  <!-- Heaviside Step Function -->
+  <path d="M 54,212 L 181,212 L 181,110 L 306,110" fill="none" stroke="#3498db" stroke-width="3"/>
+  <circle cx="181" cy="212" r="3.5" fill="#ffffff" stroke="#3498db" stroke-width="2"/>
+  <circle cx="181" cy="110" r="3.5" fill="#3498db"/>
+
+  <!-- Dead gradient callout -->
+  <rect x="44" y="130" width="126" height="44" rx="6" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.1"/>
+  <text x="107" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">True Derivative</text>
+  <text x="107" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">0 almost everywhere</text>
+  <text x="107" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">infinity at U = theta</text>
+
+  <text x="179" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Inference uses exact 0 or 1 spikes (hardware faithful)</text>
+
+  <!-- Center Swap Badge -->
+  <rect x="345" y="128" width="30" height="44" rx="6" fill="#9b59b6" fill-opacity="0.16" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="360" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#9b59b6">BPTT</text>
+  <text x="360" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#9b59b6">swap</text>
+
+  <!-- RIGHT PANEL: Backward Pass -->
+  <rect x="380" y="38" width="322" height="224" rx="10" fill="#27ae60" fill-opacity="0.06" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="541" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#27ae60">Backward Pass (Fast-Sigmoid Surrogate)</text>
+
+  <!-- Axes -->
+  <line x1="410" y1="212" x2="676" y2="212" stroke="#333" stroke-width="1.3" marker-end="url(#sg-arr-dark)"/>
+  <line x1="541" y1="224" x2="541" y2="74" stroke="#333" stroke-width="1.3" marker-end="url(#sg-arr-dark)"/>
+  <text x="678" y="226" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#333">U - theta</text>
+  <text x="549" y="82" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#27ae60">dS / dU approx</text>
+
+  <!-- Faint Dirac delta dashed spike -->
+  <line x1="541" y1="212" x2="541" y2="86" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+  <!-- Smooth Fast-Sigmoid Bell Curve -->
+  <path d="M 416,210 C 460,208 498,198 518,162 C 529,140 535,104 541,104 C 547,104 553,140 564,162 C 584,198 622,208 666,210" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="2.8"/>
+
+  <!-- Formula label -->
+  <rect x="572" y="102" width="118" height="36" rx="6" fill="#ffffff" stroke="#27ae60" stroke-width="1.1"/>
+  <text x="631" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#27ae60">Surrogate Slope</text>
+  <text x="631" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">1 / (1 + k |U - theta|)^2</text>
+
+  <text x="541" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Neurons near threshold get strong, clean gradient updates</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Surrogate gradients separate forward execution from backward differentiation without breaking binary spikes.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">The smooth bell curve tells gradient descent which near-threshold neurons should nudge weights up or down.</text>
+</svg>

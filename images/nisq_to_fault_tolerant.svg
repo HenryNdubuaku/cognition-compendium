@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="ft-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">From Noisy NISQ Processors to Fault-Tolerant Quantum Utility</text>
+
+  <!-- Stage 1 NISQ Era -->
+  <rect x="14" y="42" width="210" height="172" rx="8" fill="#e74c3c" fill-opacity="0.08" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="119" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#c0392b">1. NISQ Era (Physical)</text>
+  <text x="119" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#666">50 to 1000 noisy qubits</text>
+
+  <!-- Inner boxes -->
+  <rect x="26" y="85" width="186" height="52" rx="6" fill="#f39c12" fill-opacity="0.14" stroke="#f39c12" stroke-width="1.1"/>
+  <text x="119" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#b9770e">Hardware Noise Channels</text>
+  <text x="119" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#333">T1 damping &amp; T2 dephasing</text>
+  <text x="119" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Depolarising &amp; readout errors</text>
+
+  <rect x="26" y="146" width="186" height="56" rx="6" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.1"/>
+  <text x="119" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#c0392b">Error Mitigation (QEM)</text>
+  <text x="119" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#333">Zero-Noise Extrapolation (ZNE)</text>
+  <text x="119" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">PEC (exponential shot cost)</text>
+
+  <!-- Arrow 1 to 2 -->
+  <line x1="224" y1="128" x2="252" y2="128" stroke="#333" stroke-width="1.8" marker-end="url(#ft-arr-dark)"/>
+
+  <!-- Stage 2 Surface Code QEC -->
+  <rect x="254" y="42" width="212" height="172" rx="8" fill="#9b59b6" fill-opacity="0.08" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="360" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#6c3483">2. Surface-Code QEC</text>
+  <text x="360" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#666">Below ~1% gate error threshold</text>
+
+  <!-- Mini Surface Code Lattice -->
+  <rect x="314" y="86" width="30" height="26" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1"/>
+  <rect x="344" y="86" width="30" height="26" fill="#27ae60" fill-opacity="0.22" stroke="#27ae60" stroke-width="1"/>
+  <rect x="374" y="86" width="30" height="26" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1"/>
+  <rect x="314" y="112" width="30" height="26" fill="#27ae60" fill-opacity="0.22" stroke="#27ae60" stroke-width="1"/>
+  <rect x="344" y="112" width="30" height="26" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1"/>
+  <rect x="374" y="112" width="30" height="26" fill="#27ae60" fill-opacity="0.22" stroke="#27ae60" stroke-width="1"/>
+
+  <text x="329" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">X</text>
+  <text x="359" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#1e8449">Z</text>
+  <text x="389" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">X</text>
+  <text x="329" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#1e8449">Z</text>
+  <text x="359" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">X</text>
+  <text x="389" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#1e8449">Z</text>
+
+  <!-- Data qubit dots at corners -->
+  <circle cx="344" cy="112" r="3" fill="#333"/>
+  <circle cx="374" cy="112" r="3" fill="#333"/>
+  <circle cx="344" cy="138" r="3" fill="#333"/>
+  <circle cx="374" cy="138" r="3" fill="#333"/>
+
+  <text x="360" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#6c3483">Parity Stabiliser Syndrome Checks</text>
+  <text x="360" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#333">100 to 1000 physical per logical qubit</text>
+  <text x="360" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">Detects X/Z flips without collapsing state</text>
+  <text x="360" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#6c3483">Exponential logical error suppression</text>
+
+  <!-- Arrow 2 to 3 -->
+  <line x1="466" y1="128" x2="494" y2="128" stroke="#333" stroke-width="1.8" marker-end="url(#ft-arr-dark)"/>
+
+  <!-- Stage 3 Fault-Tolerant Utility -->
+  <rect x="496" y="42" width="210" height="172" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="601" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#1e8449">3. Fault-Tolerant Utility</text>
+  <text x="601" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#666">Thousands of clean logical qubits</text>
+
+  <rect x="508" y="85" width="186" height="58" rx="6" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.1"/>
+  <text x="601" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1e8449">Likely Quantum Advantage</text>
+  <text x="601" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#333">Quantum chemistry &amp; catalysis</text>
+  <text x="601" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#333">Materials &amp; native quantum data</text>
+
+  <rect x="508" y="150" width="186" height="52" rx="6" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.1"/>
+  <text x="601" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#21618c">Classical GPUs Still Win</text>
+  <text x="601" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#333">Large text, vision &amp; tabular ML</text>
+  <text x="601" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#555">No data-loading bottleneck</text>
+
+  <!-- Middle horizontal comparison bar -->
+  <rect x="14" y="224" width="692" height="38" rx="6" fill="#3498db" fill-opacity="0.08" stroke="#3498db" stroke-width="1.1"/>
+  <text x="360" y="239" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#21618c">Quantum-Inspired Dequantisation Checkpoint</text>
+  <text x="360" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.3" fill="#333">Fair classical sample-and-query baselines remove claimed speedups on low-rank classical datasets</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="14" y="274" width="692" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Error mitigation stretches near-term NISQ hardware, whereas fault-tolerant stabilisers unlock deep circuits</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Quantum processors complement GPUs by tackling inherently quantum physics rather than replacing classical AI.</text>
+</svg>

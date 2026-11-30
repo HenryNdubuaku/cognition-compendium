@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <defs>
+    <marker id="ed-arr-blue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#3498db"/>
+    </marker>
+    <marker id="ed-arr-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#e74c3c"/>
+    </marker>
+    <marker id="ed-arr-dark" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Neural Encoding (Stimulus -&gt; Brain) vs Neural Decoding (Brain -&gt; Stimulus)</text>
+
+  <!-- TOP LANE: ENCODING MODEL -->
+  <rect x="16" y="40" width="688" height="114" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.2"/>
+  <text x="30" y="58" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">1. Neural Encoding Model (Testing Hypotheses of Cortical Computation)</text>
+
+  <!-- Stimulus x -->
+  <rect x="30" y="72" width="96" height="66" rx="7" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.5"/>
+  <text x="78" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#3498db">Stimulus x</text>
+  <text x="78" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Image, speech,</text>
+  <text x="78" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">or movie clip</text>
+
+  <line x1="126" y1="105" x2="152" y2="105" stroke="#3498db" stroke-width="1.8" marker-end="url(#ed-arr-blue)"/>
+
+  <!-- Feature Model phi(x) -->
+  <rect x="156" y="72" width="124" height="66" rx="7" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="218" y="93" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#9b59b6">Features phi(x)</text>
+  <text x="218" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">CNN / ViT / LLM</text>
+  <text x="218" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">hidden activations</text>
+
+  <line x1="280" y1="105" x2="306" y2="105" stroke="#3498db" stroke-width="1.8" marker-end="url(#ed-arr-blue)"/>
+
+  <!-- Bottleneck / Ridge Map -->
+  <rect x="310" y="72" width="144" height="66" rx="7" fill="#f39c12" fill-opacity="0.15" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="382" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#d35400">Ridge / Bottleneck</text>
+  <text x="382" y="107" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">W = (X'X + lI)^-1 X'Y</text>
+  <text x="382" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">or low-rank U * V'</text>
+
+  <line x1="454" y1="105" x2="480" y2="105" stroke="#3498db" stroke-width="1.8" marker-end="url(#ed-arr-blue)"/>
+
+  <!-- Predicted Brain Response -->
+  <rect x="484" y="72" width="102" height="66" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="535" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#27ae60">Predicted y_hat</text>
+  <text x="535" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Held-out voxels</text>
+  <text x="535" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">or spike rates</text>
+
+  <line x1="586" y1="105" x2="606" y2="105" stroke="#333" stroke-width="1.5" marker-end="url(#ed-arr-dark)"/>
+
+  <!-- Noise Ceiling Score -->
+  <rect x="610" y="72" width="82" height="66" rx="7" fill="#fff" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="651" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Score</text>
+  <text x="651" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">r / r_ceil</text>
+  <text x="651" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">noise-normalised</text>
+
+  <!-- BOTTOM LANE: DECODING MODEL -->
+  <rect x="16" y="166" width="688" height="114" rx="8" fill="#e74c3c" fill-opacity="0.06" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="30" y="184" text-anchor="start" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#e74c3c">2. Neural Decoding Model (Reading Out Perceived Content &amp; Reconstructing Stimuli)</text>
+
+  <!-- Recorded Brain Activity y -->
+  <rect x="30" y="198" width="124" height="66" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="92" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#27ae60">Brain Activity y</text>
+  <text x="92" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">fMRI / EEG / MEG /</text>
+  <text x="92" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Neuropixels spikes</text>
+
+  <line x1="154" y1="231" x2="184" y2="231" stroke="#e74c3c" stroke-width="1.8" marker-end="url(#ed-arr-red)"/>
+
+  <!-- Decoder Ridge / MLP -->
+  <rect x="188" y="198" width="136" height="66" rx="7" fill="#e74c3c" fill-opacity="0.14" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="256" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#e74c3c">Linear / MLP Decoder</text>
+  <text x="256" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Maps brain vector y</text>
+  <text x="256" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">to latent code z_hat</text>
+
+  <line x1="324" y1="231" x2="354" y2="231" stroke="#e74c3c" stroke-width="1.8" marker-end="url(#ed-arr-red)"/>
+
+  <!-- Semantic / Diffusion Prior -->
+  <rect x="358" y="198" width="154" height="66" rx="7" fill="#9b59b6" fill-opacity="0.14" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="435" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#9b59b6">Generative Prior</text>
+  <text x="435" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">CLIP + Diffusion model</text>
+  <text x="435" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">or LLM language prior</text>
+
+  <line x1="512" y1="231" x2="542" y2="231" stroke="#e74c3c" stroke-width="1.8" marker-end="url(#ed-arr-red)"/>
+
+  <!-- Reconstructed Stimulus -->
+  <rect x="546" y="198" width="146" height="66" rx="7" fill="#3498db" fill-opacity="0.14" stroke="#3498db" stroke-width="1.5"/>
+  <text x="619" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#3498db">Decoded Output x_hat</text>
+  <text x="619" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Reconstructed image,</text>
+  <text x="619" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">category, or text</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="292" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Key Intuition: Encoding asks "what features explain this brain area?" while decoding asks "what information can be read out?"</text>
+  <text x="360" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Normalising by the noise ceiling and testing across contexts separates genuine neural alignment from overfitting.</text>
+</svg>

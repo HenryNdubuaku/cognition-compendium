@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <defs>
+    <marker id="arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">The Brain-Machine Interface Recording Spectrum</text>
+
+  <!-- Left Panel Anatomical Tissue Layers -->
+  <rect x="14" y="40" width="440" height="238" rx="8" fill="#ffffff" stroke="#3498db" stroke-width="1.3"/>
+  <text x="234" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#3498db">1. Recording Depth Across Cranial Layers</text>
+
+  <!-- Layer 1 Scalp -->
+  <rect x="26" y="90" width="416" height="32" rx="4" fill="#f39c12" fill-opacity="0.16" stroke="#f39c12" stroke-width="1"/>
+  <text x="34" y="109" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#b9770e">Scalp</text>
+
+  <!-- Layer 2 Skull -->
+  <rect x="26" y="124" width="416" height="34" rx="4" fill="#666666" fill-opacity="0.15" stroke="#666" stroke-width="1"/>
+  <text x="34" y="140" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#444">Skull</text>
+  <text x="34" y="152" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Blurs &amp; damps signal</text>
+
+  <!-- Layer 3 Dura / Cortical Surface -->
+  <rect x="26" y="160" width="416" height="32" rx="4" fill="#3498db" fill-opacity="0.13" stroke="#3498db" stroke-width="1"/>
+  <text x="34" y="179" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#21618c">Dura &amp; Surface</text>
+
+  <!-- Layer 4 Cerebral Cortex -->
+  <rect x="26" y="194" width="416" height="74" rx="4" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1"/>
+  <text x="34" y="213" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#6c3483">Cortex</text>
+  <text x="34" y="226" font-family="Arial, sans-serif" font-size="7.5" fill="#666">Living pyramidal</text>
+  <text x="34" y="237" font-family="Arial, sans-serif" font-size="7.5" fill="#666">neurons (spikes)</text>
+
+  <!-- Subtle cortical neuron dots -->
+  <circle cx="148" cy="236" r="3" fill="#9b59b6" fill-opacity="0.5"/>
+  <circle cx="170" cy="248" r="3" fill="#9b59b6" fill-opacity="0.5"/>
+  <circle cx="242" cy="242" r="3" fill="#9b59b6" fill-opacity="0.5"/>
+  <circle cx="316" cy="246" r="3" fill="#9b59b6" fill-opacity="0.5"/>
+  <circle cx="332" cy="234" r="3" fill="#9b59b6" fill-opacity="0.5"/>
+  <circle cx="390" cy="240" r="3" fill="#9b59b6" fill-opacity="0.5"/>
+  <circle cx="408" cy="252" r="3" fill="#9b59b6" fill-opacity="0.5"/>
+
+  <!-- Electrode 1 EEG on top of scalp -->
+  <rect x="132" y="76" width="22" height="14" rx="3" fill="#27ae60" stroke="#1e8449" stroke-width="1.2"/>
+  <rect x="160" y="76" width="22" height="14" rx="3" fill="#27ae60" stroke="#1e8449" stroke-width="1.2"/>
+  <line x1="143" y1="76" x2="143" y2="68" stroke="#27ae60" stroke-width="1.5"/>
+  <line x1="171" y1="76" x2="171" y2="68" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="157" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">EEG / fNIRS</text>
+
+  <!-- Electrode 2 ECoG on cortical surface -->
+  <rect x="210" y="178" width="54" height="10" rx="3" fill="#3498db" stroke="#21618c" stroke-width="1.2"/>
+  <circle cx="220" cy="183" r="2.2" fill="#fff"/>
+  <circle cx="237" cy="183" r="2.2" fill="#fff"/>
+  <circle cx="254" cy="183" r="2.2" fill="#fff"/>
+  <text x="237" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#21618c">ECoG Grid</text>
+
+  <!-- Electrode 3 Stentrode in blood vessel -->
+  <ellipse cx="294" cy="176" rx="18" ry="8" fill="#e74c3c" fill-opacity="0.22" stroke="#e74c3c" stroke-width="1.2"/>
+  <line x1="281" y1="176" x2="307" y2="176" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <text x="294" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c0392b">Stentrode</text>
+
+  <!-- Electrode 4 Utah Array rigid needles -->
+  <rect x="330" y="185" width="38" height="9" rx="2" fill="#9b59b6" stroke="#6c3483" stroke-width="1.2"/>
+  <line x1="336" y1="194" x2="336" y2="236" stroke="#6c3483" stroke-width="1.6"/>
+  <line x1="345" y1="194" x2="345" y2="236" stroke="#6c3483" stroke-width="1.6"/>
+  <line x1="354" y1="194" x2="354" y2="236" stroke="#6c3483" stroke-width="1.6"/>
+  <line x1="363" y1="194" x2="363" y2="236" stroke="#6c3483" stroke-width="1.6"/>
+  <text x="349" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#6c3483">Utah Array</text>
+
+  <!-- Electrode 5 Flexible polymer threads -->
+  <path d="M 392,188 Q 388,214 394,244" fill="none" stroke="#e74c3c" stroke-width="1.7"/>
+  <path d="M 404,188 Q 410,214 404,246" fill="none" stroke="#e74c3c" stroke-width="1.7"/>
+  <path d="M 416,188 Q 412,216 418,242" fill="none" stroke="#e74c3c" stroke-width="1.7"/>
+  <text x="405" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c0392b">Flex Threads</text>
+
+  <!-- Right Panel Tradeoff Scatter -->
+  <rect x="466" y="40" width="240" height="238" rx="8" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="586" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#9b59b6">2. Clarity vs Surgical Risk</text>
+
+  <!-- Axes -->
+  <line x1="504" y1="242" x2="504" y2="74" stroke="#333" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <line x1="504" y1="242" x2="688" y2="242" stroke="#333" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+  <text x="484" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333" transform="rotate(-90 484 158)">Spatial Clarity &amp; Bandwidth</text>
+  <text x="596" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">Surgical Invasiveness</text>
+
+  <!-- Frontier curve -->
+  <path d="M 522,222 Q 590,170 662,96" fill="none" stroke="#888" stroke-width="1.4" stroke-dasharray="4,3"/>
+
+  <!-- Dream zone -->
+  <rect x="514" y="78" width="92" height="32" rx="6" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="560" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#1e8449">Ideal Frontier</text>
+  <text x="560" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#1e8449">High clarity, safe</text>
+
+  <!-- Points -->
+  <circle cx="526" cy="220" r="6" fill="#27ae60" stroke="#fff" stroke-width="1.2"/>
+  <text x="536" y="224" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60">EEG / fNIRS (cm)</text>
+
+  <circle cx="578" cy="182" r="6" fill="#f39c12" stroke="#fff" stroke-width="1.2"/>
+  <text x="588" y="186" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#d35400">Stentrode (vessel)</text>
+
+  <circle cx="614" cy="148" r="6" fill="#3498db" stroke="#fff" stroke-width="1.2"/>
+  <text x="624" y="152" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#21618c">ECoG (mm)</text>
+
+  <circle cx="658" cy="100" r="6.5" fill="#e74c3c" stroke="#fff" stroke-width="1.2"/>
+  <text x="652" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#c0392b">Intracortical</text>
+  <text x="652" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#666">(30 kHz spikes)</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="14" y="292" width="692" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="307" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">The skull acts as a spatial and frequency filter, creating a physical tradeoff between clarity and surgery</text>
+  <text x="360" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Closer electrodes capture single-neuron spikes at 30 kHz but face immune scarring and micromotion.</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="qcbm-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="qcbm-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+    <marker id="qcbm-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Quantum Circuit Born Machine (QCBM) Generative Training Loop</text>
+
+  <!-- Stage 1 Parameterised Quantum Circuit -->
+  <rect x="14" y="42" width="234" height="146" rx="8" fill="#3498db" fill-opacity="0.08" stroke="#3498db" stroke-width="1.5"/>
+  <text x="131" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#21618c">1. Parameterised Circuit U(theta)</text>
+
+  <!-- 3 Qubit Wires -->
+  <text x="26" y="88" font-family="Arial, sans-serif" font-size="8.5" fill="#333">|0&gt;</text>
+  <line x1="42" y1="85" x2="232" y2="85" stroke="#333" stroke-width="1.2"/>
+
+  <text x="26" y="118" font-family="Arial, sans-serif" font-size="8.5" fill="#333">|0&gt;</text>
+  <line x1="42" y1="115" x2="232" y2="115" stroke="#333" stroke-width="1.2"/>
+
+  <text x="26" y="148" font-family="Arial, sans-serif" font-size="8.5" fill="#333">|0&gt;</text>
+  <line x1="42" y1="145" x2="232" y2="145" stroke="#333" stroke-width="1.2"/>
+
+  <!-- Layer 1 Ry gates -->
+  <rect x="54" y="75" width="32" height="20" rx="4" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1.2"/>
+  <text x="70" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">Ry</text>
+
+  <rect x="54" y="105" width="32" height="20" rx="4" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1.2"/>
+  <text x="70" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">Ry</text>
+
+  <rect x="54" y="135" width="32" height="20" rx="4" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1.2"/>
+  <text x="70" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">Ry</text>
+
+  <!-- Entangling CNOTs -->
+  <circle cx="110" cy="85" r="3.5" fill="#9b59b6"/>
+  <line x1="110" y1="85" x2="110" y2="122" stroke="#9b59b6" stroke-width="1.5"/>
+  <circle cx="110" cy="115" r="7" fill="#ffffff" stroke="#9b59b6" stroke-width="1.4"/>
+  <line x1="104" y1="115" x2="116" y2="115" stroke="#9b59b6" stroke-width="1.2"/>
+  <line x1="110" y1="109" x2="110" y2="121" stroke="#9b59b6" stroke-width="1.2"/>
+
+  <circle cx="132" cy="115" r="3.5" fill="#9b59b6"/>
+  <line x1="132" y1="115" x2="132" y2="152" stroke="#9b59b6" stroke-width="1.5"/>
+  <circle cx="132" cy="145" r="7" fill="#ffffff" stroke="#9b59b6" stroke-width="1.4"/>
+  <line x1="126" y1="145" x2="138" y2="145" stroke="#9b59b6" stroke-width="1.2"/>
+  <line x1="132" y1="139" x2="132" y2="151" stroke="#9b59b6" stroke-width="1.2"/>
+
+  <!-- Layer 2 Rz/Ry gates -->
+  <rect x="156" y="75" width="32" height="20" rx="4" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1.2"/>
+  <text x="172" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">Rz</text>
+
+  <rect x="156" y="105" width="32" height="20" rx="4" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1.2"/>
+  <text x="172" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">Rz</text>
+
+  <rect x="156" y="135" width="32" height="20" rx="4" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1.2"/>
+  <text x="172" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#21618c">Rz</text>
+
+  <!-- Measurement boxes -->
+  <rect x="206" y="76" width="18" height="18" rx="3" fill="#f39c12" fill-opacity="0.25" stroke="#f39c12" stroke-width="1.2"/>
+  <text x="215" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#b9770e">M</text>
+  <rect x="206" y="106" width="18" height="18" rx="3" fill="#f39c12" fill-opacity="0.25" stroke="#f39c12" stroke-width="1.2"/>
+  <text x="215" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#b9770e">M</text>
+  <rect x="206" y="136" width="18" height="18" rx="3" fill="#f39c12" fill-opacity="0.25" stroke="#f39c12" stroke-width="1.2"/>
+  <text x="215" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#b9770e">M</text>
+
+  <text x="131" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#21618c">Prepares entangled state |psi(theta)&gt;</text>
+
+  <!-- Arrow 1 to 2 -->
+  <line x1="248" y1="115" x2="278" y2="115" stroke="#333" stroke-width="1.8" marker-end="url(#qcbm-arr-dark)"/>
+
+  <!-- Stage 2 Born Rule Sampling -->
+  <rect x="280" y="42" width="192" height="146" rx="8" fill="#f39c12" fill-opacity="0.08" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="376" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#b9770e">2. Born Rule Sampling</text>
+  <text x="376" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#555">p(x) = |&lt;x | psi(theta)&gt;|^2</text>
+
+  <!-- Histogram bars representing sampled bitstrings -->
+  <line x1="298" y1="150" x2="454" y2="150" stroke="#666" stroke-width="1.1"/>
+  <rect x="306" y="102" width="16" height="48" rx="2" fill="#f39c12" fill-opacity="0.7"/>
+  <rect x="328" y="138" width="16" height="12" rx="2" fill="#f39c12" fill-opacity="0.35"/>
+  <rect x="350" y="140" width="16" height="10" rx="2" fill="#f39c12" fill-opacity="0.35"/>
+  <rect x="372" y="114" width="16" height="36" rx="2" fill="#f39c12" fill-opacity="0.7"/>
+  <rect x="394" y="142" width="16" height="8" rx="2" fill="#f39c12" fill-opacity="0.35"/>
+  <rect x="416" y="96" width="16" height="54" rx="2" fill="#f39c12" fill-opacity="0.7"/>
+  <text x="314" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#555">000</text>
+  <text x="380" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#555">011</text>
+  <text x="424" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#555">111</text>
+
+  <text x="376" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#b9770e">Direct one-shot bitstring draws</text>
+
+  <!-- Arrow 2 to 3 -->
+  <line x1="472" y1="115" x2="502" y2="115" stroke="#333" stroke-width="1.8" marker-end="url(#qcbm-arr-dark)"/>
+
+  <!-- Stage 3 Classical MMD Loss -->
+  <rect x="504" y="42" width="202" height="146" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="605" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#1e8449">3. Classical MMD Loss</text>
+
+  <!-- Target Data Pill -->
+  <rect x="524" y="72" width="162" height="32" rx="6" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="605" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1e8449">Target Dataset y ~ p_data</text>
+  <text x="605" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#555">Empirical bitstring patterns</text>
+
+  <!-- Kernel Comparison Box -->
+  <rect x="524" y="114" width="162" height="44" rx="6" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="605" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#6c3483">RBF Kernel Distance</text>
+  <text x="605" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">L_MMD compares samples x, y</text>
+
+  <text x="605" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#1e8449">Needs no explicit density formula</text>
+
+  <!-- Feedback Loop Classical Optimiser & Parameter-Shift -->
+  <path d="M 605,188 L 605,226 L 131,226 L 131,192" fill="none" stroke="#e74c3c" stroke-width="2" marker-end="url(#qcbm-arr-red)"/>
+
+  <!-- Feedback label box -->
+  <rect x="218" y="206" width="286" height="42" rx="7" fill="#ffffff" stroke="#e74c3c" stroke-width="1.4"/>
+  <rect x="218" y="206" width="286" height="42" rx="7" fill="#e74c3c" fill-opacity="0.10" stroke="none"/>
+  <text x="361" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#c0392b">Parameter-Shift Gradient Update</text>
+  <text x="361" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">Shift angles by +pi/2 and -pi/2 to update theta classically</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="14" y="274" width="692" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Born machines treat quantum measurement itself as an exact native sampler for complex distributions</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Training with MMD matches generated bitstrings to data without ever inverting a partition function.</text>
+</svg>

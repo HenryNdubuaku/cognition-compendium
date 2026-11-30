@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="se-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="se-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="se-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+    <marker id="se-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Converting Continuous Signals into Spikes (Three Core Encoding Schemes)</text>
+
+  <!-- LEFT: Continuous Input Signal Box -->
+  <rect x="18" y="68" width="182" height="164" rx="8" fill="#f39c12" fill-opacity="0.1" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="109" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#333">Continuous Input x(t)</text>
+  <text x="109" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#666">e.g. pixel brightness or audio</text>
+
+  <!-- Input Waveform Axes -->
+  <line x1="34" y1="202" x2="184" y2="202" stroke="#333" stroke-width="1.2"/>
+  <line x1="34" y1="202" x2="34" y2="116" stroke="#333" stroke-width="1.2"/>
+  <!-- High plateau then drop to low plateau -->
+  <path d="M 36,196 L 52,130 L 114,130 L 130,178 L 180,178" fill="none" stroke="#f39c12" stroke-width="2.5"/>
+  <text x="82" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#f39c12">Strong (0.85)</text>
+  <text x="156" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#666">Weak (0.25)</text>
+  <text x="109" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Time t</text>
+
+  <!-- Split Arrows from Input to 3 Encoders -->
+  <path d="M 200,118 L 244,76" fill="none" stroke="#3498db" stroke-width="1.8" marker-end="url(#se-arr-blue)"/>
+  <line x1="200" y1="150" x2="244" y2="150" stroke="#27ae60" stroke-width="1.8" marker-end="url(#se-arr-green)"/>
+  <path d="M 200,182 L 244,224" fill="none" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#se-arr-purple)"/>
+
+  <!-- PANEL 1 (TOP): Rate Coding -->
+  <rect x="250" y="38" width="452" height="68" rx="8" fill="#3498db" fill-opacity="0.1" stroke="#3498db" stroke-width="1.4"/>
+  <text x="264" y="55" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#3498db">1. Rate Coding (Poisson Spike Count)</text>
+  <text x="690" y="55" text-anchor="end" font-family="Arial, sans-serif" font-size="8.2" fill="#666">Noise-robust, many spikes, slower</text>
+  <line x1="264" y1="94" x2="684" y2="94" stroke="#333" stroke-width="1.1"/>
+  <!-- Dense spikes on left (strong) -->
+  <line x1="286" y1="94" x2="286" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="304" y1="94" x2="304" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="319" y1="94" x2="319" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="338" y1="94" x2="338" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="354" y1="94" x2="354" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="374" y1="94" x2="374" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="391" y1="94" x2="391" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="412" y1="94" x2="412" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="431" y1="94" x2="431" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <!-- Sparse spikes on right (weak) -->
+  <line x1="510" y1="94" x2="510" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="594" y1="94" x2="594" y2="66" stroke="#3498db" stroke-width="2.2"/>
+  <line x1="660" y1="94" x2="660" y2="66" stroke="#3498db" stroke-width="2.2"/>
+
+  <!-- PANEL 2 (MIDDLE): Time-to-First-Spike Latency Coding -->
+  <rect x="250" y="116" width="452" height="68" rx="8" fill="#27ae60" fill-opacity="0.1" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="264" y="133" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#27ae60">2. Latency Coding (Time-to-First-Spike)</text>
+  <text x="690" y="133" text-anchor="end" font-family="Arial, sans-serif" font-size="8.2" fill="#666">1 spike per neuron, sub-ms decision</text>
+  <line x1="264" y1="172" x2="684" y2="172" stroke="#333" stroke-width="1.1"/>
+  <!-- Early spike for strong input -->
+  <line x1="306" y1="172" x2="306" y2="144" stroke="#27ae60" stroke-width="2.8"/>
+  <text x="306" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">Strong (fires early)</text>
+  <!-- Late spike for weak input -->
+  <line x1="566" y1="172" x2="566" y2="144" stroke="#f39c12" stroke-width="2.8"/>
+  <text x="566" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#f39c12">Weak (fires late)</text>
+  <line x1="318" y1="158" x2="554" y2="158" stroke="#666" stroke-width="1.1" stroke-dasharray="3,2" marker-end="url(#se-arr-dark)"/>
+  <text x="436" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">arrival delay encodes intensity</text>
+
+  <!-- PANEL 3 (BOTTOM): Delta Modulation -->
+  <rect x="250" y="194" width="452" height="68" rx="8" fill="#9b59b6" fill-opacity="0.1" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="264" y="211" font-family="Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#9b59b6">3. Delta Modulation (ON / OFF Change Events)</text>
+  <text x="690" y="211" text-anchor="end" font-family="Arial, sans-serif" font-size="8.2" fill="#666">Silent on plateaus, fires on edges</text>
+  <line x1="264" y1="238" x2="684" y2="238" stroke="#333" stroke-width="1.1"/>
+  <!-- ON spikes (+1) on initial rise -->
+  <line x1="288" y1="238" x2="288" y2="218" stroke="#27ae60" stroke-width="2.4"/>
+  <line x1="302" y1="238" x2="302" y2="218" stroke="#27ae60" stroke-width="2.4"/>
+  <line x1="316" y1="238" x2="316" y2="218" stroke="#27ae60" stroke-width="2.4"/>
+  <text x="348" y="228" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">+1 ON</text>
+  <text x="424" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#888">silent</text>
+  <!-- OFF spikes (-1) on drop -->
+  <line x1="484" y1="238" x2="484" y2="256" stroke="#e74c3c" stroke-width="2.4"/>
+  <line x1="498" y1="238" x2="498" y2="256" stroke="#e74c3c" stroke-width="2.4"/>
+  <text x="530" y="253" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#e74c3c">-1 OFF</text>
+  <text x="626" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#888">silent</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Rate coding trades speed for noise tolerance, whereas latency coding makes decisions from the very first spike wave.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Delta modulation compresses steady signals to silence, firing ON and OFF events only when intensity shifts.</text>
+</svg>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="qk-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="qk-arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3498db"/>
+    </marker>
+    <marker id="qk-arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Quantum Feature Maps and Compute-Uncompute Kernel Estimation</text>
+
+  <!-- Panel 1 Classical Input Space -->
+  <rect x="14" y="38" width="176" height="224" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.4"/>
+  <text x="102" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#21618c">1. Classical Space</text>
+  <text x="102" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Non-linearly entangled</text>
+
+  <!-- Axes -->
+  <line x1="34" y1="216" x2="34" y2="90" stroke="#666" stroke-width="1.2"/>
+  <line x1="34" y1="216" x2="170" y2="216" stroke="#666" stroke-width="1.2"/>
+  <text x="166" y="229" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" fill="#666">x1</text>
+  <text x="27" y="96" text-anchor="end" font-family="Arial, sans-serif" font-size="8.5" fill="#666">x2</text>
+
+  <!-- Concentric rings showing non-linear separability -->
+  <circle cx="104" cy="154" r="46" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <!-- Outer blue points -->
+  <circle cx="66" cy="118" r="4.5" fill="#3498db"/>
+  <circle cx="142" cy="116" r="4.5" fill="#3498db"/>
+  <circle cx="154" cy="156" r="4.5" fill="#3498db"/>
+  <circle cx="138" cy="194" r="4.5" fill="#3498db"/>
+  <circle cx="72" cy="196" r="4.5" fill="#3498db"/>
+  <circle cx="56" cy="154" r="4.5" fill="#3498db"/>
+  <!-- Inner red points -->
+  <circle cx="94" cy="144" r="4.5" fill="#e74c3c"/>
+  <circle cx="114" cy="146" r="4.5" fill="#e74c3c"/>
+  <circle cx="102" cy="162" r="4.5" fill="#e74c3c"/>
+  <circle cx="116" cy="164" r="4.5" fill="#e74c3c"/>
+  <circle cx="90" cy="160" r="4.5" fill="#e74c3c"/>
+
+  <text x="102" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#555">No flat line separates classes</text>
+
+  <!-- Arrow 1 to 2 -->
+  <line x1="190" y1="150" x2="232" y2="150" stroke="#3498db" stroke-width="1.8" marker-end="url(#qk-arr-blue)"/>
+  <text x="211" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#21618c">U(x)</text>
+  <text x="211" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Lift to</text>
+  <text x="211" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">2^n dim</text>
+
+  <!-- Panel 2 Quantum Hilbert Space -->
+  <rect x="234" y="38" width="194" height="224" rx="8" fill="#9b59b6" fill-opacity="0.06" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="331" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#6c3483">2. Quantum Hilbert Space</text>
+  <text x="331" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">States |phi(x)&gt; become separable</text>
+
+  <!-- Sphere / Manifold outline -->
+  <ellipse cx="331" cy="154" rx="76" ry="56" fill="#9b59b6" fill-opacity="0.08" stroke="#9b59b6" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Separating Hyperplane -->
+  <polygon points="266,184 316,120 398,128 348,192" fill="#27ae60" fill-opacity="0.16" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="331" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#1e8449">Linear Hyperplane</text>
+
+  <!-- Red cluster above plane -->
+  <circle cx="298" cy="116" r="4.5" fill="#e74c3c"/>
+  <circle cx="316" cy="108" r="4.5" fill="#e74c3c"/>
+  <circle cx="336" cy="114" r="4.5" fill="#e74c3c"/>
+  <circle cx="352" cy="108" r="4.5" fill="#e74c3c"/>
+  <circle cx="326" cy="122" r="4.5" fill="#e74c3c"/>
+
+  <!-- Blue cluster below plane -->
+  <circle cx="296" cy="192" r="4.5" fill="#3498db"/>
+  <circle cx="318" cy="198" r="4.5" fill="#3498db"/>
+  <circle cx="340" cy="194" r="4.5" fill="#3498db"/>
+  <circle cx="362" cy="188" r="4.5" fill="#3498db"/>
+  <circle cx="330" cy="184" r="4.5" fill="#3498db"/>
+
+  <text x="331" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#6c3483">Overlap K(x, x') = |&lt;phi(x)|phi(x')&gt;|^2</text>
+  <text x="331" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Too expressive causes orthogonality</text>
+
+  <!-- Arrow 2 to 3 -->
+  <line x1="428" y1="150" x2="454" y2="150" stroke="#333" stroke-width="1.8" marker-end="url(#qk-arr-dark)"/>
+
+  <!-- Panel 3 Compute-Uncompute Circuit + Classical SVM -->
+  <rect x="456" y="38" width="250" height="224" rx="8" fill="#27ae60" fill-opacity="0.06" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="581" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#1e8449">3. Fidelity Circuit &amp; Classical SVM</text>
+  <text x="581" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Compute-uncompute estimates K(x, x')</text>
+
+  <!-- 3 Qubit Wires -->
+  <text x="472" y="99" font-family="Arial, sans-serif" font-size="8.5" fill="#333">|0&gt;</text>
+  <line x1="488" y1="96" x2="652" y2="96" stroke="#333" stroke-width="1.2"/>
+
+  <text x="472" y="123" font-family="Arial, sans-serif" font-size="8.5" fill="#333">|0&gt;</text>
+  <line x1="488" y1="120" x2="652" y2="120" stroke="#333" stroke-width="1.2"/>
+
+  <text x="472" y="147" font-family="Arial, sans-serif" font-size="8.5" fill="#333">|0&gt;</text>
+  <line x1="488" y1="144" x2="652" y2="144" stroke="#333" stroke-width="1.2"/>
+
+  <!-- Gate U(x) -->
+  <rect x="502" y="86" width="52" height="68" rx="6" fill="#3498db" fill-opacity="0.22" stroke="#3498db" stroke-width="1.4"/>
+  <text x="528" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#21618c">U(x)</text>
+  <text x="528" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#21618c">Encode</text>
+
+  <!-- Gate U^\dagger(x') -->
+  <rect x="568" y="86" width="56" height="68" rx="6" fill="#9b59b6" fill-opacity="0.22" stroke="#9b59b6" stroke-width="1.4"/>
+  <text x="596" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#6c3483">U+(x')</text>
+  <text x="596" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#6c3483">Uncompute</text>
+
+  <!-- Measurement meters -->
+  <rect x="642" y="87" width="20" height="18" rx="3" fill="#f39c12" fill-opacity="0.22" stroke="#f39c12" stroke-width="1.2"/>
+  <text x="652" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#b9770e">M</text>
+
+  <rect x="642" y="111" width="20" height="18" rx="3" fill="#f39c12" fill-opacity="0.22" stroke="#f39c12" stroke-width="1.2"/>
+  <text x="652" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#b9770e">M</text>
+
+  <rect x="642" y="135" width="20" height="18" rx="3" fill="#f39c12" fill-opacity="0.22" stroke="#f39c12" stroke-width="1.2"/>
+  <text x="652" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#b9770e">M</text>
+
+  <text x="684" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#b9770e">P(0..0)</text>
+
+  <!-- Down arrow to Classical SVM -->
+  <line x1="581" y1="160" x2="581" y2="188" stroke="#27ae60" stroke-width="1.8" marker-end="url(#qk-arr-green)"/>
+  <text x="636" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#1e8449">Gram matrix K_ij</text>
+
+  <!-- Classical SVM box -->
+  <rect x="476" y="190" width="210" height="58" rx="7" fill="#27ae60" fill-opacity="0.14" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="581" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1e8449">Classical Support Vector Machine</text>
+  <text x="581" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#333">Convex quadratic optimisation</text>
+  <text x="581" y="239" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#555">Global optimum without ansatz search</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="14" y="274" width="692" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Quantum kernels delegate feature similarity to quantum hardware while keeping classification strictly convex</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Careful bandwidth scaling prevents kernel concentration where distant Hilbert states turn orthogonal.</text>
+</svg>

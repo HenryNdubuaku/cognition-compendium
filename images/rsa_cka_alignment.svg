@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <defs>
+    <marker id="rc-arr" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="rc-arr-purple" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Representational Alignment: Comparing AI Layers &amp; Brain Areas via RSA and CKA</text>
+
+  <!-- Shared Stimuli Column (Left) -->
+  <rect x="16" y="76" width="114" height="176" rx="8" fill="#f39c12" fill-opacity="0.12" stroke="#f39c12" stroke-width="1.5"/>
+  <text x="73" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#d35400">N Shared Stimuli</text>
+  <rect x="30" y="110" width="86" height="24" rx="4" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="73" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">1. Face</text>
+  <rect x="30" y="142" width="86" height="24" rx="4" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="73" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">2. Dog</text>
+  <rect x="30" y="174" width="86" height="24" rx="4" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="73" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">3. Chair</text>
+  <rect x="30" y="206" width="86" height="24" rx="4" fill="#fff" stroke="#f39c12" stroke-width="1"/>
+  <text x="73" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">4. House</text>
+
+  <!-- Arrows splitting to AI and Brain -->
+  <line x1="130" y1="132" x2="162" y2="102" stroke="#333" stroke-width="1.6" marker-end="url(#rc-arr)"/>
+  <line x1="130" y1="198" x2="162" y2="226" stroke="#333" stroke-width="1.6" marker-end="url(#rc-arr)"/>
+
+  <!-- AI Representation X -->
+  <rect x="166" y="48" width="136" height="96" rx="8" fill="#3498db" fill-opacity="0.12" stroke="#3498db" stroke-width="1.5"/>
+  <text x="234" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3498db">AI Layer X</text>
+  <text x="234" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Shape: N x P units</text>
+  <text x="234" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Different dimension P,</text>
+  <text x="234" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">arbitrary rotation</text>
+
+  <!-- Brain Representation Y -->
+  <rect x="166" y="180" width="136" height="96" rx="8" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="234" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#27ae60">Brain Area Y</text>
+  <text x="234" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#666">Shape: N x M neurons</text>
+  <text x="234" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Different dimension M,</text>
+  <text x="234" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">no 1-to-1 unit match</text>
+
+  <!-- Arrows to N x N Geometry Matrices -->
+  <line x1="302" y1="96" x2="342" y2="96" stroke="#333" stroke-width="1.6" marker-end="url(#rc-arr)"/>
+  <line x1="302" y1="228" x2="342" y2="228" stroke="#333" stroke-width="1.6" marker-end="url(#rc-arr)"/>
+
+  <!-- AI 4x4 RDM / Gram Matrix -->
+  <text x="404" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#3498db">AI Geometry (N x N)</text>
+  <!-- 4x4 heatmap grid at x=364, y=62, cell=20 -->
+  <rect x="364" y="62" width="20" height="20" fill="#3498db" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="384" y="62" width="20" height="20" fill="#3498db" fill-opacity="0.35" stroke="#fff"/>
+  <rect x="404" y="62" width="20" height="20" fill="#3498db" fill-opacity="0.78" stroke="#fff"/>
+  <rect x="424" y="62" width="20" height="20" fill="#3498db" fill-opacity="0.85" stroke="#fff"/>
+
+  <rect x="364" y="82" width="20" height="20" fill="#3498db" fill-opacity="0.35" stroke="#fff"/>
+  <rect x="384" y="82" width="20" height="20" fill="#3498db" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="404" y="82" width="20" height="20" fill="#3498db" fill-opacity="0.72" stroke="#fff"/>
+  <rect x="424" y="82" width="20" height="20" fill="#3498db" fill-opacity="0.82" stroke="#fff"/>
+
+  <rect x="364" y="102" width="20" height="20" fill="#3498db" fill-opacity="0.78" stroke="#fff"/>
+  <rect x="384" y="102" width="20" height="20" fill="#3498db" fill-opacity="0.72" stroke="#fff"/>
+  <rect x="404" y="102" width="20" height="20" fill="#3498db" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="424" y="102" width="20" height="20" fill="#3498db" fill-opacity="0.32" stroke="#fff"/>
+
+  <rect x="364" y="122" width="20" height="20" fill="#3498db" fill-opacity="0.85" stroke="#fff"/>
+  <rect x="384" y="122" width="20" height="20" fill="#3498db" fill-opacity="0.82" stroke="#fff"/>
+  <rect x="404" y="122" width="20" height="20" fill="#3498db" fill-opacity="0.32" stroke="#fff"/>
+  <rect x="424" y="122" width="20" height="20" fill="#3498db" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="364" y="62" width="80" height="80" fill="none" stroke="#3498db" stroke-width="1.4"/>
+  <text x="404" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">RDM_X or K = X X'</text>
+
+  <!-- Brain 4x4 RDM / Gram Matrix -->
+  <text x="404" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#27ae60">Brain Geometry (N x N)</text>
+  <rect x="364" y="190" width="20" height="20" fill="#27ae60" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="384" y="190" width="20" height="20" fill="#27ae60" fill-opacity="0.3" stroke="#fff"/>
+  <rect x="404" y="190" width="20" height="20" fill="#27ae60" fill-opacity="0.75" stroke="#fff"/>
+  <rect x="424" y="190" width="20" height="20" fill="#27ae60" fill-opacity="0.88" stroke="#fff"/>
+
+  <rect x="364" y="210" width="20" height="20" fill="#27ae60" fill-opacity="0.3" stroke="#fff"/>
+  <rect x="384" y="210" width="20" height="20" fill="#27ae60" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="404" y="210" width="20" height="20" fill="#27ae60" fill-opacity="0.7" stroke="#fff"/>
+  <rect x="424" y="210" width="20" height="20" fill="#27ae60" fill-opacity="0.8" stroke="#fff"/>
+
+  <rect x="364" y="230" width="20" height="20" fill="#27ae60" fill-opacity="0.75" stroke="#fff"/>
+  <rect x="384" y="230" width="20" height="20" fill="#27ae60" fill-opacity="0.7" stroke="#fff"/>
+  <rect x="404" y="230" width="20" height="20" fill="#27ae60" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="424" y="230" width="20" height="20" fill="#27ae60" fill-opacity="0.28" stroke="#fff"/>
+
+  <rect x="364" y="250" width="20" height="20" fill="#27ae60" fill-opacity="0.88" stroke="#fff"/>
+  <rect x="384" y="250" width="20" height="20" fill="#27ae60" fill-opacity="0.8" stroke="#fff"/>
+  <rect x="404" y="250" width="20" height="20" fill="#27ae60" fill-opacity="0.28" stroke="#fff"/>
+  <rect x="424" y="250" width="20" height="20" fill="#27ae60" fill-opacity="0.1" stroke="#fff"/>
+  <rect x="364" y="190" width="80" height="80" fill="none" stroke="#27ae60" stroke-width="1.4"/>
+  <text x="404" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">RDM_Y or L = Y Y'</text>
+
+  <!-- Converging arrows to Comparison Metrics Box -->
+  <line x1="448" y1="102" x2="494" y2="144" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#rc-arr-purple)"/>
+  <line x1="448" y1="228" x2="494" y2="184" stroke="#9b59b6" stroke-width="1.8" marker-end="url(#rc-arr-purple)"/>
+
+  <!-- Alignment Metrics Panel (Right) -->
+  <rect x="498" y="48" width="206" height="228" rx="8" fill="#9b59b6" fill-opacity="0.08" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="601" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">Geometry Comparison</text>
+
+  <!-- RSA Card -->
+  <rect x="510" y="80" width="182" height="54" rx="6" fill="#fff" stroke="#3498db" stroke-width="1.2"/>
+  <text x="601" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#3498db">RSA (Spearman rho)</text>
+  <text x="601" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">Rank-correlate upper</text>
+  <text x="601" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">triangles of RDM_X &amp; RDM_Y</text>
+
+  <!-- CKA Card -->
+  <rect x="510" y="144" width="182" height="58" rx="6" fill="#fff" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="601" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#9b59b6">Linear CKA</text>
+  <text x="601" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">HSIC(K, L) / sqrt(HSIC(K,K)*HSIC(L,L))</text>
+  <text x="601" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Rotation &amp; scale invariant</text>
+
+  <!-- Procrustes / CCA Card -->
+  <rect x="510" y="212" width="182" height="54" rx="6" fill="#fff" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="601" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e74c3c">Procrustes &amp; CCA</text>
+  <text x="601" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#333">Best rotation Q (strict) vs</text>
+  <text x="601" y="254" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">linear projections (permissive)</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="16" y="292" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Key Intuition: Even when AI and brain have different neuron counts, both induce an N x N pairwise geometry</text>
+  <text x="360" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">over shared stimuli -- letting RSA and CKA measure whether they group the world the same way.</text>
+</svg>

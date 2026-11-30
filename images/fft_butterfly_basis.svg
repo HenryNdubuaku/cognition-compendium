@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="fft-arr-dark" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#333"/>
+    </marker>
+    <marker id="fft-arr-blue" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#3498db"/>
+    </marker>
+    <marker id="fft-arr-orange" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#f39c12"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Cooley-Tukey Radix-2 FFT Butterfly Decomposition (N = 8)</text>
+
+  <!-- LEFT PANEL: 8-Point Butterfly Flowgraph -->
+  <rect x="18" y="36" width="420" height="228" rx="8" fill="#3498db" fill-opacity="0.06" stroke="#3498db" stroke-width="1.3"/>
+  <text x="228" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#3498db">Divide-and-Conquer Stages (log2 N = 3 Stages)</text>
+
+  <!-- Stage Headers -->
+  <text x="50" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Bit-Rev In</text>
+  <text x="128" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#3498db">Stage 1 (2-pt)</text>
+  <text x="228" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#9b59b6">Stage 2 (4-pt)</text>
+  <text x="330" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#27ae60">Stage 3 (8-pt)</text>
+  <text x="408" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">Freq Out</text>
+
+  <!-- Row y positions: 84, 108, 132, 156, 180, 204, 228, 252 -->
+  <!-- Stage 1 butterflies: (0,1), (2,3), (4,5), (6,7) from x=86 to x=166 -->
+  <g stroke-width="1.2" opacity="0.85">
+    <!-- Pair (0,1) -->
+    <line x1="86" y1="84" x2="166" y2="84" stroke="#3498db"/>
+    <line x1="86" y1="108" x2="166" y2="84" stroke="#f39c12"/>
+    <line x1="86" y1="84" x2="166" y2="108" stroke="#3498db"/>
+    <line x1="86" y1="108" x2="166" y2="108" stroke="#f39c12"/>
+    <!-- Pair (2,3) -->
+    <line x1="86" y1="132" x2="166" y2="132" stroke="#3498db"/>
+    <line x1="86" y1="156" x2="166" y2="132" stroke="#f39c12"/>
+    <line x1="86" y1="132" x2="166" y2="156" stroke="#3498db"/>
+    <line x1="86" y1="156" x2="166" y2="156" stroke="#f39c12"/>
+    <!-- Pair (4,5) -->
+    <line x1="86" y1="180" x2="166" y2="180" stroke="#3498db"/>
+    <line x1="86" y1="204" x2="166" y2="180" stroke="#f39c12"/>
+    <line x1="86" y1="180" x2="166" y2="204" stroke="#3498db"/>
+    <line x1="86" y1="204" x2="166" y2="204" stroke="#f39c12"/>
+    <!-- Pair (6,7) -->
+    <line x1="86" y1="228" x2="166" y2="228" stroke="#3498db"/>
+    <line x1="86" y1="252" x2="166" y2="228" stroke="#f39c12"/>
+    <line x1="86" y1="228" x2="166" y2="252" stroke="#3498db"/>
+    <line x1="86" y1="252" x2="166" y2="252" stroke="#f39c12"/>
+  </g>
+
+  <!-- Stage 2 butterflies: stride 2 from x=166 to x=276 -->
+  <g stroke-width="1.2" opacity="0.8">
+    <!-- Top 4 -->
+    <line x1="166" y1="84" x2="276" y2="84" stroke="#9b59b6"/>
+    <line x1="166" y1="132" x2="276" y2="84" stroke="#e74c3c"/>
+    <line x1="166" y1="84" x2="276" y2="132" stroke="#9b59b6"/>
+    <line x1="166" y1="132" x2="276" y2="132" stroke="#e74c3c"/>
+    <line x1="166" y1="108" x2="276" y2="108" stroke="#9b59b6"/>
+    <line x1="166" y1="156" x2="276" y2="108" stroke="#e74c3c"/>
+    <line x1="166" y1="108" x2="276" y2="156" stroke="#9b59b6"/>
+    <line x1="166" y1="156" x2="276" y2="156" stroke="#e74c3c"/>
+    <!-- Bottom 4 -->
+    <line x1="166" y1="180" x2="276" y2="180" stroke="#9b59b6"/>
+    <line x1="166" y1="228" x2="276" y2="180" stroke="#e74c3c"/>
+    <line x1="166" y1="180" x2="276" y2="228" stroke="#9b59b6"/>
+    <line x1="166" y1="228" x2="276" y2="228" stroke="#e74c3c"/>
+    <line x1="166" y1="204" x2="276" y2="204" stroke="#9b59b6"/>
+    <line x1="166" y1="252" x2="276" y2="204" stroke="#e74c3c"/>
+    <line x1="166" y1="204" x2="276" y2="252" stroke="#9b59b6"/>
+    <line x1="166" y1="252" x2="276" y2="252" stroke="#e74c3c"/>
+  </g>
+
+  <!-- Stage 3 butterflies: stride 4 from x=276 to x=382 -->
+  <g stroke-width="1.15" opacity="0.78">
+    <line x1="276" y1="84" x2="382" y2="84" stroke="#27ae60"/>
+    <line x1="276" y1="180" x2="382" y2="84" stroke="#f39c12"/>
+    <line x1="276" y1="84" x2="382" y2="180" stroke="#27ae60"/>
+    <line x1="276" y1="180" x2="382" y2="180" stroke="#f39c12"/>
+
+    <line x1="276" y1="108" x2="382" y2="108" stroke="#27ae60"/>
+    <line x1="276" y1="204" x2="382" y2="108" stroke="#f39c12"/>
+    <line x1="276" y1="108" x2="382" y2="204" stroke="#27ae60"/>
+    <line x1="276" y1="204" x2="382" y2="204" stroke="#f39c12"/>
+
+    <line x1="276" y1="132" x2="382" y2="132" stroke="#27ae60"/>
+    <line x1="276" y1="228" x2="382" y2="132" stroke="#f39c12"/>
+    <line x1="276" y1="132" x2="382" y2="228" stroke="#27ae60"/>
+    <line x1="276" y1="228" x2="382" y2="228" stroke="#f39c12"/>
+
+    <line x1="276" y1="156" x2="382" y2="156" stroke="#27ae60"/>
+    <line x1="276" y1="252" x2="382" y2="156" stroke="#f39c12"/>
+    <line x1="276" y1="156" x2="382" y2="252" stroke="#27ae60"/>
+    <line x1="276" y1="252" x2="382" y2="252" stroke="#f39c12"/>
+  </g>
+
+  <!-- Node dots across all 4 columns -->
+  <g fill="#333">
+    <circle cx="86" cy="84" r="2.7"/><circle cx="166" cy="84" r="2.7"/><circle cx="276" cy="84" r="2.7"/><circle cx="382" cy="84" r="2.7"/>
+    <circle cx="86" cy="108" r="2.7"/><circle cx="166" cy="108" r="2.7"/><circle cx="276" cy="108" r="2.7"/><circle cx="382" cy="108" r="2.7"/>
+    <circle cx="86" cy="132" r="2.7"/><circle cx="166" cy="132" r="2.7"/><circle cx="276" cy="132" r="2.7"/><circle cx="382" cy="132" r="2.7"/>
+    <circle cx="86" cy="156" r="2.7"/><circle cx="166" cy="156" r="2.7"/><circle cx="276" cy="156" r="2.7"/><circle cx="382" cy="156" r="2.7"/>
+    <circle cx="86" cy="180" r="2.7"/><circle cx="166" cy="180" r="2.7"/><circle cx="276" cy="180" r="2.7"/><circle cx="382" cy="180" r="2.7"/>
+    <circle cx="86" cy="204" r="2.7"/><circle cx="166" cy="204" r="2.7"/><circle cx="276" cy="204" r="2.7"/><circle cx="382" cy="204" r="2.7"/>
+    <circle cx="86" cy="228" r="2.7"/><circle cx="166" cy="228" r="2.7"/><circle cx="276" cy="228" r="2.7"/><circle cx="382" cy="228" r="2.7"/>
+    <circle cx="86" cy="252" r="2.7"/><circle cx="166" cy="252" r="2.7"/><circle cx="276" cy="252" r="2.7"/><circle cx="382" cy="252" r="2.7"/>
+  </g>
+
+  <!-- Input labels (bit-reversed order) -->
+  <g font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#333" text-anchor="end">
+    <text x="76" y="87">x[0]</text>
+    <text x="76" y="111">x[4]</text>
+    <text x="76" y="135">x[2]</text>
+    <text x="76" y="159">x[6]</text>
+    <text x="76" y="183">x[1]</text>
+    <text x="76" y="207">x[5]</text>
+    <text x="76" y="231">x[3]</text>
+    <text x="76" y="255">x[7]</text>
+  </g>
+
+  <!-- Output labels (natural order) -->
+  <g font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#27ae60" text-anchor="start">
+    <text x="392" y="87">X[0]</text>
+    <text x="392" y="111">X[1]</text>
+    <text x="392" y="135">X[2]</text>
+    <text x="392" y="159">X[3]</text>
+    <text x="392" y="183">X[4]</text>
+    <text x="392" y="207">X[5]</text>
+    <text x="392" y="231">X[6]</text>
+    <text x="392" y="255">X[7]</text>
+  </g>
+
+  <!-- RIGHT TOP PANEL: Single Butterfly Atom -->
+  <rect x="452" y="36" width="250" height="114" rx="8" fill="#27ae60" fill-opacity="0.08" stroke="#27ae60" stroke-width="1.3"/>
+  <text x="577" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#27ae60">Single Radix-2 Butterfly Cell</text>
+
+  <text x="480" y="84" text-anchor="end" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#3498db">E[k]</text>
+  <text x="480" y="132" text-anchor="end" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#f39c12">O[k]</text>
+
+  <!-- Twiddle multiplier circle on bottom input -->
+  <circle cx="520" cy="129" r="12" fill="#f39c12" fill-opacity="0.18" stroke="#f39c12" stroke-width="1.3"/>
+  <text x="520" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#c07300">W^k</text>
+
+  <!-- Butterfly lines -->
+  <line x1="488" y1="81" x2="612" y2="81" stroke="#3498db" stroke-width="1.8" marker-end="url(#fft-arr-blue)"/>
+  <line x1="488" y1="129" x2="508" y2="129" stroke="#f39c12" stroke-width="1.8"/>
+  <line x1="532" y1="129" x2="612" y2="83" stroke="#f39c12" stroke-width="1.8" marker-end="url(#fft-arr-orange)"/>
+  <line x1="532" y1="81" x2="612" y2="127" stroke="#3498db" stroke-width="1.8" marker-end="url(#fft-arr-blue)"/>
+  <line x1="532" y1="129" x2="612" y2="129" stroke="#f39c12" stroke-width="1.8" marker-end="url(#fft-arr-orange)"/>
+  <text x="588" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#e74c3c">-1</text>
+
+  <text x="618" y="84" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">E[k] + W^k O[k]</text>
+  <text x="618" y="132" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#333">E[k] - W^k O[k]</text>
+
+  <!-- RIGHT BOTTOM PANEL: Complexity Savings -->
+  <rect x="452" y="158" width="250" height="106" rx="8" fill="#9b59b6" fill-opacity="0.08" stroke="#9b59b6" stroke-width="1.3"/>
+  <text x="577" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#9b59b6">Speedup (Direct DFT vs FFT)</text>
+
+  <!-- Bar comparison for N = 1024 -->
+  <text x="466" y="196" font-family="Arial, sans-serif" font-size="8.3" font-weight="bold" fill="#e74c3c">Direct DFT (N^2)</text>
+  <rect x="466" y="201" width="220" height="13" rx="3" fill="#e74c3c" fill-opacity="0.28" stroke="#e74c3c" stroke-width="1.1"/>
+  <text x="576" y="211" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#333">1,048,576 ops at N = 1,024</text>
+
+  <text x="466" y="229" font-family="Arial, sans-serif" font-size="8.3" font-weight="bold" fill="#27ae60">Radix-2 FFT (N log2 N)</text>
+  <rect x="466" y="234" width="24" height="13" rx="3" fill="#27ae60" fill-opacity="0.45" stroke="#27ae60" stroke-width="1.1"/>
+  <text x="498" y="244" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#27ae60">10,240 ops (102x fewer!)</text>
+  <text x="577" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">At N = 65,536 FFT runs 4,096x faster</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="16" y="274" width="688" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Splitting an N-point DFT into even and odd halves reuses symmetric complex roots of unity at every stage.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#555">Reducing O(N^2) to O(N log N) makes real-time audio, radar, MRI, and fast convolution effortlessly practical.</text>
+</svg>

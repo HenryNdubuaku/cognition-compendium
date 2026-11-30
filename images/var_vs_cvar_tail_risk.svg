@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320">
+  <defs>
+    <marker id="vc-arr-dark" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#333"/>
+    </marker>
+    <marker id="vc-arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9b59b6"/>
+    </marker>
+    <marker id="vc-arr-red" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e74c3c"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="360" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Tail Risk Modelling Comparing Value at Risk (VaR) &amp; Expected Shortfall (CVaR)</text>
+
+  <!-- Left Distribution Panel -->
+  <rect x="18" y="36" width="444" height="228" rx="8" fill="#3498db" fill-opacity="0.04" stroke="#3498db" stroke-width="1.2"/>
+
+  <!-- Baseline Axis -->
+  <line x1="36" y1="226" x2="446" y2="226" stroke="#333" stroke-width="1.6" marker-end="url(#vc-arr-dark)"/>
+  <text x="242" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">Daily Portfolio Return (Losses on Left, Gains on Right)</text>
+  <line x1="278" y1="222" x2="278" y2="230" stroke="#333" stroke-width="1.4"/>
+  <text x="278" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">0%</text>
+
+  <!-- Thin-tailed Gaussian reference curve (dashed) -->
+  <path d="M 142,226 C 185,224 222,190 250,122 C 266,84 282,70 294,70 C 306,70 322,84 338,122 C 366,190 398,224 434,226" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="372" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" fill="#666">Gaussian model</text>
+  <text x="372" y="99" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">(misses crash tail)</text>
+
+  <!-- Fat-tailed shaded 5% left tail region (x from 40 to 168) -->
+  <path d="M 40,226 C 72,222 108,214 136,198 C 150,190 160,180 168,171 L 168,226 Z" fill="#e74c3c" fill-opacity="0.28"/>
+
+  <!-- Full Fat-tailed Return Curve -->
+  <path d="M 40,226 C 72,222 108,214 136,198 C 166,180 198,144 234,104 C 258,78 274,66 292,66 C 312,66 328,84 348,122 C 374,172 400,218 438,226" fill="none" stroke="#3498db" stroke-width="2.6"/>
+  <text x="292" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#3498db">Real Market Fat-Tailed Distribution</text>
+
+  <!-- VaR vertical threshold line -->
+  <line x1="168" y1="88" x2="168" y2="226" stroke="#e74c3c" stroke-width="2" stroke-dasharray="5,3"/>
+  <rect x="132" y="68" width="76" height="22" rx="4" fill="#e74c3c" fill-opacity="0.16" stroke="#e74c3c" stroke-width="1.2"/>
+  <text x="170" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#e74c3c">95% VaR</text>
+
+  <!-- CVaR vertical mean-of-tail line -->
+  <line x1="116" y1="126" x2="116" y2="226" stroke="#9b59b6" stroke-width="2.4"/>
+  <rect x="46" y="104" width="100" height="24" rx="4" fill="#9b59b6" fill-opacity="0.16" stroke="#9b59b6" stroke-width="1.2"/>
+  <text x="96" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#9b59b6">95% CVaR (ES)</text>
+
+  <!-- Arrow pointing to shaded tail area -->
+  <path d="M 86,164 L 106,196" fill="none" stroke="#e74c3c" stroke-width="1.4" marker-end="url(#vc-arr-red)"/>
+  <text x="74" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#e74c3c">Worst 5% tail</text>
+  <text x="74" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.8" fill="#666">area = 1 - alpha</text>
+
+  <!-- Label showing average of shaded tail -->
+  <text x="142" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#9b59b6">Tail mean</text>
+
+  <!-- Right Comparison Boxes -->
+  <rect x="474" y="36" width="228" height="106" rx="8" fill="#e74c3c" fill-opacity="0.12" stroke="#e74c3c" stroke-width="1.5"/>
+  <text x="588" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#e74c3c">Value at Risk (VaR)</text>
+  <text x="588" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Marks only the cliff edge quantile</text>
+  <text x="588" y="87" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Blind to how severe crashes get</text>
+  <text x="588" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Fails subadditivity so merging</text>
+  <text x="588" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">portfolios can appear riskier</text>
+  <text x="588" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#666">Non-convex &amp; tricky to optimise</text>
+
+  <rect x="474" y="154" width="228" height="110" rx="8" fill="#9b59b6" fill-opacity="0.12" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="588" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#9b59b6">Expected Shortfall (CVaR)</text>
+  <text x="588" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Averages all losses beyond VaR</text>
+  <text x="588" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Captures extreme fat-tail crashes</text>
+  <text x="588" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">Coherent risk measure obeying</text>
+  <text x="588" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.5" fill="#333">subadditivity rho(A+B) &lt;= rho(A)+rho(B)</text>
+  <text x="588" y="251" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#27ae60" font-weight="bold">Convex &amp; adopted by Basel III</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="18" y="274" width="684" height="36" rx="6" fill="#f5f5f5" stroke="#333" stroke-width="1"/>
+  <text x="360" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#333">VaR asks how often bad days cross a line, while CVaR asks how much you lose on average once they do.</text>
+  <text x="360" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="8.8" fill="#555">Pairing CVaR with fat-tailed Monte Carlo and historical crisis replay guards against correlation spikes.</text>
+</svg>
